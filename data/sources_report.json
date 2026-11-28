@@ -9,7 +9,7 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 108
+  "jobs": 109
  },
  "ashby:harvey": {
   "ok": true,
@@ -153,7 +153,7 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 889
+  "jobs": 888
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -241,43 +241,43 @@
  },
  "remotive:SAP": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:accounts payable": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:billing": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:business analyst": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:data analyst": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:finance operations": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:power bi": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:procurement": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:purchasing": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "remotive:revenue operations": {
   "ok": true,
-  "jobs": 17
+  "jobs": 16
  },
  "rss:https://weworkremotely.com/remote-jobs.rss": {
   "ok": true,
