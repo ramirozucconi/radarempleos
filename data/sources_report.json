@@ -17,7 +17,7 @@
  },
  "ashby:kraken.com": {
   "ok": true,
-  "jobs": 97
+  "jobs": 95
  },
  "ashby:langchain": {
   "ok": true,
@@ -49,7 +49,7 @@
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 876
+  "jobs": 877
  },
  "ashby:perplexity": {
   "ok": true,
@@ -133,7 +133,7 @@
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 266
+  "jobs": 262
  },
  "greenhouse:caylent": {
   "ok": true,
@@ -177,7 +177,7 @@
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 94
+  "jobs": 96
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -293,7 +293,7 @@
  },
  "workday:chevron": {
   "ok": true,
-  "jobs": 71
+  "jobs": 68
  },
  "workday:dow": {
   "ok": true,
