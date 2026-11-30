@@ -9,7 +9,7 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 109
+  "jobs": 107
  },
  "ashby:harvey": {
   "ok": true,
@@ -153,7 +153,7 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 889
+  "jobs": 887
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -177,7 +177,7 @@
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 96
+  "jobs": 97
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -237,7 +237,7 @@
  },
  "lever:tryjeeves": {
   "ok": true,
-  "jobs": 91
+  "jobs": 90
  },
  "remotive:SAP": {
   "ok": true,
@@ -285,15 +285,15 @@
  },
  "workday:assurant": {
   "ok": true,
-  "jobs": 70
+  "jobs": 71
  },
  "workday:bakerhughes": {
   "ok": true,
-  "jobs": 129
+  "jobs": 128
  },
  "workday:chevron": {
   "ok": true,
-  "jobs": 68
+  "jobs": 67
  },
  "workday:dow": {
   "ok": true,
