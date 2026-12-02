@@ -9,27 +9,27 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 106
+  "jobs": 107
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 377
+  "jobs": 379
  },
  "ashby:kraken.com": {
   "ok": true,
-  "jobs": 90
+  "jobs": 92
  },
  "ashby:langchain": {
   "ok": true,
-  "jobs": 101
+  "jobs": 100
  },
  "ashby:linear": {
   "ok": true,
-  "jobs": 30
+  "jobs": 31
  },
  "ashby:lovable": {
   "ok": true,
-  "jobs": 78
+  "jobs": 77
  },
  "ashby:mercury": {
   "ok": true,
@@ -41,19 +41,19 @@
  },
  "ashby:n8n": {
   "ok": true,
-  "jobs": 83
+  "jobs": 87
  },
  "ashby:notion": {
   "ok": true,
-  "jobs": 177
+  "jobs": 180
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 867
+  "jobs": 862
  },
  "ashby:perplexity": {
   "ok": true,
-  "jobs": 148
+  "jobs": 146
  },
  "ashby:pinecone": {
   "ok": true,
@@ -65,7 +65,7 @@
  },
  "ashby:ramp": {
   "ok": true,
-  "jobs": 182
+  "jobs": 181
  },
  "ashby:runway": {
   "ok": true,
@@ -73,7 +73,7 @@
  },
  "ashby:supabase": {
   "ok": true,
-  "jobs": 82
+  "jobs": 83
  },
  "ashby:synthesia": {
   "ok": true,
@@ -81,7 +81,7 @@
  },
  "ashby:truelogic": {
   "ok": true,
-  "jobs": 78
+  "jobs": 77
  },
  "ashby:vercel": {
   "ok": true,
@@ -93,7 +93,7 @@
  },
  "getonbrd:business analyst": {
   "ok": true,
-  "jobs": 22
+  "jobs": 21
  },
  "getonbrd:compras": {
   "ok": true,
@@ -113,7 +113,7 @@
  },
  "getonbrd:power bi": {
   "ok": true,
-  "jobs": 24
+  "jobs": 25
  },
  "getonbrd:procurement": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 234
+  "jobs": 242
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,19 +129,19 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 627
+  "jobs": 636
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 268
+  "jobs": 271
  },
  "greenhouse:caylent": {
   "ok": true,
-  "jobs": 46
+  "jobs": 47
  },
  "greenhouse:coinbase": {
   "ok": true,
-  "jobs": 253
+  "jobs": 260
  },
  "greenhouse:consensys": {
   "ok": true,
@@ -149,15 +149,15 @@
  },
  "greenhouse:cookunity": {
   "ok": true,
-  "jobs": 137
+  "jobs": 136
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 887
+  "jobs": 883
  },
  "greenhouse:ebanx": {
   "ok": true,
-  "jobs": 40
+  "jobs": 41
  },
  "greenhouse:fireblocks": {
   "ok": true,
@@ -173,11 +173,11 @@
  },
  "greenhouse:okx": {
   "ok": true,
-  "jobs": 389
+  "jobs": 391
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 99
+  "jobs": 98
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -185,15 +185,15 @@
  },
  "greenhouse:ripple": {
   "ok": true,
-  "jobs": 105
+  "jobs": 102
  },
  "greenhouse:scaleai": {
   "ok": true,
-  "jobs": 157
+  "jobs": 160
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 767
+  "jobs": 764
  },
  "himalayas:SAP": {
   "ok": true,
@@ -233,7 +233,7 @@
  },
  "lever:crypto": {
   "ok": true,
-  "jobs": 97
+  "jobs": 99
  },
  "lever:tryjeeves": {
   "ok": true,
@@ -241,62 +241,62 @@
  },
  "remotive:SAP": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:accounts payable": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:billing": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:business analyst": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:data analyst": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:finance operations": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:power bi": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:procurement": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:purchasing": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "remotive:revenue operations": {
   "ok": true,
-  "jobs": 15
+  "jobs": 16
  },
  "rss:https://weworkremotely.com/remote-jobs.rss": {
   "ok": true,
   "jobs": 100
  },
  "workday:assurant": {
-  "ok": true,
-  "jobs": 71
+  "ok": false,
+  "error": "https://assurant.wd1.myworkdayjobs.com/wday/cxs/assurant/assurant_careers/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:bakerhughes": {
-  "ok": true,
-  "jobs": 128
+  "ok": false,
+  "error": "https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:chevron": {
-  "ok": true,
-  "jobs": 58
+  "ok": false,
+  "error": "https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/jobs/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:dow": {
-  "ok": true,
-  "jobs": 140
+  "ok": false,
+  "error": "https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs: HTTP Error 429: Too Many Requests"
  }
 }
