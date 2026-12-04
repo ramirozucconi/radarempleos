@@ -13,15 +13,15 @@
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 372
+  "jobs": 369
  },
  "ashby:kraken.com": {
   "ok": true,
-  "jobs": 47
+  "jobs": 46
  },
  "ashby:langchain": {
   "ok": true,
-  "jobs": 104
+  "jobs": 102
  },
  "ashby:linear": {
   "ok": true,
@@ -29,7 +29,7 @@
  },
  "ashby:lovable": {
   "ok": true,
-  "jobs": 76
+  "jobs": 75
  },
  "ashby:mercury": {
   "ok": true,
@@ -41,15 +41,15 @@
  },
  "ashby:n8n": {
   "ok": true,
-  "jobs": 82
+  "jobs": 84
  },
  "ashby:notion": {
   "ok": true,
-  "jobs": 177
+  "jobs": 176
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 885
+  "jobs": 881
  },
  "ashby:perplexity": {
   "ok": true,
@@ -61,11 +61,11 @@
  },
  "ashby:posthog": {
   "ok": true,
-  "jobs": 9
+  "jobs": 10
  },
  "ashby:ramp": {
   "ok": true,
-  "jobs": 179
+  "jobs": 177
  },
  "ashby:runway": {
   "ok": true,
@@ -73,7 +73,7 @@
  },
  "ashby:supabase": {
   "ok": true,
-  "jobs": 82
+  "jobs": 83
  },
  "ashby:synthesia": {
   "ok": true,
@@ -81,7 +81,7 @@
  },
  "ashby:truelogic": {
   "ok": true,
-  "jobs": 66
+  "jobs": 67
  },
  "ashby:vercel": {
   "ok": true,
@@ -97,7 +97,7 @@
  },
  "getonbrd:compras": {
   "ok": true,
-  "jobs": 4
+  "jobs": 3
  },
  "getonbrd:data analyst": {
   "ok": true,
@@ -117,11 +117,11 @@
  },
  "getonbrd:procurement": {
   "ok": true,
-  "jobs": 0
+  "jobs": 1
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 250
+  "jobs": 248
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,11 +129,11 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 650
+  "jobs": 656
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 267
+  "jobs": 255
  },
  "greenhouse:caylent": {
   "ok": true,
@@ -141,7 +141,7 @@
  },
  "greenhouse:coinbase": {
   "ok": true,
-  "jobs": 266
+  "jobs": 262
  },
  "greenhouse:consensys": {
   "ok": true,
@@ -153,11 +153,11 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 858
+  "jobs": 846
  },
  "greenhouse:ebanx": {
   "ok": true,
-  "jobs": 41
+  "jobs": 40
  },
  "greenhouse:fireblocks": {
   "ok": true,
@@ -185,7 +185,7 @@
  },
  "greenhouse:ripple": {
   "ok": true,
-  "jobs": 102
+  "jobs": 106
  },
  "greenhouse:scaleai": {
   "ok": true,
@@ -193,7 +193,7 @@
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 759
+  "jobs": 752
  },
  "himalayas:SAP": {
   "ok": true,
@@ -225,7 +225,7 @@
  },
  "lever:RyzLabs": {
   "ok": true,
-  "jobs": 35
+  "jobs": 37
  },
  "lever:binance": {
   "ok": true,
