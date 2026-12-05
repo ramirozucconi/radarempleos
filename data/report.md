@@ -1,15 +1,17 @@
-# Radar de Empleos — 2026-12-04 19:07 UTC
+# Radar de Empleos — 2026-12-05 02:25 UTC
 
-Fuentes OK: 71/75 · Candidatos: 12 · Nuevos en esta corrida: 3
+Fuentes OK: 71/75 · Candidatos: 14 · Nuevos en esta corrida: 4
 
 | Nuevo | Puntaje | Título | Empresa | Región | Ubicación |
 |---|---|---|---|---|---|
-| ✅ | 62 | [Accounts Payable Associate - Fixed term  (Serbia/UK)](https://himalayas.app/companies/worldwide-clinical-trials/jobs/accounts-payable-associate-fixed-term-serbia-uk?utm_source=api) | Worldwide Clinical Trials | Reino Unido | Serbia, United Kingdom |
-| ✅ | 59 | [SAP QM Senior/Lead Consultant (all genders) - Location Mainz, Munich, Hamburg, D](https://himalayas.app/companies/cnt-management-consulting/jobs/sap-qm-senior-lead-consultant-all-genders-location-mainz-munich-hamburg-d?utm_source=api) | CNT Management Consulting | Europa (UE) | Germany |
-| ✅ | 48 | [Affiliate Operations Specialist, Consumer](https://jobs.ashbyhq.com/kraken.com/f2e86226-5a6a-4291-be0b-33ab3558c06b) | Kraken | Europa (UE) | United Kingdom, Brazil, Ireland, Romania |
+| ✅ | 73 | [Medior Procurement Specialist (Freelance assignment)](https://himalayas.app/companies/engiflex/jobs/medior-procurement-specialist-freelance-assignment?utm_source=api) | EngiFlex | Europa (UE) | Belgium |
+| ✅ | 63 | [SAP BTP Trainer en Integratiecoach (Freelance mogelijk)](https://himalayas.app/companies/engiflex/jobs/sap-btp-trainer-en-integratiecoach-freelance-mogelijk?utm_source=api) | EngiFlex | Europa (UE) | Belgium |
+| ✅ | 60 | [Process Owner - T2 (Target2) Payment Operations](https://himalayas.app/companies/finom/jobs/process-owner-t2-target2-payment-operations-3044319306?utm_source=api) | Finom | Europa (UE) | Cyprus, Germany, Netherlands, Poland, Sp |
+| ✅ | 57 | [Online Data Analyst - Polish speakers](https://himalayas.app/companies/telus-digital/jobs/online-data-analyst-polish-speakers?utm_source=api) | TELUS Digital | Europa (UE) | Poland |
 |  | 69 | [Senior BI Analyst (12-Month Contract)](https://ripple.com/careers/all-jobs/job/8439357?gh_jid=8439357) | Ripple  | Reino Unido | London, UK, London, United Kingdom |
 |  | 68 | [Billing Operations Manager](https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613) | Elevenlabs | Europa (UE) | London, Ireland, Australia, New York, Po |
 |  | 56 | [Revenue Operations](https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f) | Modal | Europa (UE) | Stockholm, Sweden |
+|  | 48 | [Affiliate Operations Specialist, Consumer](https://jobs.ashbyhq.com/kraken.com/f2e86226-5a6a-4291-be0b-33ab3558c06b) | Kraken | Europa (UE) | United Kingdom, Brazil, Ireland, Romania |
 |  | 47 | [Revenue Operations](https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4) | Modal | Reino Unido | London |
 |  | 46 | [International Expansion Operations Associate](https://www.coinbase.com/careers/positions/8402367?gh_jid=8402367) | Coinbase | Reino Unido | Remote - UK, UK - Remote Zone 1 (Job Req |
 |  | 42 | [Treasury Specialist](https://job-boards.greenhouse.io/ebanx/jobs/8200749003) | EBANX | Argentina | São Paulo, Brazil - Buenos Aires, Argent |

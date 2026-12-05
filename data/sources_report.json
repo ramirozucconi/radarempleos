@@ -1,7 +1,7 @@
 {
  "ashby:Deepgram": {
   "ok": true,
-  "jobs": 40
+  "jobs": 39
  },
  "ashby:deel": {
   "ok": true,
@@ -13,7 +13,7 @@
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 369
+  "jobs": 367
  },
  "ashby:kraken.com": {
   "ok": true,
@@ -21,11 +21,11 @@
  },
  "ashby:langchain": {
   "ok": true,
-  "jobs": 102
+  "jobs": 103
  },
  "ashby:linear": {
   "ok": true,
-  "jobs": 31
+  "jobs": 30
  },
  "ashby:lovable": {
   "ok": true,
@@ -41,15 +41,15 @@
  },
  "ashby:n8n": {
   "ok": true,
-  "jobs": 84
+  "jobs": 87
  },
  "ashby:notion": {
   "ok": true,
-  "jobs": 176
+  "jobs": 177
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 881
+  "jobs": 884
  },
  "ashby:perplexity": {
   "ok": true,
@@ -65,7 +65,7 @@
  },
  "ashby:ramp": {
   "ok": true,
-  "jobs": 177
+  "jobs": 185
  },
  "ashby:runway": {
   "ok": true,
@@ -81,7 +81,7 @@
  },
  "ashby:truelogic": {
   "ok": true,
-  "jobs": 67
+  "jobs": 72
  },
  "ashby:vercel": {
   "ok": true,
@@ -105,11 +105,11 @@
  },
  "getonbrd:finanzas": {
   "ok": true,
-  "jobs": 14
+  "jobs": 15
  },
  "getonbrd:operaciones": {
   "ok": true,
-  "jobs": 46
+  "jobs": 45
  },
  "getonbrd:power bi": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 248
+  "jobs": 247
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,11 +129,11 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 656
+  "jobs": 666
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 255
+  "jobs": 262
  },
  "greenhouse:caylent": {
   "ok": true,
@@ -141,7 +141,7 @@
  },
  "greenhouse:coinbase": {
   "ok": true,
-  "jobs": 262
+  "jobs": 259
  },
  "greenhouse:consensys": {
   "ok": true,
@@ -149,7 +149,7 @@
  },
  "greenhouse:cookunity": {
   "ok": true,
-  "jobs": 134
+  "jobs": 135
  },
  "greenhouse:databricks": {
   "ok": true,
@@ -189,11 +189,11 @@
  },
  "greenhouse:scaleai": {
   "ok": true,
-  "jobs": 162
+  "jobs": 160
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 752
+  "jobs": 750
  },
  "himalayas:SAP": {
   "ok": true,
@@ -233,7 +233,7 @@
  },
  "lever:crypto": {
   "ok": true,
-  "jobs": 102
+  "jobs": 103
  },
  "lever:tryjeeves": {
   "ok": true,
