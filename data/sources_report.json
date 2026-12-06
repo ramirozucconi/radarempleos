@@ -88,36 +88,36 @@
   "jobs": 0
  },
  "getonbrd:SAP": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=SAP&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 19
  },
  "getonbrd:business analyst": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=business+analyst&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 22
  },
  "getonbrd:compras": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=compras&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 3
  },
  "getonbrd:data analyst": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=data+analyst&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 8
  },
  "getonbrd:finanzas": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=finanzas&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 15
  },
  "getonbrd:operaciones": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=operaciones&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 45
  },
  "getonbrd:power bi": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=power+bi&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 24
  },
  "getonbrd:procurement": {
-  "ok": false,
-  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=procurement&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
+  "ok": true,
+  "jobs": 1
  },
  "greenhouse:adyen": {
   "ok": true,
