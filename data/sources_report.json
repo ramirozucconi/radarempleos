@@ -29,7 +29,7 @@
  },
  "ashby:lovable": {
   "ok": true,
-  "jobs": 75
+  "jobs": 72
  },
  "ashby:mercury": {
   "ok": true,
@@ -153,7 +153,7 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 847
+  "jobs": 845
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -173,11 +173,11 @@
  },
  "greenhouse:okx": {
   "ok": true,
-  "jobs": 402
+  "jobs": 400
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 102
+  "jobs": 101
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -241,51 +241,51 @@
  },
  "remotive:SAP": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:accounts payable": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:billing": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:business analyst": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:data analyst": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:finance operations": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:power bi": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:procurement": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:purchasing": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "remotive:revenue operations": {
   "ok": true,
-  "jobs": 15
+  "jobs": 14
  },
  "rss:https://weworkremotely.com/remote-jobs.rss": {
   "ok": true,
   "jobs": 100
  },
  "workday:assurant": {
-  "ok": false,
-  "error": "https://assurant.wd1.myworkdayjobs.com/wday/cxs/assurant/assurant_careers/jobs: HTTP Error 429: Too Many Requests"
+  "ok": true,
+  "jobs": 68
  },
  "workday:bakerhughes": {
   "ok": false,
@@ -296,7 +296,7 @@
   "error": "https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/jobs/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:dow": {
-  "ok": false,
-  "error": "https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs: HTTP Error 429: Too Many Requests"
+  "ok": true,
+  "jobs": 140
  }
 }
