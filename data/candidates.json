@@ -1,13 +1,49 @@
 {
- "generated_at": "2026-12-07T01:51:54+00:00",
+ "generated_at": "2026-12-07T23:49:23+00:00",
  "stats": {
-  "raw": 7318,
-  "candidates": 14,
-  "new": 4,
+  "raw": 7293,
+  "candidates": 12,
+  "new": 2,
   "sources_ok": 71,
   "sources_total": 75
  },
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "tbo",
+   "title": "Accounts Payable Coordinator",
+   "url": "https://himalayas.app/companies/tbo/jobs/accounts-payable-coordinator?utm_source=api",
+   "location": "Argentina",
+   "remote": true,
+   "posted_at": "2026-12-07T12:27:08+00:00",
+   "description": "The Accounts Payable Coordinator owns the day-to-day process for paying interpreters, translators, and other vendors accurately, on time, and according to approved terms. This role maintains reliable financial records, resolves discrepancies, and gives the Director of Finance and Accounting clear visibility into upcoming payments. We expect initiative, careful judgment, and consistent follow-through so routine accounts payable work moves forward with minimal supervision. Working Hours: Monday to Friday, 8:00 a.m. to 5:00 p.m. Pacific Time. Strong English communication skills are required. Responsibilities: Invoice Review and Processing: Receive, review, and enter vendor invoices in QuickBooks Online, maintaining accurate dates, due dates, amounts, expense coding, and supporting records. Match charges to approved vendor rates, assignment or project records, completed services, and applicable approvals. Verify hours, fees, reimbursements, and adjustments. Identify duplicate invoices, incorrect charges, and missing information. Work with vendors and internal teams to resolve discrepancies before payment. Payment Coordination: Prepare payment schedules and batches according to approved terms, established payment cycles, and the Director's cash-planning guidance. Obtain required approvals, process authorized payments through approved systems, and retain payment confirmations and a clear approval record. Track overdue, failed, rejected, or returned payments. Follow each issue throu",
+   "salary": "",
+   "score": 79,
+   "region": "Argentina",
+   "flags": [],
+   "key": "cd8f248ded60043c",
+   "first_seen": "2026-12-07T23:49:23+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "CNT Management Consulting",
+   "title": "SAP (Senior) Project Manager (all genders) - Location Mainz, Munich, Hamburg, Du",
+   "url": "https://himalayas.app/companies/cnt-management-consulting/jobs/sap-senior-project-manager-all-genders-location-mainz-munich-hamburg-du?utm_source=api",
+   "location": "Germany",
+   "remote": true,
+   "posted_at": "2026-12-07T11:25:19+00:00",
+   "description": "What your tasks are: You manage, plan and control our national and international SAP projects You are responsible for the success of the project in terms of customer satisfaction and profitability You are responsible for scheduling and budgeting, as well as for calculating the costs of the projects You are responsible for the quality of the performance of your project teams and monitor their capacity utilisation You contribute your knowledge and experience to the Competence Team You will actively participate in PreSales and drive the further development of the projects You take on professional responsibility in mentoring and coaching young professionals You will drive your own further training in hard and soft skills What experience you should have: Several years of experience in managing SAP projects and experience with S/4HANA. Comprehensive understanding of integration processes and a good overview of the SAP system landscape Independent, customer- and solution-oriented working style Knowledge of the SAP Activate method Experience in other project management methods (e.g. PMI, IPMA or Prince2) and interest in agile process models (e.g. SCRUM) Interest in new technologies Motivation for continuous further education, both soft and hard skills Willingness to travel and negotiation skills in German and English What we offer: Flexible working across all CNT locations, with remote working options tailored to your individual needs Continuous learning and development through train",
+   "salary": "",
+   "score": 59,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "acd380a273fee494",
+   "first_seen": "2026-12-07T23:49:23+00:00",
+   "is_new": true
+  },
   {
    "source": "himalayas",
    "company": "Wikimedia Foundation",
@@ -23,61 +59,7 @@
    "flags": [],
    "key": "5c2901e4173fd74f",
    "first_seen": "2026-12-07T01:51:54+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "GE Vernova",
-   "title": "Lean Sourcing Specialist",
-   "url": "https://himalayas.app/companies/ge-vernova/jobs/lean-sourcing-specialist?utm_source=api",
-   "location": "Hungary",
-   "remote": true,
-   "posted_at": "2026-12-06T23:27:10+00:00",
-   "description": "Job Description Summary Job Description Key Responsibilities Lead Kaizen (continuous improvement) events, Value Stream Mapping workshops, and structured problem-solving sessions with sourcing leaders and teams. Build standard work, process documentation, and governance across Sourcing Operations. Map current and future-state processes in SAP Signavio and identify automation and process mining opportunities. Coach sourcing professionals and leaders on Lean methodologies and tools, including Root Cause Analysis, 5 Whys, Fishbone Diagrams, waste identification, 5S, visual management, and daily management. Create the Lean roadmap and guide transformation initiatives through to completion. Track and share business impact using dashboards and analytics. Share best practices with global sourcing teams. Partner with cross-functional teams to improve safety, quality, delivery, cost, productivity, compliance, and customer experience. Qualifications You are a collaborative coach who builds trust with stakeholders and enjoys solving practical process problems. Required Significant experience in sourcing, supply chain, operations, Lean, or process improvement Experience leading Lean or continuous improvement activities, such as Kaizen or Value Stream Mapping Ability to influence stakeholders at all levels Structured problem-solving skills Bachelor or Master's degree in Operations Management, Business Administration, Supply Chain Management, or a related field Travel Requirements: Up to 20",
-   "salary": "",
-   "score": 69,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "308fba33a50dd38c",
-   "first_seen": "2026-12-07T01:51:54+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Talan",
-   "title": "Consultant fonctionnel SAP MM/VIM - H/F",
-   "url": "https://himalayas.app/companies/talan/jobs/consultant-fonctionnel-sap-mm-vim-h-f?utm_source=api",
-   "location": "France",
-   "remote": true,
-   "posted_at": "2026-12-06T22:03:11+00:00",
-   "description": "Télétravail possible partout en France 🎯 Votre mission En rejoignant notre communauté d’experts SAP, vous interviendrez en contexte multi-clients sur des missions de conseil de bout en bout : Analyse des besoins métiers Recommandations et mise en œuvre de solutions fonctionnelles et techniques Accompagnement tout au long du cycle de vie SAP 👤 Votre profil Vous êtes notre futur(e) collègue si vous avez : ✔️ 4 ans d’expérience minimum comme consultant fonctionnel SAP logistique ✔️ la capacité de paramétrer en toute autonomie le module MM ✔️ une expérience confirmée dans le déploiement de la solution OpenText VIM ✔️ une veille active sur S/4HANA et Fiori ✔️ une bonne compréhension des méthodologies projets et des processus métiers ✔️ des connaissances en FI et/ou une appétence technique seraient un vrai plus … et surtout : vous n’aimez pas la routine ! 🌟 Pourquoi nous rejoindre ? Chez Talan , vous trouverez bien plus qu’un poste : Une entreprise reconnue experte SAP , capable de répondre à toutes les solutions du marché Un environnement stimulant avec des projets innovants et variés Une équipe passionnée, ouverte au partage et à la créativité Un accompagnement personnalisé et des parcours de formation/mentorat (notamment pour les femmes dans la tech) 🎁 Nos avantages Télétravail jusqu’à 100 % selon les missions (+ prime équipement 100 €) Actionnariat salarié Tickets restaurant, mutuelle, prime vacances, transport 50 % Primes de cooptation jusqu’à 4 000 € Congé maternité : retour ",
-   "salary": "",
-   "score": 67,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "124a9da43b185c3b",
-   "first_seen": "2026-12-07T01:51:54+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Utopia Co-Living",
-   "title": "OS&E Procurement Manager (Hospitality)",
-   "url": "https://himalayas.app/companies/utopia-co-living/jobs/os-e-procurement-manager-hospitality?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted_at": "2026-12-07T01:29:38+00:00",
-   "description": "We are looking for a technically strong, detail-oriented, and commercially savvy OS&E Procurement Manager to join our high-end hospitality team. In this role, you will lead the end-to-end procurement of OS&E (Operating Supplies & Equipment) for ultra-luxury hospitality projects — from concept alignment through sourcing, logistics, installation, and operational handover. You will work closely with design teams, operators, project managers, contractors, suppliers, and logistics partners to ensure all OS&E packages meet the highest standards of quality, brand alignment, budget control, and operational efficiency, particularly in complex and remote locations. Responsibilities Lead OS&E procurement strategy in line with brand standards and budgets Manage sourcing, supplier negotiations, and cost optimization Own budgets, track spend, and identify risks and savings Ensure alignment with design, operations, and regulations Oversee logistics, delivery, and installation across projects Support pre-opening and ensure smooth operational handover Act as key liaison with operators, brands, and suppliers Requirements Relevant degree (Hospitality, Supply Chain, Procurement, or similar) 8 to 12 years of OS&E procurement experience in luxury hospitality Experience working with high-end hotel brands Strong budgeting, negotiation, and pre-opening experience International sourcing and logistics experience Fluent English (Spanish or Portuguese is a plus) Originally posted on Himalayas",
-   "salary": "",
-   "score": 42,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority",
-    "Pide 12+ años"
-   ],
-   "key": "dea1ed23ab920899",
-   "first_seen": "2026-12-07T01:51:54+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "ashby:elevenlabs",
@@ -86,10 +68,10 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
    "location": "London, Ireland, Australia, New York, Poland, Singapore, United Kingdom",
    "remote": true,
-   "posted_at": "2026-11-30T20:13:57.547000+00:00",
+   "posted_at": "2026-12-07T21:17:13.445000+00:00",
    "description": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\n\nWe have expanded from voice into three main platforms:\n\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n\n - ElevenAPI gives developers access to our leading AI audio foundational models.\n\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n\n\n\n\nHOW WE WORK\n\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is a",
    "salary": "",
-   "score": 68,
+   "score": 73,
    "region": "Europa (UE)",
    "flags": [
     "Puede pedir más seniority"
@@ -135,25 +117,6 @@
    "is_new": false
   },
   {
-   "source": "ashby:kraken.com",
-   "company": "Kraken",
-   "title": "Affiliate Operations Specialist, Consumer",
-   "url": "https://jobs.ashbyhq.com/kraken.com/f2e86226-5a6a-4291-be0b-33ab3558c06b",
-   "location": "United Kingdom, Brazil, Ireland, Romania, Cyprus, Switzerland, Portugal, Lithuania, Czech Republic, Chile",
-   "remote": true,
-   "posted_at": "2026-12-04T15:43:45.185000+00:00",
-   "description": "BUILDING THE FUTURE OF OPEN FINANCE\n\n\nPayward - the parent company behind Kraken, NinjaTrader, Breakout,  xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.\n\n\n\n\n\n\nTHE TEAM\n\nFounded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.\n\nThis role sits within our Consumer Growth team. This is an individual contributor role with end-to-end ownership of the operational backbone of the Kraken Consumer affiliate program, including the platform, tracking, reporting, compliance and payments. You'll own processes and projects from start to finish, partnering closely with Affiliate Managers, Marketing Technology and Data Analysis to improve the accuracy, speed and scale of the program.\n\n \n\n\n\n\nTHE OPPORTUNITY\n\nPlatform & partner operations\n\n - Run day-to-day Impact.com administration: partner account setup, tracking-link QA, commission and payout-structure updates\n\n - Handle partner onboarding admin: intake, vetting and scoring support, contracts and documentation\n\n - Coordinate launch logistics for new partners: briefs, newsletters, creative asset delivery\n\n - Maintain part",
-   "salary": "",
-   "score": 48,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 15+ años"
-   ],
-   "key": "280cf28a8b2b2595",
-   "first_seen": "2026-12-04T19:07:58+00:00",
-   "is_new": false
-  },
-  {
    "source": "ashby:modal",
    "company": "Modal",
    "title": "Revenue Operations",
@@ -192,6 +155,25 @@
    "is_new": false
   },
   {
+   "source": "ashby:kraken.com",
+   "company": "Kraken",
+   "title": "Affiliate Operations Specialist, Consumer",
+   "url": "https://jobs.ashbyhq.com/kraken.com/f2e86226-5a6a-4291-be0b-33ab3558c06b",
+   "location": "United Kingdom, Brazil, Ireland, Romania, Cyprus, Switzerland, Portugal, Lithuania, Czech Republic, Chile",
+   "remote": true,
+   "posted_at": "2026-12-04T15:43:45.185000+00:00",
+   "description": "BUILDING THE FUTURE OF OPEN FINANCE\n\n\nPayward - the parent company behind Kraken, NinjaTrader, Breakout,  xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.\n\n\n\n\n\n\nTHE TEAM\n\nFounded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.\n\nThis role sits within our Consumer Growth team. This is an individual contributor role with end-to-end ownership of the operational backbone of the Kraken Consumer affiliate program, including the platform, tracking, reporting, compliance and payments. You'll own processes and projects from start to finish, partnering closely with Affiliate Managers, Marketing Technology and Data Analysis to improve the accuracy, speed and scale of the program.\n\n \n\n\n\n\nTHE OPPORTUNITY\n\nPlatform & partner operations\n\n - Run day-to-day Impact.com administration: partner account setup, tracking-link QA, commission and payout-structure updates\n\n - Handle partner onboarding admin: intake, vetting and scoring support, contracts and documentation\n\n - Coordinate launch logistics for new partners: briefs, newsletters, creative asset delivery\n\n - Maintain part",
+   "salary": "",
+   "score": 43,
+   "region": "Europa (UE)",
+   "flags": [
+    "Pide 15+ años"
+   ],
+   "key": "280cf28a8b2b2595",
+   "first_seen": "2026-12-04T19:07:58+00:00",
+   "is_new": false
+  },
+  {
    "source": "greenhouse:ebanx",
    "company": "EBANX",
    "title": "Treasury Specialist",
@@ -206,25 +188,6 @@
    "flags": [],
    "key": "2fb1ce57d08422fc",
    "first_seen": "2026-11-11T00:39:53+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Helen of Troy",
-   "title": "Sales Operations Specialist",
-   "url": "https://himalayas.app/companies/helen-of-troy/jobs/sales-operations-specialist?utm_source=api",
-   "location": "United Kingdom",
-   "remote": true,
-   "posted_at": "2026-12-06T17:53:33+00:00",
-   "description": "Sales Operations Specialist- Osprey and Hydro Flask Our Home & Outdoor division is united by thoughtful design and lasting quality. From kitchens to campsites, we provide consumers with premium, innovative products for life -- in and out of the home. This business unit includes our OXO, Osprey, and Hydro Flask brands, and this role may support one or more of these brands. Look around your home, and you'll find us everywhere, in your kitchen, living room, bedroom, and bathroom. We are already making your everyday lives better. We are powered by knowledgeable, enthusiastic, and forward-thinking people committed to developing a culture of inclusion. Whether you are just starting your career or in need of a challenge, we recognize, develop, and empower talent! Position: Sales Operations Specialist Department : BtoB Sales, Home and Outdoor Work Location: London, UK - Hybrid (3 days per week in office) Type: full time, permanent role Please note: This role will be fully remote until our London office opens and become a Hybrid role from What you will be doing: The Sales Operations Specialist supports commercial execution by connecting Sales with cross-functional teams, providing insight to drive financial targets and business KPIs. The role supports forecasting, order book performance, seasonal readiness and continuous improvement of B2B platforms across the Home and Outdoor brands. Revenue Planning & Commercial Analysis Preparing, reviewing, and distributing recurring unit and reve",
-   "salary": "",
-   "score": 41,
-   "region": "Reino Unido",
-   "flags": [
-    "Requiere visa UK"
-   ],
-   "key": "2b4a09bde714cec3",
-   "first_seen": "2026-12-06T18:43:18+00:00",
    "is_new": false
   },
   {
