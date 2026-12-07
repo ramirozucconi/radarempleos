@@ -13,7 +13,7 @@
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 366
+  "jobs": 369
  },
  "ashby:kraken.com": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 667
+  "jobs": 666
  },
  "greenhouse:brex": {
   "ok": true,
@@ -185,7 +185,7 @@
  },
  "greenhouse:ripple": {
   "ok": true,
-  "jobs": 106
+  "jobs": 104
  },
  "greenhouse:scaleai": {
   "ok": true,
@@ -193,7 +193,7 @@
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 750
+  "jobs": 751
  },
  "himalayas:SAP": {
   "ok": true,
@@ -284,8 +284,8 @@
   "jobs": 100
  },
  "workday:assurant": {
-  "ok": true,
-  "jobs": 68
+  "ok": false,
+  "error": "https://assurant.wd1.myworkdayjobs.com/wday/cxs/assurant/assurant_careers/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:bakerhughes": {
   "ok": false,
@@ -296,7 +296,7 @@
   "error": "https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/jobs/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:dow": {
-  "ok": true,
-  "jobs": 140
+  "ok": false,
+  "error": "https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs: HTTP Error 429: Too Many Requests"
  }
 }
