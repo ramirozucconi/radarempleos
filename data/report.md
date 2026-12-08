@@ -1,12 +1,24 @@
-# Radar de Empleos — 2026-12-07 23:49 UTC
+# Radar de Empleos — 2026-12-08 21:56 UTC
 
-Fuentes OK: 71/75 · Candidatos: 12 · Nuevos en esta corrida: 2
+Fuentes OK: 71/75 · Candidatos: 24 · Nuevos en esta corrida: 14
 
 | Nuevo | Puntaje | Título | Empresa | Región | Ubicación |
 |---|---|---|---|---|---|
-| ✅ | 79 | [Accounts Payable Coordinator](https://himalayas.app/companies/tbo/jobs/accounts-payable-coordinator?utm_source=api) | tbo | Argentina | Argentina |
-| ✅ | 59 | [SAP (Senior) Project Manager (all genders) - Location Mainz, Munich, Hamburg, Du](https://himalayas.app/companies/cnt-management-consulting/jobs/sap-senior-project-manager-all-genders-location-mainz-munich-hamburg-du?utm_source=api) | CNT Management Consulting | Europa (UE) | Germany |
-|  | 87 | [Senior Procurement Specialist](https://himalayas.app/companies/wikimedia-foundation/jobs/senior-procurement-specialist?utm_source=api) | Wikimedia Foundation | Europa (UE) | Brazil, Canada, Colombia, France, German |
+| ✅ | 75 | [SAP VIM (S4/Hana) Consultor *** REMOTO](https://himalayas.app/companies/grupo-digital/jobs/sap-vim-s4-hana-consultor-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 73 | [SAP MM+ARIBA Consultor ** Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-mm-ariba-consultor-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 67 | [SAP BASIS multicliente ** remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-basis-multicliente-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 67 | [O2C Specialist Credit Control AR](https://himalayas.app/companies/customs-support-group/jobs/o2c-specialist-credit-control-ar?utm_source=api) | Customs Support Group | Europa (UE) | Poland |
+| ✅ | 65 | [Data Analyst - Treasury](https://himalayas.app/companies/teya/jobs/data-analyst-treasury?utm_source=api) | Teya | Reino Unido | United Kingdom |
+| ✅ | 63 | [Consultor/a SAP EWM (Remoto)](https://himalayas.app/companies/grupo-digital/jobs/consultor-a-sap-ewm-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 63 | [SAP IS-U "datos maestros" * Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-is-u-datos-maestros-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 63 | [SAP HANA PP Consultant * Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-hana-pp-consultant-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 63 | [Consultor/a SAP FI (S4H/Central Finance) Remoto](https://himalayas.app/companies/grupo-digital/jobs/consultor-a-sap-fi-s4h-central-finance-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 51 | [SAP PO Consultant expert ** remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-po-consultant-expert-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 48 | [SAP FI-CA / IS-U Utilities *** Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-fi-ca-is-u-utilities-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
+| ✅ | 39 | [Deal Desk Analyst](https://weworkremotely.com/remote-jobs/keeper-security-deal-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Latinoamérica | Anywhere in the World |
+| ✅ | 36 | [Sales Operations Manager | United States | Remote](https://weworkremotely.com/remote-jobs/grafana-labs-sales-operations-manager-united-states-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs) | Grafana Labs | Latinoamérica | Anywhere in the World |
+| ✅ | 35 | [Chargeback Operations Analyst](https://weworkremotely.com/remote-jobs/sezzle-chargeback-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Latinoamérica | Anywhere in the World |
+|  | 79 | [Accounts Payable Coordinator](https://himalayas.app/companies/tbo/jobs/accounts-payable-coordinator?utm_source=api) | tbo | Argentina | Argentina |
 |  | 73 | [Billing Operations Manager](https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613) | Elevenlabs | Europa (UE) | London, Ireland, Australia, New York, Po |
 |  | 64 | [Senior BI Analyst (12-Month Contract)](https://ripple.com/careers/all-jobs/job/8439357?gh_jid=8439357) | Ripple  | Reino Unido | London, UK, London, United Kingdom |
 |  | 56 | [Revenue Operations](https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f) | Modal | Europa (UE) | Stockholm, Sweden |
