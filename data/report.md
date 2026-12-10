@@ -1,26 +1,24 @@
-# Radar de Empleos — 2026-12-08 21:56 UTC
+# Radar de Empleos — 2026-12-10 00:53 UTC
 
-Fuentes OK: 71/75 · Candidatos: 24 · Nuevos en esta corrida: 14
+Fuentes OK: 71/75 · Candidatos: 22 · Nuevos en esta corrida: 12
 
 | Nuevo | Puntaje | Título | Empresa | Región | Ubicación |
 |---|---|---|---|---|---|
-| ✅ | 75 | [SAP VIM (S4/Hana) Consultor *** REMOTO](https://himalayas.app/companies/grupo-digital/jobs/sap-vim-s4-hana-consultor-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 73 | [SAP MM+ARIBA Consultor ** Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-mm-ariba-consultor-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 67 | [SAP BASIS multicliente ** remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-basis-multicliente-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 67 | [O2C Specialist Credit Control AR](https://himalayas.app/companies/customs-support-group/jobs/o2c-specialist-credit-control-ar?utm_source=api) | Customs Support Group | Europa (UE) | Poland |
-| ✅ | 65 | [Data Analyst - Treasury](https://himalayas.app/companies/teya/jobs/data-analyst-treasury?utm_source=api) | Teya | Reino Unido | United Kingdom |
-| ✅ | 63 | [Consultor/a SAP EWM (Remoto)](https://himalayas.app/companies/grupo-digital/jobs/consultor-a-sap-ewm-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 63 | [SAP IS-U "datos maestros" * Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-is-u-datos-maestros-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 63 | [SAP HANA PP Consultant * Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-hana-pp-consultant-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 63 | [Consultor/a SAP FI (S4H/Central Finance) Remoto](https://himalayas.app/companies/grupo-digital/jobs/consultor-a-sap-fi-s4h-central-finance-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 51 | [SAP PO Consultant expert ** remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-po-consultant-expert-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 48 | [SAP FI-CA / IS-U Utilities *** Remoto](https://himalayas.app/companies/grupo-digital/jobs/sap-fi-ca-is-u-utilities-remoto?utm_source=api) | Grupo Digital | Europa (UE) | Spain |
-| ✅ | 39 | [Deal Desk Analyst](https://weworkremotely.com/remote-jobs/keeper-security-deal-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Latinoamérica | Anywhere in the World |
-| ✅ | 36 | [Sales Operations Manager | United States | Remote](https://weworkremotely.com/remote-jobs/grafana-labs-sales-operations-manager-united-states-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs) | Grafana Labs | Latinoamérica | Anywhere in the World |
-| ✅ | 35 | [Chargeback Operations Analyst](https://weworkremotely.com/remote-jobs/sezzle-chargeback-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Latinoamérica | Anywhere in the World |
-|  | 79 | [Accounts Payable Coordinator](https://himalayas.app/companies/tbo/jobs/accounts-payable-coordinator?utm_source=api) | tbo | Argentina | Argentina |
+| ✅ | 68 | [Senior Business Intelligence Analyst-FRANUI LATAM](https://himalayas.app/companies/chocolates-rapanui/jobs/senior-business-intelligence-analyst-franui-latam?utm_source=api) | Chocolates Rapanui | Argentina | Argentina |
+| ✅ | 64 | [Senior Business Analyst](https://himalayas.app/companies/sedona-digital/jobs/senior-business-analyst-1999448107?utm_source=api) | Sedona Digital | Europa (UE) | Romania |
+| ✅ | 63 | [SAP FS-PM - 6 Months Contract](https://himalayas.app/companies/belmont-lavan-ltd/jobs/sap-fs-pm-6-months-contract?utm_source=api) | Belmont Lavan Ltd | Europa (UE) | Netherlands |
+| ✅ | 63 | [Consultor Funcional SAP GRC (Teletrabajo)](https://himalayas.app/companies/grupo-ns/jobs/consultor-funcional-sap-grc-teletrabajo?utm_source=api) | Grupo NS | Europa (UE) | Spain |
+| ✅ | 63 | [Consultor/a SAP Cloud for Manufacturing for Plannig](https://himalayas.app/companies/experience-it/jobs/consultor-a-sap-cloud-for-manufacturing-for-plannig?utm_source=api) | Experience IT | Europa (UE) | Spain |
+| ✅ | 62 | [Analista Funcional / Business Analyst. Lending (Préstamos Corporativos) - Remoto](https://himalayas.app/companies/experience-it/jobs/analista-funcional-business-analyst-lending-prestamos-corporativos-remoto?utm_source=api) | Experience IT | Europa (UE) | Spain |
+| ✅ | 57 | [Product Owner - Digital Purchase Apps](https://himalayas.app/companies/nielseniq/jobs/product-owner-digital-purchase-apps?utm_source=api) | NielsenIQ | Europa (UE) | Portugal |
+| ✅ | 57 | [Senior Data Analyst](https://himalayas.app/companies/nuitee/jobs/senior-data-analyst?utm_source=api) | Nuitée | Europa (UE) | Albania, Andorra, Austria, Belarus, Belg |
+| ✅ | 50 | [SAP PMO Lead - Any location UK](https://himalayas.app/companies/tenthpin/jobs/sap-pmo-lead-any-location-uk?utm_source=api) | Tenthpin | Reino Unido | United Kingdom |
+| ✅ | 44 | [SAP Development Team Lead with German](https://himalayas.app/companies/nagarro/jobs/sap-development-team-lead-with-german-3844377290?utm_source=api) | Nagarro | Europa (UE) | Romania |
+| ✅ | 44 | [SAP Development Team Lead with German](https://himalayas.app/companies/nagarro/jobs/sap-development-team-lead-with-german?utm_source=api) | Nagarro | Europa (UE) | Poland |
+| ✅ | 42 | [Strategy & Operations Analyst](https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a) | tryjeeves | Argentina | Argentina, AR |
 |  | 73 | [Billing Operations Manager](https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613) | Elevenlabs | Europa (UE) | London, Ireland, Australia, New York, Po |
 |  | 64 | [Senior BI Analyst (12-Month Contract)](https://ripple.com/careers/all-jobs/job/8439357?gh_jid=8439357) | Ripple  | Reino Unido | London, UK, London, United Kingdom |
+|  | 63 | [Data Analyst](https://himalayas.app/companies/everway/jobs/data-analyst-9140153020?utm_source=api) | Everway | Reino Unido | United Kingdom |
 |  | 56 | [Revenue Operations](https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f) | Modal | Europa (UE) | Stockholm, Sweden |
 |  | 47 | [Revenue Operations](https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4) | Modal | Reino Unido | London |
 |  | 46 | [International Expansion Operations Associate](https://www.coinbase.com/careers/positions/8402367?gh_jid=8402367) | Coinbase | Reino Unido | Remote - UK, UK - Remote Zone 1 (Job Req |
