@@ -9,11 +9,11 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 84
+  "jobs": 83
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 337
+  "jobs": 334
  },
  "ashby:kraken.com": {
   "ok": true,
@@ -41,19 +41,19 @@
  },
  "ashby:n8n": {
   "ok": true,
-  "jobs": 84
+  "jobs": 80
  },
  "ashby:notion": {
   "ok": true,
-  "jobs": 172
+  "jobs": 171
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 904
+  "jobs": 902
  },
  "ashby:perplexity": {
   "ok": true,
-  "jobs": 146
+  "jobs": 147
  },
  "ashby:pinecone": {
   "ok": true,
@@ -109,7 +109,7 @@
  },
  "getonbrd:operaciones": {
   "ok": true,
-  "jobs": 47
+  "jobs": 46
  },
  "getonbrd:power bi": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 239
+  "jobs": 238
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -133,7 +133,7 @@
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 285
+  "jobs": 288
  },
  "greenhouse:caylent": {
   "ok": true,
@@ -193,7 +193,7 @@
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 732
+  "jobs": 730
  },
  "himalayas:SAP": {
   "ok": true,
@@ -284,8 +284,8 @@
   "jobs": 100
  },
  "workday:assurant": {
-  "ok": true,
-  "jobs": 67
+  "ok": false,
+  "error": "https://assurant.wd1.myworkdayjobs.com/wday/cxs/assurant/assurant_careers/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:bakerhughes": {
   "ok": false,
