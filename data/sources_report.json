@@ -13,7 +13,7 @@
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 341
+  "jobs": 338
  },
  "ashby:kraken.com": {
   "ok": true,
@@ -21,7 +21,7 @@
  },
  "ashby:langchain": {
   "ok": true,
-  "jobs": 106
+  "jobs": 105
  },
  "ashby:linear": {
   "ok": true,
@@ -37,11 +37,11 @@
  },
  "ashby:modal": {
   "ok": true,
-  "jobs": 64
+  "jobs": 65
  },
  "ashby:n8n": {
   "ok": true,
-  "jobs": 78
+  "jobs": 76
  },
  "ashby:notion": {
   "ok": true,
@@ -49,11 +49,11 @@
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 902
+  "jobs": 905
  },
  "ashby:perplexity": {
   "ok": true,
-  "jobs": 146
+  "jobs": 145
  },
  "ashby:pinecone": {
   "ok": true,
@@ -65,7 +65,7 @@
  },
  "ashby:ramp": {
   "ok": true,
-  "jobs": 185
+  "jobs": 184
  },
  "ashby:runway": {
   "ok": true,
@@ -73,15 +73,15 @@
  },
  "ashby:supabase": {
   "ok": true,
-  "jobs": 82
+  "jobs": 81
  },
  "ashby:synthesia": {
   "ok": true,
-  "jobs": 18
+  "jobs": 16
  },
  "ashby:truelogic": {
   "ok": true,
-  "jobs": 83
+  "jobs": 75
  },
  "ashby:vercel": {
   "ok": true,
@@ -105,11 +105,11 @@
  },
  "getonbrd:finanzas": {
   "ok": true,
-  "jobs": 11
+  "jobs": 13
  },
  "getonbrd:operaciones": {
   "ok": true,
-  "jobs": 38
+  "jobs": 40
  },
  "getonbrd:power bi": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 230
+  "jobs": 229
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,19 +129,19 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 720
+  "jobs": 719
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 273
+  "jobs": 272
  },
  "greenhouse:caylent": {
   "ok": true,
-  "jobs": 43
+  "jobs": 46
  },
  "greenhouse:coinbase": {
   "ok": true,
-  "jobs": 225
+  "jobs": 223
  },
  "greenhouse:consensys": {
   "ok": true,
@@ -149,11 +149,11 @@
  },
  "greenhouse:cookunity": {
   "ok": true,
-  "jobs": 139
+  "jobs": 138
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 782
+  "jobs": 779
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -177,7 +177,7 @@
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 95
+  "jobs": 94
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -189,11 +189,11 @@
  },
  "greenhouse:scaleai": {
   "ok": true,
-  "jobs": 165
+  "jobs": 164
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 736
+  "jobs": 738
  },
  "himalayas:SAP": {
   "ok": true,
@@ -225,7 +225,7 @@
  },
  "lever:RyzLabs": {
   "ok": true,
-  "jobs": 35
+  "jobs": 36
  },
  "lever:binance": {
   "ok": true,
@@ -233,7 +233,7 @@
  },
  "lever:crypto": {
   "ok": true,
-  "jobs": 99
+  "jobs": 101
  },
  "lever:tryjeeves": {
   "ok": true,
@@ -241,43 +241,43 @@
  },
  "remotive:SAP": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:accounts payable": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:billing": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:business analyst": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:data analyst": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:finance operations": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:power bi": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:procurement": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:purchasing": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "remotive:revenue operations": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "rss:https://weworkremotely.com/remote-jobs.rss": {
   "ok": true,
