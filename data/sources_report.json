@@ -13,7 +13,7 @@
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 334
+  "jobs": 321
  },
  "ashby:kraken.com": {
   "ok": true,
@@ -21,7 +21,7 @@
  },
  "ashby:langchain": {
   "ok": true,
-  "jobs": 106
+  "jobs": 107
  },
  "ashby:linear": {
   "ok": true,
@@ -45,11 +45,11 @@
  },
  "ashby:notion": {
   "ok": true,
-  "jobs": 170
+  "jobs": 171
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 903
+  "jobs": 894
  },
  "ashby:perplexity": {
   "ok": true,
@@ -61,11 +61,11 @@
  },
  "ashby:posthog": {
   "ok": true,
-  "jobs": 11
+  "jobs": 10
  },
  "ashby:ramp": {
   "ok": true,
-  "jobs": 185
+  "jobs": 184
  },
  "ashby:runway": {
   "ok": true,
@@ -77,7 +77,7 @@
  },
  "ashby:synthesia": {
   "ok": true,
-  "jobs": 16
+  "jobs": 15
  },
  "ashby:truelogic": {
   "ok": true,
@@ -105,7 +105,7 @@
  },
  "getonbrd:finanzas": {
   "ok": true,
-  "jobs": 13
+  "jobs": 12
  },
  "getonbrd:operaciones": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 227
+  "jobs": 220
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 719
+  "jobs": 720
  },
  "greenhouse:brex": {
   "ok": true,
@@ -141,7 +141,7 @@
  },
  "greenhouse:coinbase": {
   "ok": true,
-  "jobs": 224
+  "jobs": 225
  },
  "greenhouse:consensys": {
   "ok": true,
@@ -149,11 +149,11 @@
  },
  "greenhouse:cookunity": {
   "ok": true,
-  "jobs": 138
+  "jobs": 137
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 778
+  "jobs": 773
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -177,7 +177,7 @@
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 94
+  "jobs": 96
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -189,11 +189,11 @@
  },
  "greenhouse:scaleai": {
   "ok": true,
-  "jobs": 162
+  "jobs": 161
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 738
+  "jobs": 737
  },
  "himalayas:SAP": {
   "ok": true,
@@ -233,7 +233,7 @@
  },
  "lever:crypto": {
   "ok": true,
-  "jobs": 101
+  "jobs": 103
  },
  "lever:tryjeeves": {
   "ok": true,
