@@ -1,13 +1,49 @@
 {
- "generated_at": "2026-12-17T16:31:38+00:00",
+ "generated_at": "2026-12-17T23:37:10+00:00",
  "stats": {
-  "raw": 7163,
-  "candidates": 14,
-  "new": 4,
+  "raw": 7148,
+  "candidates": 13,
+  "new": 2,
   "sources_ok": 71,
   "sources_total": 75
  },
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "Leggett & Platt",
+   "title": "Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HU)",
+   "url": "https://himalayas.app/companies/leggett-platt/jobs/senior-business-analyst-supply-chain-remote-other-not-applicable-hu?utm_source=api",
+   "location": "Hungary",
+   "remote": true,
+   "posted_at": "2026-12-17T15:15:57+00:00",
+   "description": "We, at Leggett & Platt , Inc., are searching for a Sr. Business Analyst - Supply Chain within our global IT team to help support our automotive business. Did you know we are the world’s leading designer and manufacturer of seating support and comfort systems for transportation manufacturers, as well as tier one and two suppliers within the automotive industry? Our automotive products fall into four primary groups: Seating and Lumbar support, Wireless Charging, Motors and Actuators, and Mechanical Cables. If you join our team, your work will ensure people across the world have a little more comfort in their lives. As a Sr. Business Analyst - Supply Chain you will have the opportunity to lead the analysis, design, optimization, and support of manufacturing and supply chain business processes within Microsoft Dynamics 365 Finance & Operations. This role serves as the primary liaison between manufacturing operations, supply chain stakeholders, and technical teams to ensure production processes are effectively enabled through D365 F&O solutions. The Senior Business Analyst - Supply Chain will play a critical role in system implementations, enhancements, integrations, business transformation projects, and ongoing operational support. So, what will you be doing as a Sr. Business Analyst - Supply Chain? Serve as the technical owner for assigned Manufacturing and Supply Chain business processes, ensuring solutions align with operational objectives, scalability requirements, and enterp",
+   "salary": "",
+   "score": 61,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "632daf97eca3eb25",
+   "first_seen": "2026-12-17T23:37:10+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Leggett & Platt",
+   "title": "Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)",
+   "url": "https://himalayas.app/companies/leggett-platt/jobs/senior-business-analyst-finance-remote-other-not-applicable-hu?utm_source=api",
+   "location": "Hungary",
+   "remote": true,
+   "posted_at": "2026-12-17T20:12:59+00:00",
+   "description": "We, at Leggett & Platt Inc., are searching for a Sr. Business Analyst - Finance within our global IT team to help support our Automotive business. Did you know we are the world’s leading designer and manufacturer of seating support and comfort systems for transportation manufacturers, as well as tier one and two suppliers within the automotive industry? Our automotive products fall into four primary groups: Seating and Lumbar support, Wireless Charging, Motors and Actuators, and Mechanical Cables. If you join our team, your work will ensure people across the world have a little more comfort in their lives. As a Sr. Business Analyst - Finance, you will have the opportunity to support the continued rollout of Dynamics 365 Finance & Operations across multiple locations throughout Europe, with the potential to support future deployments in Asia. They will partner with business stakeholders, regional finance teams, implementation partners, compliance teams, and technical resources to ensure finance processes are designed, configured, tested, and deployed in alignment with global standards and local statutory requirements. So, what will you be doing as a Sr. Business Analyst - Finance? Lead D365 F&O Finance workstreams for multi-country ERP deployments, providing ownership of solution quality, business alignment, and delivery outcomes. Facilitate business process analysis workshops, requirements gathering sessions, Fit/Gap assessments, and solution design reviews with global and re",
+   "salary": "",
+   "score": 59,
+   "region": "Europa (UE)",
+   "flags": [
+    "Pide 10+ años"
+   ],
+   "key": "e805bd2d48eb9614",
+   "first_seen": "2026-12-17T23:37:10+00:00",
+   "is_new": true
+  },
   {
    "source": "himalayas",
    "company": "Venon Solutions",
@@ -23,60 +59,7 @@
    "flags": [],
    "key": "b65216f47f5ab333",
    "first_seen": "2026-12-17T16:31:38+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "GoFasti",
-   "title": "1218 - Data Analyst",
-   "url": "https://himalayas.app/companies/gofasti/jobs/1218-data-analyst?utm_source=api",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-   "remote": true,
-   "posted_at": "2026-12-17T04:59:04+00:00",
-   "description": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti , a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an English-fluent Data Analyst , based in Latin America, available to work remotely. We are looking for someone with exceptional communication and relationship-building skills, who embraces changes while maintaining strong attention to detail. An interested and proactive person, who's constantly learning and improving their skills. Are you the one we are looking for? Responsibilities: Own product analytics across our mobile apps and web/browser products: activation, feature adoption, onboarding drop-off, engagement and retention Act as the primary analytics partner for product owners, shaping roadmap priorities with data Build analytical frameworks that help product teams make data-informed decisions on new and existing features, from pre-launch sizing to post-launch impact Turn ambiguous product questions into concrete analyses and clear recommendations Partner with product managers on event tracking plans and instrumentation QA so new features are measurable from day one Own A/B tests and feature experiments end to end: hypothesis, power analysis, readout and ship decision Use AI tools to automate recurring reporting and speed up insight generation Build self-serve reporting so product owners can answer their own questions without waiting on the",
-   "salary": "USD 2500–3000 al año",
-   "score": 65,
-   "region": "Argentina",
-   "flags": [],
-   "key": "f9a176e6439eaf6b",
-   "first_seen": "2026-12-17T16:31:38+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "NRB Group",
-   "title": "Business Analyst with Data Background - EU Institution 90% remote",
-   "url": "https://himalayas.app/companies/nrb-group/jobs/business-analyst-with-data-background-eu-institution-90-remote?utm_source=api",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-   "remote": true,
-   "posted_at": "2026-12-17T06:54:37+00:00",
-   "description": "Joining KEYES means giving purpose to your talent. Who are we? KEYES is a dynamic global organization that takes pride in being the trusted partner of EU Institutions. KEYES supports private and public organizations in Belgium and across Europe in their digital transformation by combining business expertise, technological mastery, and a long-term vision. With strong commitment to excellence and a 30-years track record of delivering high-quality solutions, we are dedicated to supporting the growth and success of our clients. Our Mission is to help our clients keep up with the challenges of digital transformation by providing the right talent at the right time for the right job. To this end, we are constantly looking for talented professionals who are interested in working on challenging international projects and able to deliver high-quality results within multicultural environments. Our services include (but are not limited to) modernization of solutions, digital workspaces, cloud technologies and IT security . Our Headquarters are in Brussels and we have active accounts and offices across Europe (i.e. Luxembourg, Amsterdam, Athens, Stockholm, Geneva). We support large enterprises, the public sector, healthcare organizations, and SMEs in all their digital challenges : Infrastructure & Cloud Solutions, Cybersecurity Solutions, Business Software Solutions, Mainframe Solutions, Data & AI Solutions, Advisory Solutions, and Staffing Solutions. More information: Is this YOU? For on",
-   "salary": "",
-   "score": 62,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "f144e6775b1deff4",
-   "first_seen": "2026-12-17T16:31:38+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Leggett & Platt",
-   "title": "Senior Business Analyst - Supply Chain (REMOTE, Remote, GB)",
-   "url": "https://himalayas.app/companies/leggett-platt/jobs/senior-business-analyst-supply-chain-remote-remote-gb?utm_source=api",
-   "location": "United Kingdom",
-   "remote": true,
-   "posted_at": "2026-12-17T02:35:12+00:00",
-   "description": "We, at Leggett Dynamics, are searching for a Sr. Business Analyst - Supply Chain within our global IT team to help support our automotive business. Did you know we are the world’s leading designer and manufacturer of seating support and comfort systems for transportation manufacturers, as well as tier one and two suppliers within the automotive industry? Our automotive products fall into four primary groups: Seating and Lumbar support, Wireless Charging, Motors and Actuators, and Mechanical Cables. If you join our team, your work will ensure people across the world have a little more comfort in their lives. As a Sr. Business Analyst - Supply Chain you will have the opportunity to lead the analysis, design, optimization, and support of manufacturing and supply chain business processes within Microsoft Dynamics 365 Finance & Operations. This role serves as the primary liaison between manufacturing operations, supply chain stakeholders, and technical teams to ensure production processes are effectively enabled through D365 F&O solutions. The Senior Business Analyst - Supply Chain will play a critical role in system implementations, enhancements, integrations, business transformation projects, and ongoing operational support. So, what will you be doing as a Sr. Business Analyst - Supply Chain? Serve as the technical owner for assigned Manufacturing and Supply Chain business processes, ensuring solutions align with operational objectives, scalability requirements, and enterprise s",
-   "salary": "",
-   "score": 52,
-   "region": "Reino Unido",
-   "flags": [
-    "Requiere visa UK"
-   ],
-   "key": "b6575615d91a28d4",
-   "first_seen": "2026-12-17T16:31:38+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "himalayas",
@@ -115,23 +98,6 @@
    "is_new": false
   },
   {
-   "source": "himalayas",
-   "company": "PSI CRO",
-   "title": "Data Analyst",
-   "url": "https://himalayas.app/companies/psi-cro/jobs/data-analyst?utm_source=api",
-   "location": "Latvia",
-   "remote": true,
-   "posted_at": "2026-12-16T20:33:33+00:00",
-   "description": "As a Data Analyst , you will turn data into clear, reliable insights that support informed decisions across the organization. You will collaborate with business and technical teams to understand data needs, ensure data quality, and deliver accurate analyses and visualizations. Full-time permanent employment based in Latvia You will: Collect, prepare, and analyze data to support operational and strategic needs Perform ad hoc data queries to address emerging questions Validate datasets, reports, and dashboards to ensure accuracy, completeness, and alignment with PSI standards Develop data visualizations Collaborate with internal and external stakeholders to resolve data-related issues Work with department representatives to define requirements, identify data sources, and design metrics tracking Bachelor's degree or an equivalent combination of education, training and experience that presents the required knowledge, skills and abilities Minimum of one year of experience in data analysis (in Data Analyst or BI Specialist capacity) Full working proficiency in English Experience as a Database Developer is a plus Strong command of database query languages, with T‑SQL as a minimum requirement Experience with data processing and basic tools for data analysis and transformation Experience in using visualization tools and ability to create clear and comprehensive data visualizations (experience with Qlik is an advantage) Stable, privately-owned company, organically growing since 1995 Op",
-   "salary": "",
-   "score": 64,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "3c0beadd0a3f6528",
-   "first_seen": "2026-12-17T01:24:34+00:00",
-   "is_new": false
-  },
-  {
    "source": "greenhouse:stripe",
    "company": "Stripe",
    "title": "Strategy & Operations Business Partner, International Renewals",
@@ -149,20 +115,42 @@
    "is_new": false
   },
   {
-   "source": "greenhouse:stripe",
-   "company": "Stripe",
-   "title": "Sales Strategy & Operations, Sales Strategy & Operations Analyst",
-   "url": "https://stripe.com/jobs/search?gh_jid=8484847",
-   "location": "Dublin , Ireland Locations",
-   "remote": null,
-   "posted_at": "2026-12-14T17:41:46-05:00",
-   "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team The Global GTM Operations team is responsible for overall productivity and effectiveness of the sales organization, partnering closely with the sales team and teams across Stripe to drive initiatives. Within this, the Global Sales, Strategy & Operations organization is at the forefront of driving revenue and growth. This is an incredible opportunity to be part of the EMEA Sales Strategy and Operations team that plays an integral role in shaping and executing GTM strategies with Sales leaders of the EMEA business. You will work with senior Sales leadership and the broader Sales team to drive the overall productivity and effectiveness of the segment. Responsibilities include go-to-market design, resource planning, quota setting and management, sales process optimization and business analytics. You will also partner with key cross-functional stakeholders, including Finance & Strategy, Functional Sales Operations, Global Systems & Processes, and the Strat",
+   "source": "himalayas",
+   "company": "Leggett & Platt",
+   "title": "Senior Business Analyst - Supply Chain (REMOTE, Remote, GB)",
+   "url": "https://himalayas.app/companies/leggett-platt/jobs/senior-business-analyst-supply-chain-remote-remote-gb?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-17T02:35:12+00:00",
+   "description": "We, at Leggett Dynamics, are searching for a Sr. Business Analyst - Supply Chain within our global IT team to help support our automotive business. Did you know we are the world’s leading designer and manufacturer of seating support and comfort systems for transportation manufacturers, as well as tier one and two suppliers within the automotive industry? Our automotive products fall into four primary groups: Seating and Lumbar support, Wireless Charging, Motors and Actuators, and Mechanical Cables. If you join our team, your work will ensure people across the world have a little more comfort in their lives. As a Sr. Business Analyst - Supply Chain you will have the opportunity to lead the analysis, design, optimization, and support of manufacturing and supply chain business processes within Microsoft Dynamics 365 Finance & Operations. This role serves as the primary liaison between manufacturing operations, supply chain stakeholders, and technical teams to ensure production processes are effectively enabled through D365 F&O solutions. The Senior Business Analyst - Supply Chain will play a critical role in system implementations, enhancements, integrations, business transformation projects, and ongoing operational support. So, what will you be doing as a Sr. Business Analyst - Supply Chain? Serve as the technical owner for assigned Manufacturing and Supply Chain business processes, ensuring solutions align with operational objectives, scalability requirements, and enterprise s",
    "salary": "",
-   "score": 49,
+   "score": 52,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK"
+   ],
+   "key": "b6575615d91a28d4",
+   "first_seen": "2026-12-17T16:31:38+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Fusion Consulting",
+   "title": "Senior SAP Logistics Project Manager in Pharma",
+   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-sap-logistics-project-manager-in-pharma-9936045740?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted_at": "2026-12-17T17:35:35+00:00",
+   "description": "We are looking for an experienced SAP Logistics Project Manager to lead SAP logistics and supply chain transformation initiatives within a complex pharmaceutical environment. The role focuses on managing SAP implementation, integration, and optimisation projects across warehouse management, inventory management, procurement, and distribution processes. You will be responsible for end-to-end project delivery, coordinating cross-functional teams, managing stakeholders, and ensuring SAP logistics solutions align with business requirements, operational objectives, and pharmaceutical regulatory standards. Key Responsibilities Lead end-to-end SAP logistics projects, including implementation, migration, integration, and optimisation initiatives. Manage project scope, timelines, budgets, resources, risks, and deliverables to ensure successful execution. Oversee SAP logistics workstreams involving SAP EWM, MM, WM, and related supply chain processes. Coordinate cross-functional teams, including SAP functional consultants, technical specialists, business stakeholders, and external vendors. Ensure alignment between SAP solutions and business requirements across warehouse management, procurement, inventory management, and distribution. Manage integration dependencies between SAP logistics modules and other enterprise systems. Lead project governance activities, including stakeholder reporting, risk management, and escalation processes. Oversee testing, data migration, deployment, and go-l",
+   "salary": "",
+   "score": 52,
    "region": "Europa (UE)",
-   "flags": [],
-   "key": "cd152d90e832d0bf",
-   "first_seen": "2026-12-15T07:38:40+00:00",
+   "flags": [
+    "Puede pedir más seniority",
+    "Pide 8+ años"
+   ],
+   "key": "65e840ebdb540470",
+   "first_seen": "2026-11-10T14:59:56+00:00",
    "is_new": false
   },
   {
@@ -185,6 +173,23 @@
    "is_new": false
   },
   {
+   "source": "greenhouse:stripe",
+   "company": "Stripe",
+   "title": "Sales Strategy & Operations, Sales Strategy & Operations Analyst",
+   "url": "https://stripe.com/jobs/search?gh_jid=8484847",
+   "location": "Dublin , Ireland Locations",
+   "remote": null,
+   "posted_at": "2026-12-14T17:41:46-05:00",
+   "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team The Global GTM Operations team is responsible for overall productivity and effectiveness of the sales organization, partnering closely with the sales team and teams across Stripe to drive initiatives. Within this, the Global Sales, Strategy & Operations organization is at the forefront of driving revenue and growth. This is an incredible opportunity to be part of the EMEA Sales Strategy and Operations team that plays an integral role in shaping and executing GTM strategies with Sales leaders of the EMEA business. You will work with senior Sales leadership and the broader Sales team to drive the overall productivity and effectiveness of the segment. Responsibilities include go-to-market design, resource planning, quota setting and management, sales process optimization and business analytics. You will also partner with key cross-functional stakeholders, including Finance & Strategy, Functional Sales Operations, Global Systems & Processes, and the Strat",
+   "salary": "",
+   "score": 44,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "cd152d90e832d0bf",
+   "first_seen": "2026-12-15T07:38:40+00:00",
+   "is_new": false
+  },
+  {
    "source": "ashby:kraken.com",
    "company": "Kraken",
    "title": "Affiliate Operations Specialist, Consumer",
@@ -201,23 +206,6 @@
    ],
    "key": "280cf28a8b2b2595",
    "first_seen": "2026-12-04T19:07:58+00:00",
-   "is_new": false
-  },
-  {
-   "source": "lever:RyzLabs",
-   "company": "RyzLabs",
-   "title": "Operations Associate",
-   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
-   "location": "Buenos Aires, AR",
-   "remote": null,
-   "posted_at": "2026-12-14T15:34:59.844000+00:00",
-   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "a73425a6c7623276",
-   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   },
   {
@@ -238,22 +226,20 @@
    "is_new": false
   },
   {
-   "source": "ashby:openai",
-   "company": "Openai",
-   "title": "Privacy Operations Analyst",
-   "url": "https://jobs.ashbyhq.com/openai/6b8c6731-9bf0-4a0a-8e2f-46662f5a5073",
-   "location": "Dublin, Ireland, Ireland",
-   "remote": true,
-   "posted_at": "2026-11-17T21:24:20.132000+00:00",
-   "description": "About the Team\n\nRegulatory & Privacy Operations sits within User Safety & Risk Operations (USRO), part of OpenAI’s broader User Operations organization. We build and run the operational programs that protect user rights and support OpenAI’s legal, regulatory & privacy obligations across its products and developer tools.\n\nWe partner with Legal, Privacy Engineering, Product, Policy, Governance, Risk & Compliance, Support Operations, and external vendors to resolve sensitive cases and build reliable, scalable operations. Our remit spans privacy, online safety, AI regulation, and intellectual property.\n\nAbout the Role\n\nWe are seeking an experienced Privacy Operations Analyst to own and evolve our global Privacy Operations workstream from Dublin. This individual contributor role combines hands-on management of complex privacy matters with accountability for operational health, vendor quality, and program improvement.\n\nYou will take end-to-end ownership of how privacy rights requests are received, assessed, routed, and resolved across a tiered operating model. You will partner closely with Privacy Legal, the Data Protection Officer’s office, Privacy Engineering, and operations teams to translate legal guidance into practical workflows and resolve issues that cross organizational boundaries.\n\nBeyond keeping operations healthy, you will set priorities and deliver improvements that reduce avoidable demand, strengthen controls, and enable safe automation. We are looking for someone who",
+   "source": "lever:RyzLabs",
+   "company": "RyzLabs",
+   "title": "Operations Associate",
+   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
+   "location": "Buenos Aires, AR",
+   "remote": null,
+   "posted_at": "2026-12-14T15:34:59.844000+00:00",
+   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
    "salary": "",
-   "score": 35,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 8+ años"
-   ],
-   "key": "f2221c5ceb84397a",
-   "first_seen": "2026-11-18T02:25:51+00:00",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a73425a6c7623276",
+   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   }
  ]
