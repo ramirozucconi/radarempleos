@@ -1,15 +1,16 @@
-# Radar de Empleos — 2026-12-16 19:54 UTC
+# Radar de Empleos — 2026-12-17 01:24 UTC
 
-Fuentes OK: 71/75 · Candidatos: 14 · Nuevos en esta corrida: 3
+Fuentes OK: 71/75 · Candidatos: 15 · Nuevos en esta corrida: 4
 
 | Nuevo | Puntaje | Título | Empresa | Región | Ubicación |
 |---|---|---|---|---|---|
-| ✅ | 63 | [Consultor/a sap brim](https://himalayas.app/companies/irium/jobs/consultor-a-sap-brim-4807071323?utm_source=api) | IRIUM | Europa (UE) | Spain |
-| ✅ | 61 | [SSU & Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or Hungarian Language](https://weworkremotely.com/remote-jobs/syneos-health-ssu-regulatory-coordinator-contract-management-assistant-italian-czech-or-hungarian-language?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Syneos Health | Europa (UE) | Europe Only |
-| ✅ | 59 | [Senior SAP Technical Project Manager (m/f/d)](https://himalayas.app/companies/leoni-ag/jobs/senior-sap-technical-project-manager-m-f-d?utm_source=api) | LEONI AG | Europa (UE) | Romania |
+| ✅ | 74 | [Vendor Management Specialist - IT](https://himalayas.app/companies/principal33-solutions/jobs/vendor-management-specialist-it?utm_source=api) | Principal33 Solutions | Europa (UE) | Romania, Spain |
+| ✅ | 64 | [Data Analyst](https://himalayas.app/companies/psi-cro/jobs/data-analyst?utm_source=api) | PSI CRO | Europa (UE) | Latvia |
+| ✅ | 64 | [Data Analyst](https://himalayas.app/companies/psi-cro/jobs/data-analyst-6985317663?utm_source=api) | PSI CRO | Europa (UE) | Estonia |
+| ✅ | 51 | [Procurement Manager for Construction and FF&E](https://himalayas.app/companies/utopia-co-living/jobs/procurement-manager-for-construction-and-ff-e?utm_source=api) | Utopia Co-Living | Europa (UE) | Spain |
 |  | 71 | [Sap Fi - Ca Consultant](https://himalayas.app/companies/irium/jobs/sap-fi-ca-consultant?utm_source=api) | IRIUM | Europa (UE) | Spain |
 |  | 64 | [Senior BI Analyst (12-Month Contract)](https://ripple.com/careers/all-jobs/job/8439357?gh_jid=8439357) | Ripple  | Reino Unido | London, UK, London, United Kingdom |
-|  | 60 | [[8SO] Senior Business Analyst – Identity & Infrastructure](https://himalayas.app/companies/software-mind/jobs/8so-senior-business-analyst-identity-infrastructure?utm_source=api) | Software Mind | Argentina | Anguilla, Antigua and Barbuda, Argentina |
+|  | 63 | [Consultor/a sap brim](https://himalayas.app/companies/irium/jobs/consultor-a-sap-brim-4807071323?utm_source=api) | IRIUM | Europa (UE) | Spain |
 |  | 56 | [Strategy & Operations Business Partner, International Renewals](https://stripe.com/jobs/search?gh_jid=8476324) | Stripe | Europa (UE) | Dublin, Ireland Locations |
 |  | 56 | [SAP MDM Business Partner Consultant](https://himalayas.app/companies/bosch-group/jobs/sap-mdm-business-partner-consultant?utm_source=api) | Bosch Group | Europa (UE) | Romania |
 |  | 49 | [Sales Strategy & Operations, Sales Strategy & Operations Analyst](https://stripe.com/jobs/search?gh_jid=8484847) | Stripe | Europa (UE) | Dublin , Ireland Locations |
