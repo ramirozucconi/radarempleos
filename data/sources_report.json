@@ -1,7 +1,7 @@
 {
  "ashby:Deepgram": {
   "ok": true,
-  "jobs": 38
+  "jobs": 36
  },
  "ashby:deel": {
   "ok": true,
@@ -9,15 +9,15 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 92
+  "jobs": 91
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 319
+  "jobs": 317
  },
  "ashby:kraken.com": {
   "ok": true,
-  "jobs": 44
+  "jobs": 43
  },
  "ashby:langchain": {
   "ok": true,
@@ -37,7 +37,7 @@
  },
  "ashby:modal": {
   "ok": true,
-  "jobs": 65
+  "jobs": 70
  },
  "ashby:n8n": {
   "ok": true,
@@ -45,15 +45,15 @@
  },
  "ashby:notion": {
   "ok": true,
-  "jobs": 172
+  "jobs": 173
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 900
+  "jobs": 909
  },
  "ashby:perplexity": {
   "ok": true,
-  "jobs": 152
+  "jobs": 153
  },
  "ashby:pinecone": {
   "ok": true,
@@ -65,7 +65,7 @@
  },
  "ashby:ramp": {
   "ok": true,
-  "jobs": 184
+  "jobs": 179
  },
  "ashby:runway": {
   "ok": true,
@@ -73,7 +73,7 @@
  },
  "ashby:supabase": {
   "ok": true,
-  "jobs": 81
+  "jobs": 82
  },
  "ashby:synthesia": {
   "ok": true,
@@ -81,7 +81,7 @@
  },
  "ashby:truelogic": {
   "ok": true,
-  "jobs": 82
+  "jobs": 74
  },
  "ashby:vercel": {
   "ok": true,
@@ -109,7 +109,7 @@
  },
  "getonbrd:operaciones": {
   "ok": true,
-  "jobs": 40
+  "jobs": 41
  },
  "getonbrd:power bi": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 216
+  "jobs": 207
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,11 +129,11 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 720
+  "jobs": 726
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 274
+  "jobs": 283
  },
  "greenhouse:caylent": {
   "ok": true,
@@ -141,11 +141,11 @@
  },
  "greenhouse:coinbase": {
   "ok": true,
-  "jobs": 223
+  "jobs": 221
  },
  "greenhouse:consensys": {
   "ok": true,
-  "jobs": 10
+  "jobs": 9
  },
  "greenhouse:cookunity": {
   "ok": true,
@@ -153,15 +153,15 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 751
+  "jobs": 748
  },
  "greenhouse:ebanx": {
   "ok": true,
-  "jobs": 45
+  "jobs": 46
  },
  "greenhouse:fireblocks": {
   "ok": true,
-  "jobs": 39
+  "jobs": 38
  },
  "greenhouse:gemini": {
   "ok": true,
@@ -173,7 +173,7 @@
  },
  "greenhouse:okx": {
   "ok": true,
-  "jobs": 410
+  "jobs": 412
  },
  "greenhouse:payoneer": {
   "ok": true,
@@ -189,11 +189,11 @@
  },
  "greenhouse:scaleai": {
   "ok": true,
-  "jobs": 153
+  "jobs": 152
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 740
+  "jobs": 742
  },
  "himalayas:SAP": {
   "ok": true,
@@ -225,7 +225,7 @@
  },
  "lever:RyzLabs": {
   "ok": true,
-  "jobs": 37
+  "jobs": 38
  },
  "lever:binance": {
   "ok": true,
@@ -292,8 +292,8 @@
   "error": "https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:chevron": {
-  "ok": true,
-  "jobs": 83
+  "ok": false,
+  "error": "https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/jobs/jobs: HTTP Error 429: Too Many Requests"
  },
  "workday:dow": {
   "ok": false,
