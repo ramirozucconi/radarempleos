@@ -1,71 +1,45 @@
 {
- "generated_at": "2026-12-18T23:41:22+00:00",
+ "generated_at": "2026-12-19T15:27:42+00:00",
  "stats": {
-  "raw": 7156,
-  "candidates": 14,
-  "new": 3,
+  "raw": 7152,
+  "candidates": 16,
+  "new": 2,
   "sources_ok": 71,
   "sources_total": 75
  },
  "jobs": [
   {
-   "source": "ashby:harvey",
-   "company": "Harvey",
-   "title": "Order to Cash Manager",
-   "url": "https://jobs.ashbyhq.com/harvey/eae3945d-6d94-4872-8d8e-b7a2669ec839",
-   "location": "Dublin",
+   "source": "himalayas",
+   "company": "B&A Consulting",
+   "title": "Data Analyst",
+   "url": "https://himalayas.app/companies/b-a-consulting/jobs/data-analyst?utm_source=api",
+   "location": "Italy",
    "remote": true,
-   "posted_at": "2026-12-18T19:10:05.232000+00:00",
-   "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\n\nROLE OVERVIEW\n\nThe Order to Cash Manager is a finance operations leader who will own and scale Harvey's end-to-end order-to-cash processes from Dublin. Sitting within the Order Management and Billing function, this role partners closely with Deal Desk, Revenue Accounting, Sales Opera",
+   "posted_at": "2026-12-18T22:11:23+00:00",
+   "description": "Chi siamo B&A Consulting è una Software House e Digital Company specializzata in soluzioni ICT, sviluppo software e consulenza tecnologica. Per un iprogetto in ambito Insurance , siamo alla ricerca di un/una Data Analyst con esperienza nell'analisi, elaborazione e visualizzazione dei dati e una conoscenza consolidata di Python e SQL. La persona selezionata contribuirà alla trasformazione dei dati in informazioni utili a supportare i processi di business e decisionali, collaborando con team tecnici e funzionali. Attività Analisi, elaborazione e interpretazione di dataset in ambito assicurativo. Estrazione e manipolazione dei dati attraverso SQL e Python. Pulizia, trasformazione e verifica della qualità dei dati mediante Pandas e NumPy. Realizzazione di dashboard, report e visualizzazioni attraverso Power BI e/o Tableau. Identificazione di anomalie, trend e correlazioni nei dati. Utilizzo di GitHub per il versionamento del codice e la collaborazione con il team. Supporto agli stakeholder nella comprensione e interpretazione delle informazioni elaborate. Competenze tecniche Diploma e/o laurea in Informatica, Cybersecurity o discipline affini. Almeno 3 anni di esperienza come Data Analyst . Pregressa esperienza nel settore assicurativo . Ottima conoscenza di Python e SQL . Esperienza nell'utilizzo delle librerie Pandas e NumPy . Esperienza con strumenti di data visualization. Conoscenza di Power BI e/o Tableau . Utilizzo di GitHub per il versionamento del codice. Buona conoscenza",
    "salary": "",
-   "score": 49,
+   "score": 70,
    "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "9771e2a4fce2256d",
-   "first_seen": "2026-12-18T23:41:22+00:00",
+   "flags": [],
+   "key": "651e29a899b9ea3b",
+   "first_seen": "2026-12-19T15:27:42+00:00",
    "is_new": true
   },
   {
    "source": "himalayas",
-   "company": "Keepgo",
-   "title": "Carrier Relations Manager – Telecom Procurement (Remote)",
-   "url": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
-   "location": "Worldwide",
+   "company": "Thynk",
+   "title": "Operations Analyst (B2B SaaS · remote)",
+   "url": "https://himalayas.app/companies/thynk/jobs/operations-analyst-b2b-saas-remote?utm_source=api",
+   "location": "Belgium, India, United Arab Emirates",
    "remote": true,
-   "posted_at": "2026-12-18T21:41:02+00:00",
-   "description": "Location: Remote, European time zone (UTC-1 to UTC+3) Employment: Full-time (170 hours/month), long-term Language: English – professional (C1+) Experience: 3+ years in telecom business development, carrier relations, wholesale or roaming About Keepgo Keepgo is a global connectivity platform that gives people, devices and robots mobile data, phone numbers and SMS around the world. Founded in 2010, Keepgo runs on its own network of local breakout points, giving phones, IoT devices and robots low-latency connectivity: mobile data in 150+ countries and real mobile phone numbers with SMS in selected countries. The Role We are now looking for a Carrier Relations Manager – Telecom Procurement (Remote) to grow our operator network. Our network is our product: you will decide which operators we work with and at what price. Every partner you sign widens our coverage, and every rate you negotiate goes straight into our margin. Responsibilities: Grow Keepgo's global network: build partnerships with mobile operators, MVNOs, roaming hubs and aggregators worldwide, from first contact to a signed agreement for data, voice and SMS. Negotiate and regularly renegotiate rates with all our operator partners. Handle the complex conversations – price rises, disputes, outages – calmly and with a win-win result. Build partnerships beyond buying: two-way deals, co-branded eSIM, swaps and cooperation with other telecom players. Review and negotiate the commercial terms of operator agreements together w",
+   "posted_at": "2026-12-18T23:18:24+00:00",
+   "description": "🌴 Why join Thynk ? Founded by a team of experienced SaaS founders and hospitality executives, Thynk is on a mission to revolutionize the 2T$ hospitality industry and become a new vertical SaaS giant. Our ambition is fuelled by a fantastic product built on top of the Salesforce platform and a spot on time to market. We raised a 13M$ Series A from high-profile VCs (NY+EU) to scale our operations and expand to the US. Your role is key at our stage to make sure we scale the right way, it is an opportunity to have a big impact on the company. Our customers are all over the world and so are we, with team members from 21 nationalities, based on 3 continents and 6 time zones - building a strong common culture while respecting the individual constraints of everyone in our remote-first environment. By joining the Thynk Team, you will recognise yourself in our values: Ambition - We think big and act boldly. We’re organized to move fast, scale quickly and set industry standards. Care - We believe in the power of being surrounded by a diverse international team of all-stars, who are caring about each other and our customers. We prioritize balance and wellbeing. Innovation - We look at the big picture to develop new solutions never done before. We believe in asking questions, challenging, and rarely taking no for an answer. We encourage our customers to do the same, and partner with them to bring forth this change. Service - We develop services for people whose businesses are, above all, a",
    "salary": "",
-   "score": 49,
-   "region": "Latinoamérica",
-   "flags": [
-    "Remoto global: confirmar que acepta Argentina",
-    "Puede pedir más seniority"
-   ],
-   "key": "977d869ca49c129f",
-   "first_seen": "2026-12-18T23:41:22+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "World Fuel Services",
-   "title": "Category Manager, Indirect Procurement – Marketing & Professional Services",
-   "url": "https://himalayas.app/companies/world-fuel-services/jobs/category-manager-indirect-procurement-marketing-professional-services?utm_source=api",
-   "location": "United Kingdom",
-   "remote": true,
-   "posted_at": "2026-12-18T13:47:41+00:00",
-   "description": "At World Fuel, our employees are the key to our global success. We are industry leaders due to the innumerable talents of our approximately 5000 strong professional team. Our people thrive in an entrepreneurial and culturally-diverse environment, where innovative thinking, collaboration and efficient execution are highly valued. Our high-performance culture is what allows us to drive sustained growth. Stronger together, we promote an environment where individuals can thrive. Primary Duties & Responsibilities: Lead the development and execution of category strategies for Indirect Procurement (Marketing & Professional Services categories), and supporting other Indirect categories, working with stakeholders to meet business needs and reduce costs. Utilize the most effective procurement methodologies—including RFIs, RFQs, and RFPs—to lead robust sourcing processes that support the business in identifying and selecting the most suitable providers for their needs. Develop and execute data-driven sourcing and negotiation strategies, lead cross-functional teams, and evaluate supplier risks to support aligned, strategic decision-making. Oversee the management of contract lifecycles, including renewals, amendments, and terminations, ensuring compliance with organizational policies and timelines. Collaborate with suppliers and internal stakeholders to define and align on requirements, negotiate terms and conditions, and establish key performance indicators (KPIs) to ensure successful ou",
-   "salary": "",
-   "score": 45,
-   "region": "Reino Unido",
-   "flags": [
-    "Requiere visa UK",
-    "Puede pedir más seniority",
-    "Pide 8+ años"
-   ],
-   "key": "9c63a2f756c18e38",
-   "first_seen": "2026-12-18T23:41:22+00:00",
+   "score": 46,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "1e9f36ea6cffd242",
+   "first_seen": "2026-12-19T15:27:42+00:00",
    "is_new": true
   },
   {
@@ -177,6 +151,45 @@
    "is_new": false
   },
   {
+   "source": "ashby:harvey",
+   "company": "Harvey",
+   "title": "Order to Cash Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/eae3945d-6d94-4872-8d8e-b7a2669ec839",
+   "location": "Dublin",
+   "remote": true,
+   "posted_at": "2026-12-18T19:10:05.232000+00:00",
+   "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\n\nROLE OVERVIEW\n\nThe Order to Cash Manager is a finance operations leader who will own and scale Harvey's end-to-end order-to-cash processes from Dublin. Sitting within the Order Management and Billing function, this role partners closely with Deal Desk, Revenue Accounting, Sales Opera",
+   "salary": "",
+   "score": 49,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "9771e2a4fce2256d",
+   "first_seen": "2026-12-18T23:41:22+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Keepgo",
+   "title": "Carrier Relations Manager – Telecom Procurement (Remote)",
+   "url": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
+   "location": "Worldwide",
+   "remote": true,
+   "posted_at": "2026-12-18T21:41:02+00:00",
+   "description": "Location: Remote, European time zone (UTC-1 to UTC+3) Employment: Full-time (170 hours/month), long-term Language: English – professional (C1+) Experience: 3+ years in telecom business development, carrier relations, wholesale or roaming About Keepgo Keepgo is a global connectivity platform that gives people, devices and robots mobile data, phone numbers and SMS around the world. Founded in 2010, Keepgo runs on its own network of local breakout points, giving phones, IoT devices and robots low-latency connectivity: mobile data in 150+ countries and real mobile phone numbers with SMS in selected countries. The Role We are now looking for a Carrier Relations Manager – Telecom Procurement (Remote) to grow our operator network. Our network is our product: you will decide which operators we work with and at what price. Every partner you sign widens our coverage, and every rate you negotiate goes straight into our margin. Responsibilities: Grow Keepgo's global network: build partnerships with mobile operators, MVNOs, roaming hubs and aggregators worldwide, from first contact to a signed agreement for data, voice and SMS. Negotiate and regularly renegotiate rates with all our operator partners. Handle the complex conversations – price rises, disputes, outages – calmly and with a win-win result. Build partnerships beyond buying: two-way deals, co-branded eSIM, swaps and cooperation with other telecom players. Review and negotiate the commercial terms of operator agreements together w",
+   "salary": "",
+   "score": 49,
+   "region": "Latinoamérica",
+   "flags": [
+    "Remoto global: confirmar que acepta Argentina",
+    "Puede pedir más seniority"
+   ],
+   "key": "977d869ca49c129f",
+   "first_seen": "2026-12-18T23:41:22+00:00",
+   "is_new": false
+  },
+  {
    "source": "greenhouse:coinbase",
    "company": "Coinbase",
    "title": "International Expansion Operations Associate",
@@ -193,6 +206,27 @@
    ],
    "key": "287e9256d01a0e93",
    "first_seen": "2026-11-19T18:58:32+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "World Fuel Services",
+   "title": "Category Manager, Indirect Procurement – Marketing & Professional Services",
+   "url": "https://himalayas.app/companies/world-fuel-services/jobs/category-manager-indirect-procurement-marketing-professional-services?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-18T13:47:41+00:00",
+   "description": "At World Fuel, our employees are the key to our global success. We are industry leaders due to the innumerable talents of our approximately 5000 strong professional team. Our people thrive in an entrepreneurial and culturally-diverse environment, where innovative thinking, collaboration and efficient execution are highly valued. Our high-performance culture is what allows us to drive sustained growth. Stronger together, we promote an environment where individuals can thrive. Primary Duties & Responsibilities: Lead the development and execution of category strategies for Indirect Procurement (Marketing & Professional Services categories), and supporting other Indirect categories, working with stakeholders to meet business needs and reduce costs. Utilize the most effective procurement methodologies—including RFIs, RFQs, and RFPs—to lead robust sourcing processes that support the business in identifying and selecting the most suitable providers for their needs. Develop and execute data-driven sourcing and negotiation strategies, lead cross-functional teams, and evaluate supplier risks to support aligned, strategic decision-making. Oversee the management of contract lifecycles, including renewals, amendments, and terminations, ensuring compliance with organizational policies and timelines. Collaborate with suppliers and internal stakeholders to define and align on requirements, negotiate terms and conditions, and establish key performance indicators (KPIs) to ensure successful ou",
+   "salary": "",
+   "score": 45,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK",
+    "Puede pedir más seniority",
+    "Pide 8+ años"
+   ],
+   "key": "9c63a2f756c18e38",
+   "first_seen": "2026-12-18T23:41:22+00:00",
    "is_new": false
   },
   {
@@ -232,23 +266,6 @@
    "is_new": false
   },
   {
-   "source": "lever:RyzLabs",
-   "company": "RyzLabs",
-   "title": "Operations Associate",
-   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
-   "location": "Buenos Aires, AR",
-   "remote": null,
-   "posted_at": "2026-12-14T15:34:59.844000+00:00",
-   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "a73425a6c7623276",
-   "first_seen": "2026-12-15T07:38:40+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:tryjeeves",
    "company": "tryjeeves",
    "title": "Operations Analyst",
@@ -263,6 +280,23 @@
    "flags": [],
    "key": "2007a65aa99cba20",
    "first_seen": "2026-12-11T03:23:58+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:RyzLabs",
+   "company": "RyzLabs",
+   "title": "Operations Associate",
+   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
+   "location": "Buenos Aires, AR",
+   "remote": null,
+   "posted_at": "2026-12-14T15:34:59.844000+00:00",
+   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a73425a6c7623276",
+   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   }
  ]
