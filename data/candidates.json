@@ -1,28 +1,30 @@
 {
- "generated_at": "2026-12-20T15:40:54+00:00",
+ "generated_at": "2026-12-20T23:31:34+00:00",
  "stats": {
-  "raw": 7153,
-  "candidates": 14,
-  "new": 6,
+  "raw": 7147,
+  "candidates": 13,
+  "new": 1,
   "sources_ok": 71,
   "sources_total": 75
  },
  "jobs": [
   {
    "source": "himalayas",
-   "company": "Massive Rocket",
-   "title": "Senior CRM Data Analyst",
-   "url": "https://himalayas.app/companies/massive-rocket/jobs/senior-crm-data-analyst-8725375328?utm_source=api",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+   "company": "Leggett & Platt",
+   "title": "Procurement Manager - Indirect & Operations (REMOTE, Other/Not Applicable, HU)",
+   "url": "https://himalayas.app/companies/leggett-platt/jobs/procurement-manager-indirect-operations-remote-other-not-applicable-hu?utm_source=api",
+   "location": "Hungary",
    "remote": true,
-   "posted_at": "2026-12-20T10:15:16+00:00",
-   "description": "Who Are Massive Rocket ? Massive Rocket is a rapidly scaling Braze and Snowflake agency on a mission to transform how digital marketing, product, and engineering teams connect. In just five years, we’ve grown at speed and are now gearing up for our next big milestone: hitting $100M in revenue. We build human experiences at scale, powered by cutting‑edge web, mobile, cloud, data, and AI technologies. If you’re excited by innovation, love solving complex challenges, and want to help shape the future of digital experiences, you’ll feel right at home here. Every role at Massive Rocket is entrepreneurial. The people who thrive here don’t just focus on their own remit — they understand the goals of the teams around them and actively contribute to the success of their colleagues, customers, and partners. We’re building a culture of ownership, collaboration, and growth, and we’re looking for people who want to make a real impact. Who Are We Looking to Add to Our Team? As a Senior CRM Data Analyst at Massive Rocket , you’ll be the single, hands-on owner of analytics for your client accounts. You’ll take a request from the client’s first message all the way to a readout without supervision, and your insights, outcomes reporting and strategic perspective will be something both our CRM team and our clients can trust. You’ll be part of our data team and work inside a CRM pod, where the pod’s Lead Consultant sets day-to-day priorities. You’ll partner closely with the Lead and Senior Consul",
+   "posted_at": "2026-12-20T18:54:48+00:00",
+   "description": "We, at Leggett Dynamics, are searching for a Procurement Manager - Indirect & Operations within our Purchasing team. Did you know we are the world’s leading designer and manufacturer of seating support and comfort systems for transportation manufacturers, as well as tier one and two suppliers within the automotive industry? That’s right! Our automotive products fall into four primary groups: Seating and Lumbar support, Motors, Actuators and Massage Systems. If you join our team, your work will ensure people across the world have a little more comfort in their lives. As Procurement Manager - Indirect & Operations, you will develop and execute regional procurement strategies for indirect materials, services, MRO, logistics, facilities, utilities and operational spend to ensure supply continuity, optimize total cost of ownership, reduce risk and deliver sustainable value across manufacturing and administrative operations. You will also partner with Category, Operations and other functions to align sourcing, contracts and supplier performance with business needs. In this role, you will: Develop and implement regional sourcing and supplier strategies for indirect materials, services, MRO, logistics, facilities, utilities and operational spend. Lead sourcing events, supplier selection and commercial negotiations, including preferred supplier arrangements and long-term agreements. Deliver annual cost savings and total-cost-of-ownership improvements through competitive sourcing, dema",
    "salary": "",
-   "score": 76,
+   "score": 65,
    "region": "Europa (UE)",
-   "flags": [],
-   "key": "0ebfd43234125c06",
-   "first_seen": "2026-12-20T15:40:54+00:00",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "1a886a19db273787",
+   "first_seen": "2026-12-20T23:31:34+00:00",
    "is_new": true
   },
   {
@@ -40,7 +42,7 @@
    "flags": [],
    "key": "e76d9b319f2d8250",
    "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "himalayas",
@@ -59,7 +61,7 @@
    ],
    "key": "4da32680eac4bf18",
    "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "himalayas",
@@ -76,41 +78,7 @@
    "flags": [],
    "key": "51e05548b898a609",
    "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Cision",
-   "title": "Sales Business Analyst",
-   "url": "https://himalayas.app/companies/cision/jobs/sales-business-analyst-3402032583?utm_source=api",
-   "location": "Bulgaria, Hungary",
-   "remote": true,
-   "posted_at": "2026-12-20T11:58:42+00:00",
-   "description": "At Cision , we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate. Join us in shaping the future of communication and building authentic connections that matter. Whether you're solving complex problems or driving bold innovations, your growth is our success, and together, we’ll create the conversations of tomorrow. Empower your impact at Cision . Be seen, be understood, be you. Currently we are looking for young and ambitious person to join our amazing team as Sales Business Analyst. This role is responsible for supporting sales and revenue teams through data analysis, reporting, process administration, and operational execution that improves visibility, consistency, and efficiency across the sales lifecycle. What You'll Do Support recurring and ad hoc reporting related to pipeline, bookings, forecasting, productivity, and performance metrics. Document standard operating procedures and ensure adherence to defined processes and controls. Perform other duties and responsibilities as required to support business needs. Maintain and validate sales data within CRM and related systems to ensure accuracy, completeness, and consistency. Assist in the administration of sales processes, in",
-   "salary": "",
-   "score": 61,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "5b5f4f0ebc9768b0",
-   "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "SkyCell AG",
-   "title": "Business Analyst",
-   "url": "https://himalayas.app/companies/skycell-ag/jobs/business-analyst?utm_source=api",
-   "location": "Netherlands, Poland, Romania, Spain, United Kingdom",
-   "remote": true,
-   "posted_at": "2026-12-20T08:06:46+00:00",
-   "description": "As a Business Analyst at SkyCell, you'll work closely with business teams, Product, Engineering and other stakeholders to analyse, improve and automate processes. You'll translate business needs into clear requirements and practical solutions, helping shape our products, support quality and improve how we deliver technology across the global pharmaceutical supply chain. 📍 Location: We are open to candidates based anywhere within the UK, Spain, Poland, Romania and the Netherlands with remote working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains. Why SkyCell? 🌱 Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare. 🚀 Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation. 🌎 Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work togethe",
-   "salary": "",
-   "score": 57,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "459f7a9648febc44",
-   "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "greenhouse:ripple",
@@ -129,6 +97,23 @@
    ],
    "key": "6e229d470a5d96f0",
    "first_seen": "2026-12-04T10:15:25+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Cision",
+   "title": "Sales Business Analyst",
+   "url": "https://himalayas.app/companies/cision/jobs/sales-business-analyst-3402032583?utm_source=api",
+   "location": "Bulgaria, Hungary",
+   "remote": true,
+   "posted_at": "2026-12-20T11:58:42+00:00",
+   "description": "At Cision , we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate. Join us in shaping the future of communication and building authentic connections that matter. Whether you're solving complex problems or driving bold innovations, your growth is our success, and together, we’ll create the conversations of tomorrow. Empower your impact at Cision . Be seen, be understood, be you. Currently we are looking for young and ambitious person to join our amazing team as Sales Business Analyst. This role is responsible for supporting sales and revenue teams through data analysis, reporting, process administration, and operational execution that improves visibility, consistency, and efficiency across the sales lifecycle. What You'll Do Support recurring and ad hoc reporting related to pipeline, bookings, forecasting, productivity, and performance metrics. Document standard operating procedures and ensure adherence to defined processes and controls. Perform other duties and responsibilities as required to support business needs. Maintain and validate sales data within CRM and related systems to ensure accuracy, completeness, and consistency. Assist in the administration of sales processes, in",
+   "salary": "",
+   "score": 61,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "5b5f4f0ebc9768b0",
+   "first_seen": "2026-12-20T15:40:54+00:00",
    "is_new": false
   },
   {
@@ -221,23 +206,6 @@
    "is_new": false
   },
   {
-   "source": "lever:tryjeeves",
-   "company": "tryjeeves",
-   "title": "Operations Analyst",
-   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
-   "location": "Argentina, AR",
-   "remote": null,
-   "posted_at": "2026-12-09T18:40:32.629000+00:00",
-   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "2007a65aa99cba20",
-   "first_seen": "2026-12-11T03:23:58+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:RyzLabs",
    "company": "RyzLabs",
    "title": "Operations Associate",
@@ -252,6 +220,23 @@
    "flags": [],
    "key": "a73425a6c7623276",
    "first_seen": "2026-12-15T07:38:40+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:tryjeeves",
+   "company": "tryjeeves",
+   "title": "Operations Analyst",
+   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
+   "location": "Argentina, AR",
+   "remote": null,
+   "posted_at": "2026-12-09T18:40:32.629000+00:00",
+   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "2007a65aa99cba20",
+   "first_seen": "2026-12-11T03:23:58+00:00",
    "is_new": false
   }
  ]
