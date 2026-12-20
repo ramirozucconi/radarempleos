@@ -45,11 +45,11 @@
  },
  "ashby:notion": {
   "ok": true,
-  "jobs": 173
+  "jobs": 172
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 906
+  "jobs": 904
  },
  "ashby:perplexity": {
   "ok": true,
@@ -109,7 +109,7 @@
  },
  "getonbrd:operaciones": {
   "ok": true,
-  "jobs": 41
+  "jobs": 40
  },
  "getonbrd:power bi": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 727
+  "jobs": 725
  },
  "greenhouse:brex": {
   "ok": true,
@@ -153,7 +153,7 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 745
+  "jobs": 744
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -161,7 +161,7 @@
  },
  "greenhouse:fireblocks": {
   "ok": true,
-  "jobs": 38
+  "jobs": 37
  },
  "greenhouse:gemini": {
   "ok": true,
@@ -173,11 +173,11 @@
  },
  "greenhouse:okx": {
   "ok": true,
-  "jobs": 413
+  "jobs": 412
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 97
+  "jobs": 96
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -241,43 +241,43 @@
  },
  "remotive:SAP": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:accounts payable": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:billing": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:business analyst": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:data analyst": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:finance operations": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:power bi": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:procurement": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:purchasing": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "remotive:revenue operations": {
   "ok": true,
-  "jobs": 13
+  "jobs": 14
  },
  "rss:https://weworkremotely.com/remote-jobs.rss": {
   "ok": true,
