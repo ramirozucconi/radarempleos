@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T23:31:34+00:00",
+ "generated_at": "2026-12-21T19:48:34+00:00",
  "stats": {
-  "raw": 7147,
-  "candidates": 13,
+  "raw": 7093,
+  "candidates": 10,
   "new": 1,
   "sources_ok": 71,
   "sources_total": 75
@@ -10,21 +10,19 @@
  "jobs": [
   {
    "source": "himalayas",
-   "company": "Leggett & Platt",
-   "title": "Procurement Manager - Indirect & Operations (REMOTE, Other/Not Applicable, HU)",
-   "url": "https://himalayas.app/companies/leggett-platt/jobs/procurement-manager-indirect-operations-remote-other-not-applicable-hu?utm_source=api",
-   "location": "Hungary",
+   "company": "Strada",
+   "title": "SAP ABAP HCM Consultant",
+   "url": "https://himalayas.app/companies/strada/jobs/sap-abap-hcm-consultant?utm_source=api",
+   "location": "Argentina",
    "remote": true,
-   "posted_at": "2026-12-20T18:54:48+00:00",
-   "description": "We, at Leggett Dynamics, are searching for a Procurement Manager - Indirect & Operations within our Purchasing team. Did you know we are the world’s leading designer and manufacturer of seating support and comfort systems for transportation manufacturers, as well as tier one and two suppliers within the automotive industry? That’s right! Our automotive products fall into four primary groups: Seating and Lumbar support, Motors, Actuators and Massage Systems. If you join our team, your work will ensure people across the world have a little more comfort in their lives. As Procurement Manager - Indirect & Operations, you will develop and execute regional procurement strategies for indirect materials, services, MRO, logistics, facilities, utilities and operational spend to ensure supply continuity, optimize total cost of ownership, reduce risk and deliver sustainable value across manufacturing and administrative operations. You will also partner with Category, Operations and other functions to align sourcing, contracts and supplier performance with business needs. In this role, you will: Develop and implement regional sourcing and supplier strategies for indirect materials, services, MRO, logistics, facilities, utilities and operational spend. Lead sourcing events, supplier selection and commercial negotiations, including preferred supplier arrangements and long-term agreements. Deliver annual cost savings and total-cost-of-ownership improvements through competitive sourcing, dema",
+   "posted_at": "2026-12-21T04:27:07+00:00",
+   "description": "Join us on a journey of endless possibilities At Strada , possibility isn’t just a promise – it’s the foundation of everything we do. We believe in unlocking potential for every colleague, creating a journey of growth, discovery, and impact. With the support, resources, and opportunities we provide, you’ll build a fulfilling future – working on meaningful projects that span industries and regions, contributing to outcomes that matter. Strada is a people, payroll, and technology leader simplifying international workforce management. Operating in 180+ countries, we design and deliver people-first solutions powered by cloud-based technology – helping organizations grow and enabling workforces to perform at their best. Learn more at RESPONSABILIDADES Manejo de tickets e incidentes Diseñar, desarrollar y mantener soluciones SAP ABAP dentro del módulo SAP HCM, con foco en Payroll y procesos de nómina Administrar incidentes reportados y realizar análisis técnicos y orientación sobre la forma técnica de implementarlo. Desarrollar programas ABAP siguiendo principios de programación orientada a objetos y programación estructurada, asegurando código reutilizable, escalable y de fácil mantenimiento. Crear y optimizar reports, clases, métodos, function modules, enhancements, BADIs y user exits vinculados a procesos de nómina. Trabajar con estructuras de datos complejas, numeradores, tablas internas, ALV y manejo eficiente de grandes volúmenes de información. Generar implementaciones fácil",
    "salary": "",
-   "score": 65,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "1a886a19db273787",
-   "first_seen": "2026-12-20T23:31:34+00:00",
+   "score": 70,
+   "region": "Argentina",
+   "flags": [],
+   "key": "28a4cf6902f2c5eb",
+   "first_seen": "2026-12-21T19:48:34+00:00",
    "is_new": true
   },
   {
@@ -46,25 +44,6 @@
   },
   {
    "source": "himalayas",
-   "company": "KreativeHR Services SRL",
-   "title": "Vendor Contract Management Specialist",
-   "url": "https://himalayas.app/companies/kreativehr-services-srl/jobs/vendor-contract-management-specialist?utm_source=api",
-   "location": "Romania",
-   "remote": true,
-   "posted_at": "2026-12-20T09:51:20+00:00",
-   "description": "Position Summary: The Vendor Contract Management Specialist ensures third parties vendors contract management of our client's group, in more than 13 countries worldwide, and through a centralized approach. He/she enforces efficient contract processing, which involves creating & updating contracts, collecting missing data and ensuring data quality through a strong alignment for complex contracts (mainly IT contracts) with Category Managers located in Paris, and with the P2P Order Managers located in Bucharest. Key Responsibilities: Global contract database monitoring Create contracts in the Easypics contract database tool Collect information and documents from different sources related to each PO & signed contract Check data quality & consistency for each contract Align with Category Managers/business owners/TPRM team for missing or non-qualitative information, where relevant Create the contract in Easypics and upload required documents, or update contracts for amendments Monitor contracts created in the contract database tool Build and extract reports from Easypics for business owners or local Head of Operations Perform follow up of in progress contracts backlog due to information missing, to ensure the completeness of the contract database Align with TPRM team related to data quality and provide any support to ensure TPRM team meets regulatory requirements with the contract database information Archive the terminated contracts after review of contracts in alignment with the ",
-   "salary": "",
-   "score": 67,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 10+ años"
-   ],
-   "key": "4da32680eac4bf18",
-   "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
    "company": "Effective People",
    "title": "Senior Financial Analyst (1-year contract, remote) (Poland, PL)",
    "url": "https://himalayas.app/companies/effective-people/jobs/senior-financial-analyst-1-year-contract-remote-poland-pl?utm_source=api",
@@ -78,6 +57,25 @@
    "flags": [],
    "key": "51e05548b898a609",
    "first_seen": "2026-12-20T15:40:54+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Leggett & Platt",
+   "title": "Procurement Manager - Indirect & Operations (REMOTE, Other/Not Applicable, HU)",
+   "url": "https://himalayas.app/companies/leggett-platt/jobs/procurement-manager-indirect-operations-remote-other-not-applicable-hu?utm_source=api",
+   "location": "Hungary",
+   "remote": true,
+   "posted_at": "2026-12-20T18:54:48+00:00",
+   "description": "We, at Leggett Dynamics, are searching for a Procurement Manager - Indirect & Operations within our Purchasing team. Did you know we are the world’s leading designer and manufacturer of seating support and comfort systems for transportation manufacturers, as well as tier one and two suppliers within the automotive industry? That’s right! Our automotive products fall into four primary groups: Seating and Lumbar support, Motors, Actuators and Massage Systems. If you join our team, your work will ensure people across the world have a little more comfort in their lives. As Procurement Manager - Indirect & Operations, you will develop and execute regional procurement strategies for indirect materials, services, MRO, logistics, facilities, utilities and operational spend to ensure supply continuity, optimize total cost of ownership, reduce risk and deliver sustainable value across manufacturing and administrative operations. You will also partner with Category, Operations and other functions to align sourcing, contracts and supplier performance with business needs. In this role, you will: Develop and implement regional sourcing and supplier strategies for indirect materials, services, MRO, logistics, facilities, utilities and operational spend. Lead sourcing events, supplier selection and commercial negotiations, including preferred supplier arrangements and long-term agreements. Deliver annual cost savings and total-cost-of-ownership improvements through competitive sourcing, dema",
+   "salary": "",
+   "score": 65,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "1a886a19db273787",
+   "first_seen": "2026-12-20T23:31:34+00:00",
    "is_new": false
   },
   {
@@ -97,40 +95,6 @@
    ],
    "key": "6e229d470a5d96f0",
    "first_seen": "2026-12-04T10:15:25+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Cision",
-   "title": "Sales Business Analyst",
-   "url": "https://himalayas.app/companies/cision/jobs/sales-business-analyst-3402032583?utm_source=api",
-   "location": "Bulgaria, Hungary",
-   "remote": true,
-   "posted_at": "2026-12-20T11:58:42+00:00",
-   "description": "At Cision , we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate. Join us in shaping the future of communication and building authentic connections that matter. Whether you're solving complex problems or driving bold innovations, your growth is our success, and together, we’ll create the conversations of tomorrow. Empower your impact at Cision . Be seen, be understood, be you. Currently we are looking for young and ambitious person to join our amazing team as Sales Business Analyst. This role is responsible for supporting sales and revenue teams through data analysis, reporting, process administration, and operational execution that improves visibility, consistency, and efficiency across the sales lifecycle. What You'll Do Support recurring and ad hoc reporting related to pipeline, bookings, forecasting, productivity, and performance metrics. Document standard operating procedures and ensure adherence to defined processes and controls. Perform other duties and responsibilities as required to support business needs. Maintain and validate sales data within CRM and related systems to ensure accuracy, completeness, and consistency. Assist in the administration of sales processes, in",
-   "salary": "",
-   "score": 61,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "5b5f4f0ebc9768b0",
-   "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Parexel",
-   "title": "Invoice Specialist/Financial Analyst - FSP",
-   "url": "https://himalayas.app/companies/parexel/jobs/invoice-specialist-financial-analyst-fsp?utm_source=api",
-   "location": "Poland, Romania, Serbia, South Africa, United Kingdom",
-   "remote": true,
-   "posted_at": "2026-12-19T15:39:02+00:00",
-   "description": "When our values align, there's no limit to what we can achieve. At Parexel , we all share the same goal - to improve the world's health. From clinical trials to regulatory, consulting, and market access, every clinical development solution we provide is underpinned by something special - a deep conviction in what we do. Each of us, no matter what we do at Parexel , contributes to the development of a therapy that ultimately will benefit a patient. We take our work personally, we do it with empathy and we're committed to making a difference. About Parexel Parexel is a leading global clinical development partner delivering insights-driven clinical and consulting solutions to the life sciences industry. With 22,000+ employees worldwide, we partner with biopharmaceutical companies and research sites to design and deliver patient-focused clinical trials that broaden access and make research a care option for anyone, anywhere. We work with focus, agility, and shared purpose - moving with urgency to address patient needs and accelerate the delivery of new therapies. We embrace bold thinking, adapt quickly to change, and continually raise the bar for the speed and quality of clinical research. We are expanding our team and seeking talented individuals to help drive industry leading innovation, With Heart. About the Role We are seeking an Invoice Specialist / Financial Analyst to join our team. As an Invoice Specialist / Financial Analyst, you will provide broad support to investigato",
-   "salary": "",
-   "score": 55,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "8d4be71b2fde86a6",
-   "first_seen": "2026-12-19T22:59:45+00:00",
    "is_new": false
   },
   {
@@ -160,7 +124,7 @@
    "posted_at": "2026-12-18T19:10:05.232000+00:00",
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\n\nROLE OVERVIEW\n\nThe Order to Cash Manager is a finance operations leader who will own and scale Harvey's end-to-end order-to-cash processes from Dublin. Sitting within the Order Management and Billing function, this role partners closely with Deal Desk, Revenue Accounting, Sales Opera",
    "salary": "",
-   "score": 49,
+   "score": 44,
    "region": "Europa (UE)",
    "flags": [
     "Puede pedir más seniority"
@@ -187,22 +151,20 @@
    "is_new": false
   },
   {
-   "source": "ashby:kraken.com",
-   "company": "Kraken",
-   "title": "Affiliate Operations Specialist, Consumer",
-   "url": "https://jobs.ashbyhq.com/kraken.com/f2e86226-5a6a-4291-be0b-33ab3558c06b",
-   "location": "United Kingdom, Brazil, Ireland, Romania, Cyprus, Switzerland, Portugal, Lithuania, Czech Republic, Chile",
-   "remote": true,
-   "posted_at": "2026-12-04T15:43:45.185000+00:00",
-   "description": "BUILDING THE FUTURE OF OPEN FINANCE\n\n\nPayward - the parent company behind Kraken, NinjaTrader, Breakout,  xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.\n\n\n\n\n\n\nTHE TEAM\n\nFounded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients.\n\nThis role sits within our Consumer Growth team. This is an individual contributor role with end-to-end ownership of the operational backbone of the Kraken Consumer affiliate program, including the platform, tracking, reporting, compliance and payments. You'll own processes and projects from start to finish, partnering closely with Affiliate Managers, Marketing Technology and Data Analysis to improve the accuracy, speed and scale of the program.\n\n \n\n\n\n\nTHE OPPORTUNITY\n\nPlatform & partner operations\n\n - Run day-to-day Impact.com administration: partner account setup, tracking-link QA, commission and payout-structure updates\n\n - Handle partner onboarding admin: intake, vetting and scoring support, contracts and documentation\n\n - Coordinate launch logistics for new partners: briefs, newsletters, creative asset delivery\n\n - Maintain part",
+   "source": "lever:tryjeeves",
+   "company": "tryjeeves",
+   "title": "Operations Analyst",
+   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
+   "location": "Argentina, AR",
+   "remote": null,
+   "posted_at": "2026-12-09T18:40:32.629000+00:00",
+   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
    "salary": "",
-   "score": 43,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 15+ años"
-   ],
-   "key": "280cf28a8b2b2595",
-   "first_seen": "2026-12-04T19:07:58+00:00",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "2007a65aa99cba20",
+   "first_seen": "2026-12-11T03:23:58+00:00",
    "is_new": false
   },
   {
@@ -220,23 +182,6 @@
    "flags": [],
    "key": "a73425a6c7623276",
    "first_seen": "2026-12-15T07:38:40+00:00",
-   "is_new": false
-  },
-  {
-   "source": "lever:tryjeeves",
-   "company": "tryjeeves",
-   "title": "Operations Analyst",
-   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
-   "location": "Argentina, AR",
-   "remote": null,
-   "posted_at": "2026-12-09T18:40:32.629000+00:00",
-   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "2007a65aa99cba20",
-   "first_seen": "2026-12-11T03:23:58+00:00",
    "is_new": false
   }
  ]
