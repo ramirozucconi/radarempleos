@@ -1,28 +1,67 @@
 {
- "generated_at": "2026-12-21T19:48:34+00:00",
+ "generated_at": "2026-12-22T02:07:50+00:00",
  "stats": {
-  "raw": 7093,
-  "candidates": 10,
-  "new": 1,
+  "raw": 7089,
+  "candidates": 12,
+  "new": 3,
   "sources_ok": 71,
   "sources_total": 75
  },
  "jobs": [
   {
    "source": "himalayas",
-   "company": "Strada",
-   "title": "SAP ABAP HCM Consultant",
-   "url": "https://himalayas.app/companies/strada/jobs/sap-abap-hcm-consultant?utm_source=api",
-   "location": "Argentina",
+   "company": "Inetum",
+   "title": "Consultor/a Senior SAP EWM",
+   "url": "https://himalayas.app/companies/inetum/jobs/consultor-a-senior-sap-ewm?utm_source=api",
+   "location": "Spain",
    "remote": true,
-   "posted_at": "2026-12-21T04:27:07+00:00",
-   "description": "Join us on a journey of endless possibilities At Strada , possibility isn’t just a promise – it’s the foundation of everything we do. We believe in unlocking potential for every colleague, creating a journey of growth, discovery, and impact. With the support, resources, and opportunities we provide, you’ll build a fulfilling future – working on meaningful projects that span industries and regions, contributing to outcomes that matter. Strada is a people, payroll, and technology leader simplifying international workforce management. Operating in 180+ countries, we design and deliver people-first solutions powered by cloud-based technology – helping organizations grow and enabling workforces to perform at their best. Learn more at RESPONSABILIDADES Manejo de tickets e incidentes Diseñar, desarrollar y mantener soluciones SAP ABAP dentro del módulo SAP HCM, con foco en Payroll y procesos de nómina Administrar incidentes reportados y realizar análisis técnicos y orientación sobre la forma técnica de implementarlo. Desarrollar programas ABAP siguiendo principios de programación orientada a objetos y programación estructurada, asegurando código reutilizable, escalable y de fácil mantenimiento. Crear y optimizar reports, clases, métodos, function modules, enhancements, BADIs y user exits vinculados a procesos de nómina. Trabajar con estructuras de datos complejas, numeradores, tablas internas, ALV y manejo eficiente de grandes volúmenes de información. Generar implementaciones fácil",
-   "salary": "",
-   "score": 70,
-   "region": "Argentina",
+   "posted_at": "2026-12-22T01:59:40+00:00",
+   "description": "Consultor/a Senior SAP EWM Consultor Senior especializado en SAP EWM, con sólida experiencia en implementación, configuración y optimización de soluciones de gestión de almacenes. Experto en diseño de estructuras organizativas, integración con otros módulos SAP y liderazgo de proyectos end-to-end en entornos complejos. Cuenta con enfoque funcional y técnico, capacidad analítica, orientación a resultados y habilidades para interactuar con stakeholders de negocio y equipos técnicos. Experiencia requerida •Más de 5 años de experiencia en SAP •Participación en mínimo 2–3 implementaciones completas (end-to-end) •Experiencia en proyectos de: •Implementación (Greenfield / Brownfield) •Rollouts internacionales •Soporte evolutivo (AMS) •Experiencia en sectores manufactura logística Conocimientos técnicos y funcionales Configuración de: •Estructura organizativa (Warehouse Number, Storage Types, Storage Sections, Bins) •Procesos de inbound (recepción, putaway) •Procesos de outbound (picking, packing, shipping) •Gestión de inventarios y conteos físicos •Manejo de HU (Handling Units) •Estrategias de almacenamiento y retiro •Integración con radiofrecuencia (RF) y movilidad •Configuración de Warehouse Monitor y alertas Integración con otros módulos Integración con: SAP S/4HANA SAP MM SAP SD SAP PP SAP TM Conocimiento de interfaces vía IDocs, RFC, APIs y middleware Responsabilidades clave Liderar el diseño y configuración de soluciones SAP EWM Definir y modelar estructuras organizativas del ",
+   "salary": "EUR 49000–49000 al año",
+   "score": 67,
+   "region": "Europa (UE)",
    "flags": [],
-   "key": "28a4cf6902f2c5eb",
-   "first_seen": "2026-12-21T19:48:34+00:00",
+   "key": "8c6c3a2d8e03e50f",
+   "first_seen": "2026-12-22T02:07:50+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "The Ardonagh Group",
+   "title": "Procurement Lead",
+   "url": "https://himalayas.app/companies/everywhen-co/jobs/procurement-lead?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-21T22:48:44+00:00",
+   "description": "Location: Remote (with occasional UK travel) Are you an experienced Procurement professional in Financial Services who enjoys building strong supplier relationships, driving efficiencies and finding smarter ways of working? If so, we'd love to hear from you! We have an exciting opportunity for a Procurement Lead to join our team. Working as part of our Procurement & Supplier Relationship Management (SRM) team, you'll play an important role in supporting procurement activities across the Group, ensuring we achieve value for money, manage supplier relationships effectively and maintain strong governance and compliance. This is a varied and rewarding role where you'll have the opportunity to take ownership of key procurement systems, lead projects, influence stakeholders and contribute to continuous improvement across the business. What you will do as a Procurement Lead: Contract Management: Take ownership of our Contract Management System (CMS), ensuring supplier contracts are accurately recorded, maintained and managed, including key renewal dates and contractual obligations. Procurement & Purchasing: Support the procurement and renewal of goods and services, including supplier selection, tendering processes, RFPs and contract negotiations to deliver value for money. Supplier Relationship Management: Build and maintain effective relationships with key suppliers, monitoring performance, identifying opportunities for improvement and ensuring agreed service levels are met. Stakeh",
+   "salary": "",
+   "score": 56,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK",
+    "Puede pedir más seniority"
+   ],
+   "key": "68ddd0471168d2cf",
+   "first_seen": "2026-12-22T02:07:50+00:00",
+   "is_new": true
+  },
+  {
+   "source": "ashby:harvey",
+   "company": "Harvey",
+   "title": "Order to Cash Manager",
+   "url": "https://jobs.ashbyhq.com/harvey/eae3945d-6d94-4872-8d8e-b7a2669ec839",
+   "location": "Dublin, Ireland",
+   "remote": true,
+   "posted_at": "2026-12-18T19:10:05.232000+00:00",
+   "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\n\nROLE OVERVIEW\n\nThe Order to Cash Manager is a finance operations leader who will own and scale Harvey's end-to-end order-to-cash processes from Dublin. Sitting within the Order Management and Billing function, this role partners closely with Deal Desk, Revenue Accounting, Sales Opera",
+   "salary": "",
+   "score": 44,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "65cd641abd84beaa",
+   "first_seen": "2026-12-22T02:07:50+00:00",
    "is_new": true
   },
   {
@@ -40,6 +79,23 @@
    "flags": [],
    "key": "e76d9b319f2d8250",
    "first_seen": "2026-12-20T15:40:54+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Strada",
+   "title": "SAP ABAP HCM Consultant",
+   "url": "https://himalayas.app/companies/strada/jobs/sap-abap-hcm-consultant?utm_source=api",
+   "location": "Argentina",
+   "remote": true,
+   "posted_at": "2026-12-21T04:27:07+00:00",
+   "description": "Join us on a journey of endless possibilities At Strada , possibility isn’t just a promise – it’s the foundation of everything we do. We believe in unlocking potential for every colleague, creating a journey of growth, discovery, and impact. With the support, resources, and opportunities we provide, you’ll build a fulfilling future – working on meaningful projects that span industries and regions, contributing to outcomes that matter. Strada is a people, payroll, and technology leader simplifying international workforce management. Operating in 180+ countries, we design and deliver people-first solutions powered by cloud-based technology – helping organizations grow and enabling workforces to perform at their best. Learn more at RESPONSABILIDADES Manejo de tickets e incidentes Diseñar, desarrollar y mantener soluciones SAP ABAP dentro del módulo SAP HCM, con foco en Payroll y procesos de nómina Administrar incidentes reportados y realizar análisis técnicos y orientación sobre la forma técnica de implementarlo. Desarrollar programas ABAP siguiendo principios de programación orientada a objetos y programación estructurada, asegurando código reutilizable, escalable y de fácil mantenimiento. Crear y optimizar reports, clases, métodos, function modules, enhancements, BADIs y user exits vinculados a procesos de nómina. Trabajar con estructuras de datos complejas, numeradores, tablas internas, ALV y manejo eficiente de grandes volúmenes de información. Generar implementaciones fácil",
+   "salary": "",
+   "score": 70,
+   "region": "Argentina",
+   "flags": [],
+   "key": "28a4cf6902f2c5eb",
+   "first_seen": "2026-12-21T19:48:34+00:00",
    "is_new": false
   },
   {
@@ -115,25 +171,6 @@
    "is_new": false
   },
   {
-   "source": "ashby:harvey",
-   "company": "Harvey",
-   "title": "Order to Cash Manager",
-   "url": "https://jobs.ashbyhq.com/harvey/eae3945d-6d94-4872-8d8e-b7a2669ec839",
-   "location": "Dublin",
-   "remote": true,
-   "posted_at": "2026-12-18T19:10:05.232000+00:00",
-   "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\n\nROLE OVERVIEW\n\nThe Order to Cash Manager is a finance operations leader who will own and scale Harvey's end-to-end order-to-cash processes from Dublin. Sitting within the Order Management and Billing function, this role partners closely with Deal Desk, Revenue Accounting, Sales Opera",
-   "salary": "",
-   "score": 44,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "9771e2a4fce2256d",
-   "first_seen": "2026-12-18T23:41:22+00:00",
-   "is_new": false
-  },
-  {
    "source": "greenhouse:stripe",
    "company": "Stripe",
    "title": "Sales Strategy & Operations, Sales Strategy & Operations Analyst",
@@ -147,6 +184,23 @@
    "region": "Europa (UE)",
    "flags": [],
    "key": "cd152d90e832d0bf",
+   "first_seen": "2026-12-15T07:38:40+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:RyzLabs",
+   "company": "RyzLabs",
+   "title": "Operations Associate",
+   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
+   "location": "Buenos Aires, AR",
+   "remote": null,
+   "posted_at": "2026-12-14T15:34:59.844000+00:00",
+   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a73425a6c7623276",
    "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   },
@@ -165,23 +219,6 @@
    "flags": [],
    "key": "2007a65aa99cba20",
    "first_seen": "2026-12-11T03:23:58+00:00",
-   "is_new": false
-  },
-  {
-   "source": "lever:RyzLabs",
-   "company": "RyzLabs",
-   "title": "Operations Associate",
-   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
-   "location": "Buenos Aires, AR",
-   "remote": null,
-   "posted_at": "2026-12-14T15:34:59.844000+00:00",
-   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "a73425a6c7623276",
-   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   }
  ]
