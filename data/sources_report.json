@@ -9,15 +9,15 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 79
+  "jobs": 75
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 316
+  "jobs": 317
  },
  "ashby:kraken.com": {
   "ok": true,
-  "jobs": 43
+  "jobs": 46
  },
  "ashby:langchain": {
   "ok": true,
@@ -29,7 +29,7 @@
  },
  "ashby:lovable": {
   "ok": true,
-  "jobs": 77
+  "jobs": 76
  },
  "ashby:mercury": {
   "ok": true,
@@ -41,7 +41,7 @@
  },
  "ashby:n8n": {
   "ok": true,
-  "jobs": 75
+  "jobs": 76
  },
  "ashby:notion": {
   "ok": true,
@@ -49,15 +49,15 @@
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 892
+  "jobs": 891
  },
  "ashby:perplexity": {
   "ok": true,
-  "jobs": 151
+  "jobs": 148
  },
  "ashby:pinecone": {
   "ok": true,
-  "jobs": 9
+  "jobs": 8
  },
  "ashby:posthog": {
   "ok": true,
@@ -73,7 +73,7 @@
  },
  "ashby:supabase": {
   "ok": true,
-  "jobs": 84
+  "jobs": 80
  },
  "ashby:synthesia": {
   "ok": true,
@@ -89,7 +89,7 @@
  },
  "getonbrd:SAP": {
   "ok": true,
-  "jobs": 21
+  "jobs": 19
  },
  "getonbrd:business analyst": {
   "ok": true,
@@ -109,7 +109,7 @@
  },
  "getonbrd:operaciones": {
   "ok": true,
-  "jobs": 37
+  "jobs": 36
  },
  "getonbrd:power bi": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 201
+  "jobs": 199
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,19 +129,19 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 730
+  "jobs": 736
  },
  "greenhouse:brex": {
   "ok": true,
-  "jobs": 283
+  "jobs": 279
  },
  "greenhouse:caylent": {
   "ok": true,
-  "jobs": 41
+  "jobs": 44
  },
  "greenhouse:coinbase": {
   "ok": true,
-  "jobs": 220
+  "jobs": 221
  },
  "greenhouse:consensys": {
   "ok": true,
@@ -149,15 +149,15 @@
  },
  "greenhouse:cookunity": {
   "ok": true,
-  "jobs": 133
+  "jobs": 134
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 730
+  "jobs": 729
  },
  "greenhouse:ebanx": {
   "ok": true,
-  "jobs": 50
+  "jobs": 51
  },
  "greenhouse:fireblocks": {
   "ok": true,
@@ -177,7 +177,7 @@
  },
  "greenhouse:payoneer": {
   "ok": true,
-  "jobs": 101
+  "jobs": 100
  },
  "greenhouse:remotecom": {
   "ok": true,
@@ -189,11 +189,11 @@
  },
  "greenhouse:scaleai": {
   "ok": true,
-  "jobs": 150
+  "jobs": 151
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 731
+  "jobs": 727
  },
  "himalayas:SAP": {
   "ok": true,
