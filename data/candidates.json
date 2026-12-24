@@ -1,13 +1,50 @@
 {
- "generated_at": "2026-12-23T17:14:20+00:00",
+ "generated_at": "2026-12-24T00:18:58+00:00",
  "stats": {
-  "raw": 7054,
-  "candidates": 17,
-  "new": 8,
-  "sources_ok": 70,
+  "raw": 7142,
+  "candidates": 22,
+  "new": 2,
+  "sources_ok": 71,
   "sources_total": 75
  },
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "Consultec-TI",
+   "title": "Data Analyst",
+   "url": "https://himalayas.app/companies/consultec-ti/jobs/data-analyst?utm_source=api",
+   "location": "Argentina",
+   "remote": true,
+   "posted_at": "2026-12-23T14:39:21+00:00",
+   "description": "En CONSULTEC, nos encontramos en la búsqueda de un Data Analyst con experiencia en Business Intelligence y analítica de productos digitales, capaz de transformar datos en información estratégica para la toma de decisiones, identificar oportunidades de mejora y contribuir al crecimiento del negocio a través del análisis del comportamiento de los usuarios. Responsabilidades Diseñar, desarrollar y mantener dashboards e informes utilizando Power BI. Construir consultas SQL para la extracción, transformación y análisis de datos. Definir y monitorear indicadores clave de desempeño (KPIs) asociados a productos digitales. Analizar audiencias, fuentes de tráfico, canales de adquisición y comportamiento de usuarios. Evaluar funnels de conversión, identificando puntos de abandono y oportunidades de optimización. Analizar indicadores de adquisición, activación, retención, suscripciones y churn. Realizar análisis exploratorios de datos e identificar tendencias, patrones y anomalías. Garantizar la calidad, consistencia e integridad de los datos utilizados en los análisis. Elaborar diagnósticos y recomendaciones accionables orientadas a los objetivos del negocio. Presentar resultados e insights a stakeholders técnicos y de negocio. Colaborar con equipos de Producto, Marketing y Tecnología en iniciativas de mejora continua. Requisitos Experiencia profesional como Data Analyst, BI Analyst o posiciones similares. Experiencia en Business Intelligence, reporting y visualización de datos. Dominio",
+   "salary": "",
+   "score": 75,
+   "region": "Argentina",
+   "flags": [],
+   "key": "913d3fcece0bb015",
+   "first_seen": "2026-12-24T00:18:58+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Fusion Consulting",
+   "title": "Senior IT Project Manager -  SAP Supply Chain in Pharma",
+   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-sap-supply-chain-in-pharma?utm_source=api",
+   "location": "Poland",
+   "remote": true,
+   "posted_at": "2026-12-23T21:01:10+00:00",
+   "description": "We are looking for an experienced SAP Logistics Project Manager to lead SAP logistics and supply chain transformation initiatives within a complex pharmaceutical environment. The role focuses on managing SAP implementation, integration, and optimisation projects across warehouse management, inventory management, procurement, and distribution processes. You will be responsible for end-to-end project delivery, coordinating cross-functional teams, managing stakeholders, and ensuring SAP logistics solutions align with business requirements, operational objectives, and pharmaceutical regulatory standards. Key Responsibilities Lead end-to-end SAP logistics projects, including implementation, migration, integration, and optimisation initiatives. Manage project scope, timelines, budgets, resources, risks, and deliverables to ensure successful execution. Oversee SAP logistics workstreams involving SAP EWM, MM, WM, and related supply chain processes. Coordinate cross-functional teams, including SAP functional consultants, technical specialists, business stakeholders, and external vendors. Ensure alignment between SAP solutions and business requirements across warehouse management, procurement, inventory management, and distribution. Manage integration dependencies between SAP logistics modules and other enterprise systems. Lead project governance activities, including stakeholder reporting, risk management, and escalation processes. Oversee testing, data migration, deployment, and go-l",
+   "salary": "",
+   "score": 52,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority",
+    "Pide 8+ años"
+   ],
+   "key": "6b2d83a477e23527",
+   "first_seen": "2026-12-24T00:18:58+00:00",
+   "is_new": true
+  },
   {
    "source": "himalayas",
    "company": "Lifted (an Upwork Company)",
@@ -23,135 +60,7 @@
    "flags": [],
    "key": "46f3aca79e2c949c",
    "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Nagarro",
-   "title": "SAP FICA Consultant with German",
-   "url": "https://himalayas.app/companies/nagarro/jobs/sap-fica-consultant-with-german-413308377?utm_source=api",
-   "location": "Poland",
-   "remote": true,
-   "posted_at": "2026-12-23T11:16:55+00:00",
-   "description": "We are looking for a Senior SAP FI-CA Consultant to join our SAP Finance team. You will design, configure, and implement SAP FI-CA solutions supporting receivables and payables processes in SAP S/4HANA, working closely with business stakeholders, technical consultants, solution architects, and customer teams on implementation, rollout, and support projects. At this level, you will independently manage complex functional requirements, take ownership of solution quality, and provide guidance to less experienced consultants. Key Responsibilities - Analyze business requirements and translate them into functional specifications and SAP FI-CA solutions. - Design, configure, test, and implement SAP FI-CA functionalities, including contract accounts, business partners, payment processing, clearing, dunning, collections, and invoicing. - Configure and optimize FI-CA processes to meet customer requirements while following SAP best practices. - Work closely with technical teams to define functional requirements for enhancements, interfaces, reports, and data migration activities. - Support integration between SAP FI-CA, SAP Finance (FI/CO), and other SAP modules or external systems. - Participate in SAP S/4HANA implementation, migration, rollout, and optimization projects. - Conduct functional testing, support integration testing and UAT, and resolve issues during implementation and post-go-live support. - Identify opportunities for process improvements and recommend standard SAP soluti",
-   "salary": "",
-   "score": 67,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "265b89bd0afcd5a6",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "WNS Global Services",
-   "title": "Sourcing Buyer MRO with French",
-   "url": "https://himalayas.app/companies/wns-global-services/jobs/sourcing-buyer-mro-with-french?utm_source=api",
-   "location": "Romania",
-   "remote": true,
-   "posted_at": "2026-12-23T06:33:43+00:00",
-   "description": "Key Responsibilities: Lead end-to-end Source-to-Contract activities, from sourcing strategy through contract award and financial performance declaration. Develop sourcing strategies and commercial approaches for complex procurement initiatives. Lead supplier negotiations, commercial evaluations and contract discussions to optimize cost, value and contractual outcomes. Advise internal stakeholders on procurement strategy, supplier selection and commercial risk. Manage multiple sourcing projects while ensuring compliance with procurement governance, security and risk requirements. Produce executive-ready sourcing recommendations, supplier evaluations and negotiation summaries. Drive delivery excellence through achievement of SLA/KPI targets and proactive risk management. Ideal candidate for the Sourcing Buyer MRO position: +4 years' experience in MRO Procurement, Strategic Sourcing, Category Management or Contract Management. Proven expertise managing Source-to-Contract (S2C) activities across MRO categories, including spare parts, industrial equipment, maintenance services, consumables, and operational supplies. Minimum 3 years of experience leading supplier negotiations, contract renewals, supplier performance reviews, and competitive sourcing initiatives. Strong stakeholder management experience within multinational and matrix organizations, collaborating with Operations, Engineering, Maintenance, and Supply Chain teams. Professional proficiency in English and French (minimu",
-   "salary": "",
-   "score": 65,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "8be57fd4323d08a1",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Ververica GmbH",
-   "title": "GTM Systems and Data Analyst (m/f/d)",
-   "url": "https://himalayas.app/companies/ververica-gmbh/jobs/gtm-systems-and-data-analyst-m-f-d?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted_at": "2026-12-23T05:28:04+00:00",
-   "description": "Ververica: Delivery Assurance for mission-critical real-time data. Global payments. Fraud detection. The infrastructure behind critical industries. The SLA has to hold. The window has to be met. Late is the same as never. Built by the original creators of Apache Flink®, Ververica combines enterprise-scale technology with 100% Flink compatibility, no lock-in, and direct access to the people who built the engine. Engineered in Europe. Sovereign by design. The role You work within Revenue Operations to run the systems, data and AI tooling behind Ververica's revenue engine. You keep HubSpot clean, keep the GTM tools connected to it, give Customer Success the health data and early warning flags it needs, and put AI and Claude to work so Sales, SDRs and Customer Success move faster. The role sits in the Revenue Excellence team and reports to Global Head of Revenue Excellence. They set priorities and own the HubSpot architecture. You execute the roadmap and handle day to day requests from Sales, SDRs, Marketing, Customer Success, Finance and Deal Desk. This is a hands on role with room to grow. As you prove yourself, you take ownership of more of the stack. What you will bring You have two to four years in Revenue Operations, Sales Operations or CRM administration, ideally at a B2B SaaS company. You have administered HubSpot hands on: workflows, properties, lists, reports and dashboards. You have worked with GTM tools connected to a CRM, such as Amplemarket, Reo.dev, ZoomInfo, Apoll",
-   "salary": "",
-   "score": 64,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "84aa560a022aaffc",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "CHARACTERS CONNECTION LTD",
-   "title": "SAP APPLICATION MANAGER – S/4HANA PUBLIC CLOUD (F/M/D)",
-   "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/sap-application-manager-s-4hana-public-cloud-f-m-d?utm_source=api",
-   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-   "remote": true,
-   "posted_at": "2026-12-23T15:17:57+00:00",
-   "description": "For our client, a European e-mobility company, we are looking for an SAP Application Manager – S/4HANA Public Cloud (f/m/d). The company runs its finance and procurement processes on SAP S/4HANA Public Cloud. The Enterprise Solutions team keeps that landscape stable and moving forward, together with business process owners, SAP Support and external AMS and consulting partners. Demand from the business is growing faster than the team, and this role is here to change that. You take ownership of selected application areas and become the person the business calls first. You make decisions, drive incidents and changes to a clean finish and turn requirements into working solutions. A proactive mindset matters more here than any certificate. RESPONSIBILITIES: - Own selected SAP S/4HANA Public Cloud application areas and keep operations stable, efficient and business-oriented.- Act as the central contact between business process owners, SAP Support and AMS and consulting partners. You decide, you don't just forward tickets.- Steer incidents, service requests, enhancements and change requests to resolution, on time and with quality.- Analyse business requirements, translate them into functional solutions and drive process improvements.- Run release management: planning, impact assessment, user acceptance and regression testing.- Support process governance, documentation and user enablement. PROFILE: - 2+ years in SAP application management, SAP consulting or a comparable role; medior ",
-   "salary": "",
-   "score": 63,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "ea434d214b4d0e82",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "OWOW",
-   "title": "Senior SAP S/4HANA Migration Consultant",
-   "url": "https://himalayas.app/companies/owow/jobs/senior-sap-s-4hana-migration-consultant?utm_source=api",
-   "location": "Worldwide",
-   "remote": true,
-   "posted_at": "2026-12-23T07:22:51+00:00",
-   "description": "About the role Help our partners move their clients from SAP ECC to S/4HANA, whether through system conversion, greenfield implementation or rollout. You will own a workstream and deliver it hands-on, from design through cutover. What you'll do Lead or deliver workstreams on ECC to S/4HANA migration projects. Configure and adapt S/4HANA modules such as FI/CO, SD and MM to the client's processes. Plan and run data migration: extraction, cleansing, mapping, loads and validation. Run workshops and fit-gap sessions with client and partner teams. Support testing, cutover and hypercare, and document what you build. What you bring 7+ years of SAP experience. Hands-on work on at least one real ECC to S/4HANA project, whether conversion, greenfield or rollout. Strong expertise in one or more of FI/CO, SD, MM, ABAP or data migration. Professional English and confidence working directly with clients. Especially wanted SAP test lead experience. SAP Basis. SAP solution or enterprise architect experience. SAP BTP Integration Suite. SAP EWM or TM. SAP certifications and experience with SAP Activate. Originally posted on Himalayas",
-   "salary": "",
-   "score": 63,
-   "region": "Latinoamérica",
-   "flags": [
-    "Remoto global: confirmar que acepta Argentina"
-   ],
-   "key": "82c261a668ef2096",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Salescode.ai",
-   "title": "Business Analyst",
-   "url": "https://himalayas.app/companies/salescode-ai/jobs/business-aanalyst?utm_source=api",
-   "location": "Worldwide",
-   "remote": true,
-   "posted_at": "2026-12-23T07:22:51+00:00",
-   "description": "About the Position Role : Software Project Management Designation : Business Analyst / Senior Business Analyst (LATAM) Experience : 1–4 years Location : Remote – Mexico, Argentina, Brazil (5 days a week) Education : Bachelor’s degree in a technical discipline Industry Type : Technology / SaaS Product Functional Area : Business About Founded in 2014 by former Coca-Cola business leaders, is the AI-native route-to-market (RTM) platform for CPG and FMCG companies. It brings SFA, DMS, eB2B, AI sales agents and retail execution together on one platform to build “ Future Ready Sales Teams and Trade ”. is possibly the only enterprise SaaS platform that guarantees a minimum sales uplift of 3% . If we do not deliver, we pay a penalty with a 110% refund! With 3M+ users and 85+ CPG and FMCG brands across 25+ countries , we already work at scale with top global companies such as Coca-Cola, ITC, PepsiCo, Colgate, Johnson & Johnson, Mondelez, Mars, Reckitt, Perfetti, Bata, Pladis and others. Salescode AI Native Products 1. AI Native SFA – Sales force automation built around specialized AI agents that generate store-level tasks, targets and incentives, driving sales uplift on every call, at every store, for every rep. 2. AI Native DMS – Distributor management where AI agents automate orders, billing, inventory and collections, with no DMS operator needed. 3. AI Native eB2B – A brand-led retailer ordering app with hyper-personalized recommendations and promotions, deployed for Coca-Cola acros",
-   "salary": "USD 1500–3500 al año",
-   "score": 53,
-   "region": "Latinoamérica",
-   "flags": [
-    "Remoto global: confirmar que acepta Argentina"
-   ],
-   "key": "cfe6c95f43cbdf51",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Fusion Consulting",
-   "title": "Senior SAP Supply Chain Project Manager in Pharma",
-   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-sap-supply-chain-project-manager-in-pharma-8715865681?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted_at": "2026-12-23T08:46:53+00:00",
-   "description": "We are looking for an experienced SAP Logistics Project Manager to lead SAP logistics and supply chain transformation initiatives within a complex pharmaceutical environment. The role focuses on managing SAP implementation, integration, and optimisation projects across warehouse management, inventory management, procurement, and distribution processes. You will be responsible for end-to-end project delivery, coordinating cross-functional teams, managing stakeholders, and ensuring SAP logistics solutions align with business requirements, operational objectives, and pharmaceutical regulatory standards. Key Responsibilities Lead end-to-end SAP logistics projects, including implementation, migration, integration, and optimisation initiatives. Manage project scope, timelines, budgets, resources, risks, and deliverables to ensure successful execution. Oversee SAP logistics workstreams involving SAP EWM, MM, WM, and related supply chain processes. Coordinate cross-functional teams, including SAP functional consultants, technical specialists, business stakeholders, and external vendors. Ensure alignment between SAP solutions and business requirements across warehouse management, procurement, inventory management, and distribution. Manage integration dependencies between SAP logistics modules and other enterprise systems. Lead project governance activities, including stakeholder reporting, risk management, and escalation processes. Oversee testing, data migration, deployment, and go-l",
-   "salary": "",
-   "score": 52,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority",
-    "Pide 8+ años"
-   ],
-   "key": "25e318369ea33821",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "himalayas",
@@ -172,6 +81,23 @@
   },
   {
    "source": "himalayas",
+   "company": "Nagarro",
+   "title": "SAP FICA Consultant with German",
+   "url": "https://himalayas.app/companies/nagarro/jobs/sap-fica-consultant-with-german-413308377?utm_source=api",
+   "location": "Poland",
+   "remote": true,
+   "posted_at": "2026-12-23T11:16:55+00:00",
+   "description": "We are looking for a Senior SAP FI-CA Consultant to join our SAP Finance team. You will design, configure, and implement SAP FI-CA solutions supporting receivables and payables processes in SAP S/4HANA, working closely with business stakeholders, technical consultants, solution architects, and customer teams on implementation, rollout, and support projects. At this level, you will independently manage complex functional requirements, take ownership of solution quality, and provide guidance to less experienced consultants. Key Responsibilities - Analyze business requirements and translate them into functional specifications and SAP FI-CA solutions. - Design, configure, test, and implement SAP FI-CA functionalities, including contract accounts, business partners, payment processing, clearing, dunning, collections, and invoicing. - Configure and optimize FI-CA processes to meet customer requirements while following SAP best practices. - Work closely with technical teams to define functional requirements for enhancements, interfaces, reports, and data migration activities. - Support integration between SAP FI-CA, SAP Finance (FI/CO), and other SAP modules or external systems. - Participate in SAP S/4HANA implementation, migration, rollout, and optimization projects. - Conduct functional testing, support integration testing and UAT, and resolve issues during implementation and post-go-live support. - Identify opportunities for process improvements and recommend standard SAP soluti",
+   "salary": "",
+   "score": 67,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "265b89bd0afcd5a6",
+   "first_seen": "2026-12-23T17:14:20+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
    "company": "Shift Markets",
    "title": "Financial Operations Associate",
    "url": "https://himalayas.app/companies/shift-markets/jobs/financial-operations-associate?utm_source=api",
@@ -185,6 +111,40 @@
    "flags": [],
    "key": "e76d9b319f2d8250",
    "first_seen": "2026-12-20T15:40:54+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "WNS Global Services",
+   "title": "Sourcing Buyer MRO with French",
+   "url": "https://himalayas.app/companies/wns-global-services/jobs/sourcing-buyer-mro-with-french?utm_source=api",
+   "location": "Romania",
+   "remote": true,
+   "posted_at": "2026-12-23T06:33:43+00:00",
+   "description": "Key Responsibilities: Lead end-to-end Source-to-Contract activities, from sourcing strategy through contract award and financial performance declaration. Develop sourcing strategies and commercial approaches for complex procurement initiatives. Lead supplier negotiations, commercial evaluations and contract discussions to optimize cost, value and contractual outcomes. Advise internal stakeholders on procurement strategy, supplier selection and commercial risk. Manage multiple sourcing projects while ensuring compliance with procurement governance, security and risk requirements. Produce executive-ready sourcing recommendations, supplier evaluations and negotiation summaries. Drive delivery excellence through achievement of SLA/KPI targets and proactive risk management. Ideal candidate for the Sourcing Buyer MRO position: +4 years' experience in MRO Procurement, Strategic Sourcing, Category Management or Contract Management. Proven expertise managing Source-to-Contract (S2C) activities across MRO categories, including spare parts, industrial equipment, maintenance services, consumables, and operational supplies. Minimum 3 years of experience leading supplier negotiations, contract renewals, supplier performance reviews, and competitive sourcing initiatives. Strong stakeholder management experience within multinational and matrix organizations, collaborating with Operations, Engineering, Maintenance, and Supply Chain teams. Professional proficiency in English and French (minimu",
+   "salary": "",
+   "score": 65,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "8be57fd4323d08a1",
+   "first_seen": "2026-12-23T17:14:20+00:00",
+   "is_new": false
+  },
+  {
+   "source": "workday:chevron",
+   "company": "Chevron",
+   "title": "Business Analyst",
+   "url": "https://chevron.wd5.myworkdayjobs.com/jobs/job/Buenos-Aires-Buenos-Aires-Argentina/Business-Analyst_R000072577",
+   "location": "Buenos Aires, Buenos Aires, Argentina",
+   "remote": null,
+   "posted_at": "2026-12-11T00:19:00.271994+00:00",
+   "description": "",
+   "salary": "",
+   "score": 65,
+   "region": "Argentina",
+   "flags": [],
+   "key": "36bc47e6ca351a24",
+   "first_seen": "2026-12-13T01:59:28+00:00",
    "is_new": false
   },
   {
@@ -208,6 +168,61 @@
   },
   {
    "source": "himalayas",
+   "company": "Ververica GmbH",
+   "title": "GTM Systems and Data Analyst (m/f/d)",
+   "url": "https://himalayas.app/companies/ververica-gmbh/jobs/gtm-systems-and-data-analyst-m-f-d?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted_at": "2026-12-23T05:28:04+00:00",
+   "description": "Ververica: Delivery Assurance for mission-critical real-time data. Global payments. Fraud detection. The infrastructure behind critical industries. The SLA has to hold. The window has to be met. Late is the same as never. Built by the original creators of Apache Flink®, Ververica combines enterprise-scale technology with 100% Flink compatibility, no lock-in, and direct access to the people who built the engine. Engineered in Europe. Sovereign by design. The role You work within Revenue Operations to run the systems, data and AI tooling behind Ververica's revenue engine. You keep HubSpot clean, keep the GTM tools connected to it, give Customer Success the health data and early warning flags it needs, and put AI and Claude to work so Sales, SDRs and Customer Success move faster. The role sits in the Revenue Excellence team and reports to Global Head of Revenue Excellence. They set priorities and own the HubSpot architecture. You execute the roadmap and handle day to day requests from Sales, SDRs, Marketing, Customer Success, Finance and Deal Desk. This is a hands on role with room to grow. As you prove yourself, you take ownership of more of the stack. What you will bring You have two to four years in Revenue Operations, Sales Operations or CRM administration, ideally at a B2B SaaS company. You have administered HubSpot hands on: workflows, properties, lists, reports and dashboards. You have worked with GTM tools connected to a CRM, such as Amplemarket, Reo.dev, ZoomInfo, Apoll",
+   "salary": "",
+   "score": 64,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "84aa560a022aaffc",
+   "first_seen": "2026-12-23T17:14:20+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "CHARACTERS CONNECTION LTD",
+   "title": "SAP APPLICATION MANAGER – S/4HANA PUBLIC CLOUD (F/M/D)",
+   "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/sap-application-manager-s-4hana-public-cloud-f-m-d?utm_source=api",
+   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
+   "remote": true,
+   "posted_at": "2026-12-23T15:17:57+00:00",
+   "description": "For our client, a European e-mobility company, we are looking for an SAP Application Manager – S/4HANA Public Cloud (f/m/d). The company runs its finance and procurement processes on SAP S/4HANA Public Cloud. The Enterprise Solutions team keeps that landscape stable and moving forward, together with business process owners, SAP Support and external AMS and consulting partners. Demand from the business is growing faster than the team, and this role is here to change that. You take ownership of selected application areas and become the person the business calls first. You make decisions, drive incidents and changes to a clean finish and turn requirements into working solutions. A proactive mindset matters more here than any certificate. RESPONSIBILITIES: - Own selected SAP S/4HANA Public Cloud application areas and keep operations stable, efficient and business-oriented.- Act as the central contact between business process owners, SAP Support and AMS and consulting partners. You decide, you don't just forward tickets.- Steer incidents, service requests, enhancements and change requests to resolution, on time and with quality.- Analyse business requirements, translate them into functional solutions and drive process improvements.- Run release management: planning, impact assessment, user acceptance and regression testing.- Support process governance, documentation and user enablement. PROFILE: - 2+ years in SAP application management, SAP consulting or a comparable role; medior ",
+   "salary": "",
+   "score": 63,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "ea434d214b4d0e82",
+   "first_seen": "2026-12-23T17:14:20+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "OWOW",
+   "title": "Senior SAP S/4HANA Migration Consultant",
+   "url": "https://himalayas.app/companies/owow/jobs/senior-sap-s-4hana-migration-consultant?utm_source=api",
+   "location": "Worldwide",
+   "remote": true,
+   "posted_at": "2026-12-23T07:22:51+00:00",
+   "description": "About the role Help our partners move their clients from SAP ECC to S/4HANA, whether through system conversion, greenfield implementation or rollout. You will own a workstream and deliver it hands-on, from design through cutover. What you'll do Lead or deliver workstreams on ECC to S/4HANA migration projects. Configure and adapt S/4HANA modules such as FI/CO, SD and MM to the client's processes. Plan and run data migration: extraction, cleansing, mapping, loads and validation. Run workshops and fit-gap sessions with client and partner teams. Support testing, cutover and hypercare, and document what you build. What you bring 7+ years of SAP experience. Hands-on work on at least one real ECC to S/4HANA project, whether conversion, greenfield or rollout. Strong expertise in one or more of FI/CO, SD, MM, ABAP or data migration. Professional English and confidence working directly with clients. Especially wanted SAP test lead experience. SAP Basis. SAP solution or enterprise architect experience. SAP BTP Integration Suite. SAP EWM or TM. SAP certifications and experience with SAP Activate. Originally posted on Himalayas",
+   "salary": "",
+   "score": 63,
+   "region": "Latinoamérica",
+   "flags": [
+    "Remoto global: confirmar que acepta Argentina"
+   ],
+   "key": "82c261a668ef2096",
+   "first_seen": "2026-12-23T17:14:20+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
    "company": "Effective People",
    "title": "Senior Financial Analyst (1-year contract, remote) (Poland, PL)",
    "url": "https://himalayas.app/companies/effective-people/jobs/senior-financial-analyst-1-year-contract-remote-poland-pl?utm_source=api",
@@ -221,6 +236,45 @@
    "flags": [],
    "key": "51e05548b898a609",
    "first_seen": "2026-12-20T15:40:54+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Salescode.ai",
+   "title": "Business Analyst",
+   "url": "https://himalayas.app/companies/salescode-ai/jobs/business-aanalyst?utm_source=api",
+   "location": "Worldwide",
+   "remote": true,
+   "posted_at": "2026-12-23T07:22:51+00:00",
+   "description": "About the Position Role : Software Project Management Designation : Business Analyst / Senior Business Analyst (LATAM) Experience : 1–4 years Location : Remote – Mexico, Argentina, Brazil (5 days a week) Education : Bachelor’s degree in a technical discipline Industry Type : Technology / SaaS Product Functional Area : Business About Founded in 2014 by former Coca-Cola business leaders, is the AI-native route-to-market (RTM) platform for CPG and FMCG companies. It brings SFA, DMS, eB2B, AI sales agents and retail execution together on one platform to build “ Future Ready Sales Teams and Trade ”. is possibly the only enterprise SaaS platform that guarantees a minimum sales uplift of 3% . If we do not deliver, we pay a penalty with a 110% refund! With 3M+ users and 85+ CPG and FMCG brands across 25+ countries , we already work at scale with top global companies such as Coca-Cola, ITC, PepsiCo, Colgate, Johnson & Johnson, Mondelez, Mars, Reckitt, Perfetti, Bata, Pladis and others. Salescode AI Native Products 1. AI Native SFA – Sales force automation built around specialized AI agents that generate store-level tasks, targets and incentives, driving sales uplift on every call, at every store, for every rep. 2. AI Native DMS – Distributor management where AI agents automate orders, billing, inventory and collections, with no DMS operator needed. 3. AI Native eB2B – A brand-led retailer ordering app with hyper-personalized recommendations and promotions, deployed for Coca-Cola acros",
+   "salary": "USD 1500–3500 al año",
+   "score": 53,
+   "region": "Latinoamérica",
+   "flags": [
+    "Remoto global: confirmar que acepta Argentina"
+   ],
+   "key": "cfe6c95f43cbdf51",
+   "first_seen": "2026-12-23T17:14:20+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Fusion Consulting",
+   "title": "Senior SAP Supply Chain Project Manager in Pharma",
+   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-sap-supply-chain-project-manager-in-pharma-8715865681?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted_at": "2026-12-23T08:46:53+00:00",
+   "description": "We are looking for an experienced SAP Logistics Project Manager to lead SAP logistics and supply chain transformation initiatives within a complex pharmaceutical environment. The role focuses on managing SAP implementation, integration, and optimisation projects across warehouse management, inventory management, procurement, and distribution processes. You will be responsible for end-to-end project delivery, coordinating cross-functional teams, managing stakeholders, and ensuring SAP logistics solutions align with business requirements, operational objectives, and pharmaceutical regulatory standards. Key Responsibilities Lead end-to-end SAP logistics projects, including implementation, migration, integration, and optimisation initiatives. Manage project scope, timelines, budgets, resources, risks, and deliverables to ensure successful execution. Oversee SAP logistics workstreams involving SAP EWM, MM, WM, and related supply chain processes. Coordinate cross-functional teams, including SAP functional consultants, technical specialists, business stakeholders, and external vendors. Ensure alignment between SAP solutions and business requirements across warehouse management, procurement, inventory management, and distribution. Manage integration dependencies between SAP logistics modules and other enterprise systems. Lead project governance activities, including stakeholder reporting, risk management, and escalation processes. Oversee testing, data migration, deployment, and go-l",
+   "salary": "",
+   "score": 52,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority",
+    "Pide 8+ años"
+   ],
+   "key": "25e318369ea33821",
+   "first_seen": "2026-12-23T17:14:20+00:00",
    "is_new": false
   },
   {
@@ -238,6 +292,23 @@
    "flags": [],
    "key": "419aefaf2d3b67c9",
    "first_seen": "2026-12-16T04:44:38+00:00",
+   "is_new": false
+  },
+  {
+   "source": "workday:chevron",
+   "company": "Chevron",
+   "title": "Midstream Financial Analyst-1",
+   "url": "https://chevron.wd5.myworkdayjobs.com/jobs/job/Buenos-Aires-Buenos-Aires-Argentina/Midstream-Financial-Analyst-1_R000075558",
+   "location": "Buenos Aires, Buenos Aires, Argentina",
+   "remote": null,
+   "posted_at": "2026-12-16T00:19:00.271994+00:00",
+   "description": "",
+   "salary": "",
+   "score": 47,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a404a72845a1cb2f",
+   "first_seen": "2026-12-18T16:13:44+00:00",
    "is_new": false
   },
   {
@@ -274,6 +345,25 @@
    ],
    "key": "65cd641abd84beaa",
    "first_seen": "2026-12-22T02:07:50+00:00",
+   "is_new": false
+  },
+  {
+   "source": "workday:chevron",
+   "company": "Chevron",
+   "title": "Lead Accounting Analyst",
+   "url": "https://chevron.wd5.myworkdayjobs.com/jobs/job/Buenos-Aires-Buenos-Aires-Argentina/Lead-Accounting-Analyst_R000074906",
+   "location": "Buenos Aires, Buenos Aires, Argentina",
+   "remote": null,
+   "posted_at": "2026-12-15T00:19:00.271994+00:00",
+   "description": "",
+   "salary": "",
+   "score": 39,
+   "region": "Argentina",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "d363242e49283c1c",
+   "first_seen": "2026-12-18T16:13:44+00:00",
    "is_new": false
   },
   {
