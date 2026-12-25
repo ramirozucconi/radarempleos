@@ -1,13 +1,30 @@
 {
- "generated_at": "2026-12-25T17:13:30+00:00",
+ "generated_at": "2026-12-25T23:58:13+00:00",
  "stats": {
   "raw": 7030,
-  "candidates": 12,
-  "new": 6,
+  "candidates": 13,
+  "new": 1,
   "sources_ok": 70,
   "sources_total": 75
  },
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "Tort Experts",
+   "title": "Data Analyst",
+   "url": "https://himalayas.app/companies/tort-experts/jobs/data-analyst?utm_source=api",
+   "location": "Argentina",
+   "remote": true,
+   "posted_at": "2026-12-25T16:59:22+00:00",
+   "description": "About Tort Experts At Tort Experts , we are redefining the landscape of performance marketing in the legal sector. Our mission is to democratize access to information for individuals who have been injured, connecting them with law firms that can truly advocate for their rights and achieve successful outcomes. As an innovative, vertically integrated legal case acquisition marketing company, we leverage cutting-edge technology, data-driven insights, and a commitment to transparency to disrupt the status quo. Joining Tort Experts means becoming part of a dynamic team that is passionate about making a meaningful impact. We foster a collaborative environment where creativity thrives, and every team member plays a vital role in connecting qualified claimants with the representation they deserve. If you’re looking for a workplace where your contributions can truly make a difference, and where innovation meets purpose, Tort Experts is the perfect place for you. About the role Tort Experts runs its reporting on BigQuery, dbt and Omni, fed by Leadspedia, Salesforce, ad platforms and our own Prefect pipelines. This role sits between the data and the people who use it. You start by learning our data inside out and writing down what you find, then take on more of the day-to-day work of keeping it healthy and improving it. It touches a little of everything on the team. What you'll do Read our dbt project end to end: what each model does, where its data comes from, and who uses it in Omni, ",
+   "salary": "",
+   "score": 71,
+   "region": "Argentina",
+   "flags": [],
+   "key": "71f50119f5fdd222",
+   "first_seen": "2026-12-25T23:58:13+00:00",
+   "is_new": true
+  },
   {
    "source": "himalayas",
    "company": "Stay U-nique",
@@ -23,101 +40,7 @@
    "flags": [],
    "key": "c27a177723fe2cc1",
    "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Career Factory",
-   "title": "Senior SAP Project Manager EWM / MM / WM, S/4HANA (m/f/d)",
-   "url": "https://himalayas.app/companies/career-factory-eu/jobs/senior-sap-project-manager-ewm-mm-wm-s-4hana-m-f-d?utm_source=api",
-   "location": "Germany",
-   "remote": true,
-   "posted_at": "2026-12-25T11:57:10+00:00",
-   "description": "For an international enterprise, we are currently looking for an experienced SAP Project Lead (m/f/d) to support the delivery of a warehouse and materials management transformation initiative. The role combines project management, SAP logistics expertise (EWM, MM, WM) and stakeholder coordination within a complex environment. Key responsibilities Run one project plan for SAP EWM, MM and WM, covering scope, budget, team and risks Decide on priorities and open issues, and give management a clear status Lead SAP consultants, technical specialists and external partners across countries Have interfaces between the modules and to other systems checked before users start testing Steer testing and data transfer, and rehearse the cutover before go-live Get key users trained, so purchasing, stock and shipping run smoothly from day one Required experience Long-standing practice as an SAP project manager with your own plan, budget and team At least one SAP logistics rollout or implementation taken to go-live, ideally with EWM Good understanding of how SAP EWM, MM and WM work together, on S/4HANA or ECC You know what GxP means for testing, documentation and system changes Confident with senior stakeholders and external vendors, in classic and agile setups Fluent English; additional European languages are advantageous Project details Start: End of January 2027 Duration: 6 months with possible extension Allocation: 32-40 hours per week Location: Remote, aligned with Central European busines",
-   "salary": "",
-   "score": 63,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "2fe141bde49b1c07",
-   "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Körber",
-   "title": "SAP EWM Consultant - fully remote possible (Barcelona, ES)",
-   "url": "https://himalayas.app/companies/korber/jobs/sap-ewm-consultant-fully-remote-possible-barcelona-es?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted_at": "2026-12-25T08:41:44+00:00",
-   "description": "Your new home base at Körber is the Körber Supply Chain Consulting team. A smoothly running supply chain of goods - end-to-end - is what makes today’s world go round. Here is your chance to become part of this challenge. At Körber Supply Chain Consulting we work with our customers to envisage and implement their supply chains for tomorrow. We work with best-in-class software companies like SAP and turn our customers end-to-end supply chain vision into reality. We bring to the table supply-chain intelligence and advanced digital expertise gained in many projects. We ensure a seamless integration in the overall IT landscape of our customers, even down to driving automation technology on the hardware level. If you like software engineering and consulting, applied to real life problems in warehousing, transport management, yard management and manufacturing execution, you don’t need to look further. Your role in our team Recording and qualification of technical requirements from tenders and workshops at the customer's site Development of IT solution concepts and documentation in specifications and business blueprints Realization of solution concepts with the focus on SAP EWM and connected SAP modules Creation of test cases, support of tests at the customer, cutover and change management activities Conducting trainings Qualified support for solutions implemented at our customers Your profile Completed vocational training and/or university degree in information technology, supply ch",
-   "salary": "",
-   "score": 63,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "94f7c673f72d5a7a",
-   "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Career Factory",
-   "title": "Freelance SAP EWM Project Lead",
-   "url": "https://himalayas.app/companies/career-factory-eu/jobs/freelance-sap-ewm-project-lead?utm_source=api",
-   "location": "Germany",
-   "remote": true,
-   "posted_at": "2026-12-25T09:43:02+00:00",
-   "description": "For an international enterprise, we are currently looking for an experienced SAP EWM Project Lead to support the delivery of a warehouse management transformation initiative. The role combines project management, SAP EWM expertise and stakeholder coordination within a complex enterprise environment. Your Tasks End-to-end management of SAP EWM implementation activities Ownership of project timelines, budget, deliverables and risks Coordination of internal stakeholders and external service providers Alignment of business requirements with technical and operational teams Management of testing, deployment, go-live and post-go-live activities Project reporting and preparation of management decisions Your Talent Proven experience leading SAP EWM implementation or rollout projects At least one successful SAP EWM go-live in a responsible lead position Strong functional SAP EWM expertise, including hands-on customizing experience Experience working in regulated or compliance-driven environments, ideally GxP Strong IT project management and stakeholder management capabilities Experience managing external implementation partners Fluent English; additional European languages are advantageous Project details Start: End of January 2027 Duration: 6 months with possible extension Allocation: 32–40 hours per week Location: Remote, aligned with Central European business hours (CET/CEST). Travel requirement: up to 15% within Central Europe Travel expenses covered Die Career Factory GmbH agiert ",
-   "salary": "",
-   "score": 55,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "6e77c80cd19c361a",
-   "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Smarter Corp",
-   "title": "Vendor Manager",
-   "url": "https://himalayas.app/companies/smarter-corp/jobs/vendor-manager?utm_source=api",
-   "location": "Cyprus, Ukraine",
-   "remote": true,
-   "posted_at": "2026-12-25T09:20:31+00:00",
-   "description": "Ми будуємо технологічний фінтех-продукт у сфері цифрових активів та шукаємо в команду структурного, проактивного Vendor Manager / Бізнес-асистента , який стане правою рукою керівництва у пошуку, перевірці та підключенні зовнішніх B2B провайдерів. Це чудова точка входу у сферу digital asset та фінтеху: ми не вимагаємо глибокого досвіду в digital asset на старті, але шукаємо сильного комунікатора та організатора, який вміє домовлятися, швидко розбирається в нових інструментах і доводить задачі до результату. Requirements ● Пошук та ресерч вендорів: шукати на глобальному ринку B2B-рішення під задачі продукту (кастоді-сервіси для зберігання активів, платіжні шлюзи On Ramp/Off-Ramp, торгові платформи та постачальники ліквідності, біржі CEX/DEX). ● Комунікація та нетворкінг: виходити на перший контакт із представниками компаній та підтримувати активний діалог одночасно в Telegram, WhatsApp, пошті та на дзвінках у Google Meet. ● Підготовка та проведення демо-зустрічей: збирати вимоги та фідбек від внутрішньої команди (фаундера та техлідів), формувати чек-лист питань, організовувати демо-дзвінки з вендорами та фіксувати ключові домовленості. ● Тестування рішень: отримувати демо-доступи до платформ і самостійно (або разом із командою) перевіряти їхній функціонал на відповідність нашим бізнес сценаріям. ● Базовий комплаєнс та супровід NDA: перевіряти актуальність та покриття ліцензій, заявлених на сайтах вендорів, а також координувати підписання NDA між юристами обох сторін для отриман",
-   "salary": "",
-   "score": 53,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "af939c1a3405f145",
-   "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Samsara",
-   "title": "Program Manager, Finance – Order-to-Cash Escalations",
-   "url": "https://himalayas.app/companies/samsara/jobs/program-manager-finance-order-to-cash-escalations?utm_source=api",
-   "location": "United Kingdom",
-   "remote": true,
-   "posted_at": "2026-12-25T06:58:37+00:00",
-   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara , we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role Samsara is looking for a customer-facing finance professional to resolve complex Order-to-Cash issues for customers across EMEA, with occasional support for other regions. You’ll step in when a billing, collections or payment issue can’t be resolved through the usual process. You might start with little more than “the invoice looks wrong” and need to work out what happened, propose a fix and explain it clearly to the customer. This is an indi",
-   "salary": "",
-   "score": 46,
-   "region": "Reino Unido",
-   "flags": [
-    "Requiere visa UK",
-    "Puede pedir más seniority"
-   ],
-   "key": "60e483ef19003d3f",
-   "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "greenhouse:ripple",
@@ -139,6 +62,80 @@
    "is_new": false
   },
   {
+   "source": "himalayas",
+   "company": "Career Factory",
+   "title": "Senior SAP Project Manager EWM / MM / WM, S/4HANA (m/f/d)",
+   "url": "https://himalayas.app/companies/career-factory-eu/jobs/senior-sap-project-manager-ewm-mm-wm-s-4hana-m-f-d?utm_source=api",
+   "location": "Germany",
+   "remote": true,
+   "posted_at": "2026-12-25T11:57:10+00:00",
+   "description": "For an international enterprise, we are currently looking for an experienced SAP Project Lead (m/f/d) to support the delivery of a warehouse and materials management transformation initiative. The role combines project management, SAP logistics expertise (EWM, MM, WM) and stakeholder coordination within a complex environment. Key responsibilities Run one project plan for SAP EWM, MM and WM, covering scope, budget, team and risks Decide on priorities and open issues, and give management a clear status Lead SAP consultants, technical specialists and external partners across countries Have interfaces between the modules and to other systems checked before users start testing Steer testing and data transfer, and rehearse the cutover before go-live Get key users trained, so purchasing, stock and shipping run smoothly from day one Required experience Long-standing practice as an SAP project manager with your own plan, budget and team At least one SAP logistics rollout or implementation taken to go-live, ideally with EWM Good understanding of how SAP EWM, MM and WM work together, on S/4HANA or ECC You know what GxP means for testing, documentation and system changes Confident with senior stakeholders and external vendors, in classic and agile setups Fluent English; additional European languages are advantageous Project details Start: End of January 2027 Duration: 6 months with possible extension Allocation: 32-40 hours per week Location: Remote, aligned with Central European busines",
+   "salary": "",
+   "score": 63,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "2fe141bde49b1c07",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Körber",
+   "title": "SAP EWM Consultant - fully remote possible (Barcelona, ES)",
+   "url": "https://himalayas.app/companies/korber/jobs/sap-ewm-consultant-fully-remote-possible-barcelona-es?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted_at": "2026-12-25T08:41:44+00:00",
+   "description": "Your new home base at Körber is the Körber Supply Chain Consulting team. A smoothly running supply chain of goods - end-to-end - is what makes today’s world go round. Here is your chance to become part of this challenge. At Körber Supply Chain Consulting we work with our customers to envisage and implement their supply chains for tomorrow. We work with best-in-class software companies like SAP and turn our customers end-to-end supply chain vision into reality. We bring to the table supply-chain intelligence and advanced digital expertise gained in many projects. We ensure a seamless integration in the overall IT landscape of our customers, even down to driving automation technology on the hardware level. If you like software engineering and consulting, applied to real life problems in warehousing, transport management, yard management and manufacturing execution, you don’t need to look further. Your role in our team Recording and qualification of technical requirements from tenders and workshops at the customer's site Development of IT solution concepts and documentation in specifications and business blueprints Realization of solution concepts with the focus on SAP EWM and connected SAP modules Creation of test cases, support of tests at the customer, cutover and change management activities Conducting trainings Qualified support for solutions implemented at our customers Your profile Completed vocational training and/or university degree in information technology, supply ch",
+   "salary": "",
+   "score": 63,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "94f7c673f72d5a7a",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Career Factory",
+   "title": "Freelance SAP EWM Project Lead",
+   "url": "https://himalayas.app/companies/career-factory-eu/jobs/freelance-sap-ewm-project-lead?utm_source=api",
+   "location": "Germany",
+   "remote": true,
+   "posted_at": "2026-12-25T09:43:02+00:00",
+   "description": "For an international enterprise, we are currently looking for an experienced SAP EWM Project Lead to support the delivery of a warehouse management transformation initiative. The role combines project management, SAP EWM expertise and stakeholder coordination within a complex enterprise environment. Your Tasks End-to-end management of SAP EWM implementation activities Ownership of project timelines, budget, deliverables and risks Coordination of internal stakeholders and external service providers Alignment of business requirements with technical and operational teams Management of testing, deployment, go-live and post-go-live activities Project reporting and preparation of management decisions Your Talent Proven experience leading SAP EWM implementation or rollout projects At least one successful SAP EWM go-live in a responsible lead position Strong functional SAP EWM expertise, including hands-on customizing experience Experience working in regulated or compliance-driven environments, ideally GxP Strong IT project management and stakeholder management capabilities Experience managing external implementation partners Fluent English; additional European languages are advantageous Project details Start: End of January 2027 Duration: 6 months with possible extension Allocation: 32–40 hours per week Location: Remote, aligned with Central European business hours (CET/CEST). Travel requirement: up to 15% within Central Europe Travel expenses covered Die Career Factory GmbH agiert ",
+   "salary": "",
+   "score": 55,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "6e77c80cd19c361a",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Smarter Corp",
+   "title": "Vendor Manager",
+   "url": "https://himalayas.app/companies/smarter-corp/jobs/vendor-manager?utm_source=api",
+   "location": "Cyprus, Ukraine",
+   "remote": true,
+   "posted_at": "2026-12-25T09:20:31+00:00",
+   "description": "Ми будуємо технологічний фінтех-продукт у сфері цифрових активів та шукаємо в команду структурного, проактивного Vendor Manager / Бізнес-асистента , який стане правою рукою керівництва у пошуку, перевірці та підключенні зовнішніх B2B провайдерів. Це чудова точка входу у сферу digital asset та фінтеху: ми не вимагаємо глибокого досвіду в digital asset на старті, але шукаємо сильного комунікатора та організатора, який вміє домовлятися, швидко розбирається в нових інструментах і доводить задачі до результату. Requirements ● Пошук та ресерч вендорів: шукати на глобальному ринку B2B-рішення під задачі продукту (кастоді-сервіси для зберігання активів, платіжні шлюзи On Ramp/Off-Ramp, торгові платформи та постачальники ліквідності, біржі CEX/DEX). ● Комунікація та нетворкінг: виходити на перший контакт із представниками компаній та підтримувати активний діалог одночасно в Telegram, WhatsApp, пошті та на дзвінках у Google Meet. ● Підготовка та проведення демо-зустрічей: збирати вимоги та фідбек від внутрішньої команди (фаундера та техлідів), формувати чек-лист питань, організовувати демо-дзвінки з вендорами та фіксувати ключові домовленості. ● Тестування рішень: отримувати демо-доступи до платформ і самостійно (або разом із командою) перевіряти їхній функціонал на відповідність нашим бізнес сценаріям. ● Базовий комплаєнс та супровід NDA: перевіряти актуальність та покриття ліцензій, заявлених на сайтах вендорів, а також координувати підписання NDA між юристами обох сторін для отриман",
+   "salary": "",
+   "score": 53,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "af939c1a3405f145",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": false
+  },
+  {
    "source": "greenhouse:stripe",
    "company": "Stripe",
    "title": "Strategy & Operations Business Partner, International Renewals",
@@ -153,6 +150,26 @@
    "flags": [],
    "key": "419aefaf2d3b67c9",
    "first_seen": "2026-12-16T04:44:38+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Samsara",
+   "title": "Program Manager, Finance – Order-to-Cash Escalations",
+   "url": "https://himalayas.app/companies/samsara/jobs/program-manager-finance-order-to-cash-escalations?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-25T06:58:37+00:00",
+   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara , we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role Samsara is looking for a customer-facing finance professional to resolve complex Order-to-Cash issues for customers across EMEA, with occasional support for other regions. You’ll step in when a billing, collections or payment issue can’t be resolved through the usual process. You might start with little more than “the invoice looks wrong” and need to work out what happened, propose a fix and explain it clearly to the customer. This is an indi",
+   "salary": "",
+   "score": 46,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK",
+    "Puede pedir más seniority"
+   ],
+   "key": "60e483ef19003d3f",
+   "first_seen": "2026-12-25T17:13:30+00:00",
    "is_new": false
   },
   {
@@ -192,23 +209,6 @@
    "is_new": false
   },
   {
-   "source": "lever:tryjeeves",
-   "company": "tryjeeves",
-   "title": "Operations Analyst",
-   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
-   "location": "Argentina, AR",
-   "remote": null,
-   "posted_at": "2026-12-09T18:40:32.629000+00:00",
-   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "2007a65aa99cba20",
-   "first_seen": "2026-12-11T03:23:58+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:RyzLabs",
    "company": "RyzLabs",
    "title": "Operations Associate",
@@ -223,6 +223,23 @@
    "flags": [],
    "key": "a73425a6c7623276",
    "first_seen": "2026-12-15T07:38:40+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:tryjeeves",
+   "company": "tryjeeves",
+   "title": "Operations Analyst",
+   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
+   "location": "Argentina, AR",
+   "remote": null,
+   "posted_at": "2026-12-09T18:40:32.629000+00:00",
+   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "2007a65aa99cba20",
+   "first_seen": "2026-12-11T03:23:58+00:00",
    "is_new": false
   }
  ]
