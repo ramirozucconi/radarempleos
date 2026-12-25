@@ -1,65 +1,123 @@
 {
- "generated_at": "2026-12-25T00:13:13+00:00",
+ "generated_at": "2026-12-25T17:13:30+00:00",
  "stats": {
-  "raw": 7036,
-  "candidates": 11,
-  "new": 2,
+  "raw": 7030,
+  "candidates": 12,
+  "new": 6,
   "sources_ok": 70,
   "sources_total": 75
  },
  "jobs": [
   {
    "source": "himalayas",
-   "company": "Yopeso",
-   "title": "SAP Finance Consultant – General Ledger & Process Automation | UK",
-   "url": "https://himalayas.app/companies/yopeso/jobs/sap-finance-consultant-general-ledger-process-automation-uk?utm_source=api",
-   "location": "United Kingdom",
+   "company": "Stay U-nique",
+   "title": "Agente de Compras",
+   "url": "https://himalayas.app/companies/stay-u-nique/jobs/agente-de-compras?utm_source=api",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
    "remote": true,
-   "posted_at": "2026-12-24T21:49:28+00:00",
-   "description": "Yopeso has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 300 employees across five locations, we are dedicated to fostering a culture of growth, transparency, and professionalism. At Yopeso , we value authenticity, curiosity, and ambition. These values drive us to build strong connections within our community and with our partners, ensuring trust, integrity, and transparency in all our business practices. We strive to maintain the highest professional standards and continuously challenge ourselves to develop high-quality, high-performance, and secure software solutions. Our approach is rooted in efficient collaboration among passionate professionals working in agile teams. Guided by curiosity and ambition, we strive to create products that are meaningful and impactful, while remaining true to our authentic selves. Requirements Engagement type: Consultant (limited term) Location: Remote Role description We’re looking for an SAP Finance Consultant who has recently designed and implemented an end-to-end finance automation connected to SAP. You’ll join the General Ledger team within Record-to-Report and help standardise journal approvals, posting, reconciliation and month-end close as an international industrial group rolls out a shared S/4HANA template. You’ll configure GL processes, build and test workflows, and work with developers where extensions are needed. Must-have experi",
+   "posted_at": "2026-12-25T07:41:57+00:00",
+   "description": "¡Únete a Stay Unique! Somos Stay Unique, gestionamos Alojamientos Turísticos y Hoteles en España y Grecia, ganadores del World Travel Award y certificados como Great Place to Work. Buscamos un/a Agente de Compras (LATAM, 100 % remoto) para asegurar que nuestros apartamentos, almacenes y nuevos lanzamientos cuenten con el equipamiento y los insumos que necesitan, en plazo, con la mejor relación costo-calidad y con cada compra respaldada por su factura y documentación completas. Reportarás a la Supervisión de Servicios Centrales (Operaciones) y te coordinarás a diario con Servicios Centrales y Finanzas. Tareas Tramitar pedidos de equipamiento y reposiciones de apartamentos y almacenes según las solicitudes aprobadas y el estándar de dotación. Gestionar compras urgentes / de emergencia (incluidos fines de semana) siguiendo el protocolo acordado. Solicitar y comparar cotizaciones, proponer alternativas que mejoren precio y plazo, y mantener actualizada la base de proveedores. Coordinar entregas en apartamentos y almacenes y dar seguimiento a incidencias, cambios, devoluciones y reembolsos. Dar soporte a las compras de equipamiento de nuevos lanzamientos según el calendario de Servicios Centrales. Registrar y verificar pedidos y facturas de proveedores en los sistemas indicados (p. ej. Odoo y cuadros de control compartidos) con su soporte correspondiente. Solicitar a proveedores facturas pendientes o con errores (incluidas compras con tarjeta corporativa) y dar seguimiento hasta o",
+   "salary": "",
+   "score": 76,
+   "region": "Argentina",
+   "flags": [],
+   "key": "c27a177723fe2cc1",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Career Factory",
+   "title": "Senior SAP Project Manager EWM / MM / WM, S/4HANA (m/f/d)",
+   "url": "https://himalayas.app/companies/career-factory-eu/jobs/senior-sap-project-manager-ewm-mm-wm-s-4hana-m-f-d?utm_source=api",
+   "location": "Germany",
+   "remote": true,
+   "posted_at": "2026-12-25T11:57:10+00:00",
+   "description": "For an international enterprise, we are currently looking for an experienced SAP Project Lead (m/f/d) to support the delivery of a warehouse and materials management transformation initiative. The role combines project management, SAP logistics expertise (EWM, MM, WM) and stakeholder coordination within a complex environment. Key responsibilities Run one project plan for SAP EWM, MM and WM, covering scope, budget, team and risks Decide on priorities and open issues, and give management a clear status Lead SAP consultants, technical specialists and external partners across countries Have interfaces between the modules and to other systems checked before users start testing Steer testing and data transfer, and rehearse the cutover before go-live Get key users trained, so purchasing, stock and shipping run smoothly from day one Required experience Long-standing practice as an SAP project manager with your own plan, budget and team At least one SAP logistics rollout or implementation taken to go-live, ideally with EWM Good understanding of how SAP EWM, MM and WM work together, on S/4HANA or ECC You know what GxP means for testing, documentation and system changes Confident with senior stakeholders and external vendors, in classic and agile setups Fluent English; additional European languages are advantageous Project details Start: End of January 2027 Duration: 6 months with possible extension Allocation: 32-40 hours per week Location: Remote, aligned with Central European busines",
    "salary": "",
    "score": 63,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "2fe141bde49b1c07",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Körber",
+   "title": "SAP EWM Consultant - fully remote possible (Barcelona, ES)",
+   "url": "https://himalayas.app/companies/korber/jobs/sap-ewm-consultant-fully-remote-possible-barcelona-es?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted_at": "2026-12-25T08:41:44+00:00",
+   "description": "Your new home base at Körber is the Körber Supply Chain Consulting team. A smoothly running supply chain of goods - end-to-end - is what makes today’s world go round. Here is your chance to become part of this challenge. At Körber Supply Chain Consulting we work with our customers to envisage and implement their supply chains for tomorrow. We work with best-in-class software companies like SAP and turn our customers end-to-end supply chain vision into reality. We bring to the table supply-chain intelligence and advanced digital expertise gained in many projects. We ensure a seamless integration in the overall IT landscape of our customers, even down to driving automation technology on the hardware level. If you like software engineering and consulting, applied to real life problems in warehousing, transport management, yard management and manufacturing execution, you don’t need to look further. Your role in our team Recording and qualification of technical requirements from tenders and workshops at the customer's site Development of IT solution concepts and documentation in specifications and business blueprints Realization of solution concepts with the focus on SAP EWM and connected SAP modules Creation of test cases, support of tests at the customer, cutover and change management activities Conducting trainings Qualified support for solutions implemented at our customers Your profile Completed vocational training and/or university degree in information technology, supply ch",
+   "salary": "",
+   "score": 63,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "94f7c673f72d5a7a",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Career Factory",
+   "title": "Freelance SAP EWM Project Lead",
+   "url": "https://himalayas.app/companies/career-factory-eu/jobs/freelance-sap-ewm-project-lead?utm_source=api",
+   "location": "Germany",
+   "remote": true,
+   "posted_at": "2026-12-25T09:43:02+00:00",
+   "description": "For an international enterprise, we are currently looking for an experienced SAP EWM Project Lead to support the delivery of a warehouse management transformation initiative. The role combines project management, SAP EWM expertise and stakeholder coordination within a complex enterprise environment. Your Tasks End-to-end management of SAP EWM implementation activities Ownership of project timelines, budget, deliverables and risks Coordination of internal stakeholders and external service providers Alignment of business requirements with technical and operational teams Management of testing, deployment, go-live and post-go-live activities Project reporting and preparation of management decisions Your Talent Proven experience leading SAP EWM implementation or rollout projects At least one successful SAP EWM go-live in a responsible lead position Strong functional SAP EWM expertise, including hands-on customizing experience Experience working in regulated or compliance-driven environments, ideally GxP Strong IT project management and stakeholder management capabilities Experience managing external implementation partners Fluent English; additional European languages are advantageous Project details Start: End of January 2027 Duration: 6 months with possible extension Allocation: 32–40 hours per week Location: Remote, aligned with Central European business hours (CET/CEST). Travel requirement: up to 15% within Central Europe Travel expenses covered Die Career Factory GmbH agiert ",
+   "salary": "",
+   "score": 55,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "6e77c80cd19c361a",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Smarter Corp",
+   "title": "Vendor Manager",
+   "url": "https://himalayas.app/companies/smarter-corp/jobs/vendor-manager?utm_source=api",
+   "location": "Cyprus, Ukraine",
+   "remote": true,
+   "posted_at": "2026-12-25T09:20:31+00:00",
+   "description": "Ми будуємо технологічний фінтех-продукт у сфері цифрових активів та шукаємо в команду структурного, проактивного Vendor Manager / Бізнес-асистента , який стане правою рукою керівництва у пошуку, перевірці та підключенні зовнішніх B2B провайдерів. Це чудова точка входу у сферу digital asset та фінтеху: ми не вимагаємо глибокого досвіду в digital asset на старті, але шукаємо сильного комунікатора та організатора, який вміє домовлятися, швидко розбирається в нових інструментах і доводить задачі до результату. Requirements ● Пошук та ресерч вендорів: шукати на глобальному ринку B2B-рішення під задачі продукту (кастоді-сервіси для зберігання активів, платіжні шлюзи On Ramp/Off-Ramp, торгові платформи та постачальники ліквідності, біржі CEX/DEX). ● Комунікація та нетворкінг: виходити на перший контакт із представниками компаній та підтримувати активний діалог одночасно в Telegram, WhatsApp, пошті та на дзвінках у Google Meet. ● Підготовка та проведення демо-зустрічей: збирати вимоги та фідбек від внутрішньої команди (фаундера та техлідів), формувати чек-лист питань, організовувати демо-дзвінки з вендорами та фіксувати ключові домовленості. ● Тестування рішень: отримувати демо-доступи до платформ і самостійно (або разом із командою) перевіряти їхній функціонал на відповідність нашим бізнес сценаріям. ● Базовий комплаєнс та супровід NDA: перевіряти актуальність та покриття ліцензій, заявлених на сайтах вендорів, а також координувати підписання NDA між юристами обох сторін для отриман",
+   "salary": "",
+   "score": 53,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "af939c1a3405f145",
+   "first_seen": "2026-12-25T17:13:30+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Samsara",
+   "title": "Program Manager, Finance – Order-to-Cash Escalations",
+   "url": "https://himalayas.app/companies/samsara/jobs/program-manager-finance-order-to-cash-escalations?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-25T06:58:37+00:00",
+   "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara , we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role Samsara is looking for a customer-facing finance professional to resolve complex Order-to-Cash issues for customers across EMEA, with occasional support for other regions. You’ll step in when a billing, collections or payment issue can’t be resolved through the usual process. You might start with little more than “the invoice looks wrong” and need to work out what happened, propose a fix and explain it clearly to the customer. This is an indi",
+   "salary": "",
+   "score": 46,
    "region": "Reino Unido",
    "flags": [
-    "Requiere visa UK"
+    "Requiere visa UK",
+    "Puede pedir más seniority"
    ],
-   "key": "a8cf826d85e705f4",
-   "first_seen": "2026-12-25T00:13:13+00:00",
+   "key": "60e483ef19003d3f",
+   "first_seen": "2026-12-25T17:13:30+00:00",
    "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Altia",
-   "title": "59760 - Business Analyst Normal",
-   "url": "https://himalayas.app/companies/altia/jobs/59760-business-analyst-normal?utm_source=api",
-   "location": "Belgium",
-   "remote": true,
-   "posted_at": "2026-12-24T18:50:16+00:00",
-   "description": "59760 - Business Analyst Normal ALTIA (IT Consultancy company) is hiring a Business Analyst to join a large, international, and multicultural European institutional environment. Looking for your next professional challenge as a Business Analyst? We have an opportunity that might be just what you are looking for! ABOUT US At ALTIA, we are a team of more than 4,000 professionals across 25 locations in 9 countries. We design and develop innovative digital solutions for over 1,000 organizations that drive transformation and progress. Our purpose: to grow by helping others grow - sustainably and responsibly. Our values: commitment, closeness, innovation, and collaboration - guide us every step of the way. Learn more at www.altiacompany.com WHAT WE ARE LOOKING FOR: We are seeking a Business Analyst to support the development analysis, specifications, and third-line support of web-based enterprise applications supporting international cooperation and development programmes within a public-sector or institutional environment. Must-haves for this challenge (required experience, knowledge & skills): Qualification: University degree corresponding to EQF Level 7 (master’s level or 5 years of higher education) + minimum 5 years of IT professional experience; OR EQF Level 6 (bachelor’s level or 3 years of higher education) + minimum 7 years of IT professional experience. English: Very good knowledge, both spoken and written (Level B2 or higher CEFR). Specific expertise: Development analysi",
-   "salary": "EUR 84000–84000 al año",
-   "score": 57,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "6d5c6afa498f495c",
-   "first_seen": "2026-12-25T00:13:13+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Aura",
-   "title": "Revenue Operations Analyst, Partnerships",
-   "url": "https://himalayas.app/companies/auraframes/jobs/revenue-operations-analyst-partnerships?utm_source=api",
-   "location": "Poland",
-   "remote": true,
-   "posted_at": "2026-12-22T09:06:30+00:00",
-   "description": "We are on a mission to empower people of all ages to thrive in an increasingly connected world. By uniting Aura and Qoria, organizations driven by personal experiences with identity theft and cyberbullying, our AI-powered platform brings together global category leaders to build a safer internet across all stages of life–protecting individuals and families across home, school, and work environments. Today, our $340M+ ARR platform protects millions of individuals and families, and 32k schools worldwide. Driven by a global team of over 1,000 people, we are combining intelligent digital threat protection with student and child wellbeing tools so everyone can navigate the digital world safely and with confidence. Revenue Operations Analyst, Partnerships We are seeking a dynamic team player to join Aura in a new role which combines data analytics, revenue accounting, and business partnership. As part of our mission to drive consistent growth in our partner revenue channel, this position will play a critical role in aligning partner analytics with accurate revenue forecasting and GAAP-compliant reporting. The Revenue Operations Analyst, Partnerships will collaborate closely with internal and external stakeholders to contribute towards the revenue process for our rapidly expanding partner channel. This role is responsible for ensuring accurate partner billing, analytics, and reporting. Reporting to the Director of Partner Revenue Operations, the ideal candidate will bring strong dat",
-   "salary": "",
-   "score": 67,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "68cabb879c419b1b",
-   "first_seen": "2026-12-22T17:32:44+00:00",
-   "is_new": false
   },
   {
    "source": "greenhouse:ripple",
@@ -81,23 +139,6 @@
    "is_new": false
   },
   {
-   "source": "himalayas",
-   "company": "Effective People",
-   "title": "Senior Financial Analyst (1-year contract, remote) (Poland, PL)",
-   "url": "https://himalayas.app/companies/effective-people/jobs/senior-financial-analyst-1-year-contract-remote-poland-pl?utm_source=api",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-   "remote": true,
-   "posted_at": "2026-12-20T12:45:42+00:00",
-   "description": "Location: EU countries, remote Contract type: Fixed-term employment contract or B2B Duration: 1 year, with the possibility of extension About the Role Join Effective People as a Senior Financial Analyst and take ownership of key accounting and financial operations processes, with a strong focus on P&L (Income Statement) analysis, journal entries and financial reconciliations. You will work closely with regional finance teams, Project Managers and leadership, contributing to accurate financial reporting, efficient accounting operations and informed business decisions. About the Company At Effective People , we put people first. As a global leader in SAP SuccessFactors implementation, HR advisory and workforce solutions, we empower businesses to optimize performance, streamline payroll and elevate employee experiences. With over 18 years of experience, our 150 expert consultants have successfully delivered 1,000+ projects across 100+ countries. Recognized in the SAP Hall of Fame, we hold SAP Expert status, boasting 13 SAP Quality Awards and multiple Partner Excellence Awards. Your Role & Responsibilities Contract Review: Assess financial terms, accounting regulations, and compliance with customer contracts. Project Setup & Closure: Own financial setup, reconciliation and closure across the project lifecycle. Revenue Recognition: Own accurate, compliant booking of revenue in line with accounting standards, including deferred revenue and WIP. P&L Review & Controlling : Perform mo",
-   "salary": "",
-   "score": 60,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "51e05548b898a609",
-   "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": false
-  },
-  {
    "source": "greenhouse:stripe",
    "company": "Stripe",
    "title": "Strategy & Operations Business Partner, International Renewals",
@@ -112,25 +153,6 @@
    "flags": [],
    "key": "419aefaf2d3b67c9",
    "first_seen": "2026-12-16T04:44:38+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Caixa Mágica Software",
-   "title": "Senior Business Analyst",
-   "url": "https://himalayas.app/companies/caixa-magica-software/jobs/senior-business-analyst-4249469076?utm_source=api",
-   "location": "Portugal",
-   "remote": true,
-   "posted_at": "2026-12-24T15:41:58+00:00",
-   "description": "Overview: We are looking for a Senior Business Analyst to join one of Portugal's largest energy companies and one of Europe's leading energy groups. In this role, you will turn client needs into clear requirements for the project team and developers, supporting the evolution of existing applications and the design of new ones. What will you do? Ensure that client requirements are clear and understandable to the project team and the developers; Support the evolution of existing applications through the gathering and analysis of business needs; Contribute to the design of new applications, based on the needs identified; Define and put into practice test acceptance criteria; Map business processes, workflows and application screens; Support discovery activities; Use AI tools to support business analysis activities; Collaborate closely with the project team, following Agile / Scrum practices. What are we looking for? Up to 10 years of experience in the role; University Degree in Engineering, Information Systems, Management or another area relevant to the role; Experience with project management methodologies: Agile / Scrum and Design Thinking; Ability to map business processes, workflows and application screens; Ability to use AI tools to support business analysis activities; Ability to support discovery activities; Excellent analytical and communication skills; Attention to detail and a proactive attitude; Motivation, willingness to learn and a strong sense of responsibility; Kn",
-   "salary": "",
-   "score": 48,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 10+ años"
-   ],
-   "key": "189309b9000cf696",
-   "first_seen": "2026-12-24T17:15:08+00:00",
    "is_new": false
   },
   {
@@ -170,23 +192,6 @@
    "is_new": false
   },
   {
-   "source": "lever:RyzLabs",
-   "company": "RyzLabs",
-   "title": "Operations Associate",
-   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
-   "location": "Buenos Aires, AR",
-   "remote": null,
-   "posted_at": "2026-12-14T15:34:59.844000+00:00",
-   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "a73425a6c7623276",
-   "first_seen": "2026-12-15T07:38:40+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:tryjeeves",
    "company": "tryjeeves",
    "title": "Operations Analyst",
@@ -201,6 +206,23 @@
    "flags": [],
    "key": "2007a65aa99cba20",
    "first_seen": "2026-12-11T03:23:58+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:RyzLabs",
+   "company": "RyzLabs",
+   "title": "Operations Associate",
+   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
+   "location": "Buenos Aires, AR",
+   "remote": null,
+   "posted_at": "2026-12-14T15:34:59.844000+00:00",
+   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a73425a6c7623276",
+   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   }
  ]

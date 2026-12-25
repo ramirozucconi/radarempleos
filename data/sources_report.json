@@ -9,7 +9,7 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 68
+  "jobs": 66
  },
  "ashby:harvey": {
   "ok": true,
@@ -173,7 +173,7 @@
  },
  "greenhouse:okx": {
   "ok": true,
-  "jobs": 424
+  "jobs": 423
  },
  "greenhouse:payoneer": {
   "ok": true,
@@ -193,7 +193,7 @@
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 724
+  "jobs": 721
  },
  "himalayas:SAP": {
   "ok": true,
