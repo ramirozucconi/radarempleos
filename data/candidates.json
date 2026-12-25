@@ -1,142 +1,48 @@
 {
- "generated_at": "2026-12-24T17:15:08+00:00",
+ "generated_at": "2026-12-25T00:13:13+00:00",
  "stats": {
-  "raw": 7042,
-  "candidates": 19,
-  "new": 6,
+  "raw": 7036,
+  "candidates": 11,
+  "new": 2,
   "sources_ok": 70,
   "sources_total": 75
  },
  "jobs": [
   {
    "source": "himalayas",
+   "company": "Yopeso",
+   "title": "SAP Finance Consultant – General Ledger & Process Automation | UK",
+   "url": "https://himalayas.app/companies/yopeso/jobs/sap-finance-consultant-general-ledger-process-automation-uk?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-24T21:49:28+00:00",
+   "description": "Yopeso has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 300 employees across five locations, we are dedicated to fostering a culture of growth, transparency, and professionalism. At Yopeso , we value authenticity, curiosity, and ambition. These values drive us to build strong connections within our community and with our partners, ensuring trust, integrity, and transparency in all our business practices. We strive to maintain the highest professional standards and continuously challenge ourselves to develop high-quality, high-performance, and secure software solutions. Our approach is rooted in efficient collaboration among passionate professionals working in agile teams. Guided by curiosity and ambition, we strive to create products that are meaningful and impactful, while remaining true to our authentic selves. Requirements Engagement type: Consultant (limited term) Location: Remote Role description We’re looking for an SAP Finance Consultant who has recently designed and implemented an end-to-end finance automation connected to SAP. You’ll join the General Ledger team within Record-to-Report and help standardise journal approvals, posting, reconciliation and month-end close as an international industrial group rolls out a shared S/4HANA template. You’ll configure GL processes, build and test workflows, and work with developers where extensions are needed. Must-have experi",
+   "salary": "",
+   "score": 63,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK"
+   ],
+   "key": "a8cf826d85e705f4",
+   "first_seen": "2026-12-25T00:13:13+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
    "company": "Altia",
-   "title": "60091- Senior Business Analyst",
-   "url": "https://himalayas.app/companies/altia/jobs/60091-senior-business-analyst?utm_source=api",
+   "title": "59760 - Business Analyst Normal",
+   "url": "https://himalayas.app/companies/altia/jobs/59760-business-analyst-normal?utm_source=api",
    "location": "Belgium",
    "remote": true,
-   "posted_at": "2026-12-24T13:15:35+00:00",
-   "description": "60091 - Business Analyst Advanced ALTIA (IT Consultancy company) is hiring a Business Analyst Advanced to support in a large, international, and multicultural European institutional environment. Looking for your next professional challenge as Business Analyst Advanced? We have an opportunity that might be just what you are looking for! ABOUT US At ALTIA, we are a team of more than 4,000 professionals across 25 locations in 9 countries. We design and develop innovative digital solutions for over 1,000 organizations that drive transformation and progress. Our purpose: to grow by helping others grow - sustainably and responsibly. Our values: commitment, closeness, innovation, and collaboration - guide us every step of the way. Learn more at www.altiacompany.com WHAT WE ARE LOOKING FOR: We are seeking a Business Analyst Advanced to provide business-analysis and functional-support services within a large, international, and multicultural environment. You will work with IT service management, knowledge-management tools, and Agile methodologies, providing expert advice, coaching, and stakeholder coordination across large international organisations. Must-haves for this challenge (required knowledge, experience & skills): Experience with IT service management, knowledge-management tools, and Agile methodologies. Experience providing expert advice, coaching, and stakeholder coordination within large international organisations. Advanced functional application support and incident mana",
-   "salary": "EUR 74185–74185 al año",
+   "posted_at": "2026-12-24T18:50:16+00:00",
+   "description": "59760 - Business Analyst Normal ALTIA (IT Consultancy company) is hiring a Business Analyst to join a large, international, and multicultural European institutional environment. Looking for your next professional challenge as a Business Analyst? We have an opportunity that might be just what you are looking for! ABOUT US At ALTIA, we are a team of more than 4,000 professionals across 25 locations in 9 countries. We design and develop innovative digital solutions for over 1,000 organizations that drive transformation and progress. Our purpose: to grow by helping others grow - sustainably and responsibly. Our values: commitment, closeness, innovation, and collaboration - guide us every step of the way. Learn more at www.altiacompany.com WHAT WE ARE LOOKING FOR: We are seeking a Business Analyst to support the development analysis, specifications, and third-line support of web-based enterprise applications supporting international cooperation and development programmes within a public-sector or institutional environment. Must-haves for this challenge (required experience, knowledge & skills): Qualification: University degree corresponding to EQF Level 7 (master’s level or 5 years of higher education) + minimum 5 years of IT professional experience; OR EQF Level 6 (bachelor’s level or 3 years of higher education) + minimum 7 years of IT professional experience. English: Very good knowledge, both spoken and written (Level B2 or higher CEFR). Specific expertise: Development analysi",
+   "salary": "EUR 84000–84000 al año",
    "score": 57,
    "region": "Europa (UE)",
    "flags": [],
-   "key": "bf6967165197f045",
-   "first_seen": "2026-12-24T17:15:08+00:00",
+   "key": "6d5c6afa498f495c",
+   "first_seen": "2026-12-25T00:13:13+00:00",
    "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Bosch Group",
-   "title": "SAP Intralogistics to Demand (I2D) Functional Consultant",
-   "url": "https://himalayas.app/companies/bosch-group/jobs/sap-intralogistics-to-demand-i2d-functional-consultant?utm_source=api",
-   "location": "Romania",
-   "remote": true,
-   "posted_at": "2026-12-24T00:53:23+00:00",
-   "description": "Support SAP transformation, implementation, migration, and rollout projects, ensuring alignment with project objectives, global SAP templates, organizational standards, and established delivery methodologies. Coordinate and support SAP initiatives, including migration planning, process harmonization, organizational readiness, and change management activities. Collaborate with business stakeholders, functional consultants, technical teams, and project management teams throughout the SAP project lifecycle, from discovery and planning through implementation, go-live, and stabilization. Coordinate Fit-to-Standard and Gap Analysis activities, ensuring identified deviations, business requirements, and process harmonization needs are documented, assessed, and addressed by the responsible functional teams. Support global SAP template definition, development, deployment and rollout preparation activities, coordinating local responsibilities such as data cleansing, process alignment, authorization readiness, testing preparation, and end-user training. Apply SAP Activate (or similar) methodology and established project management practices across relevant project phases, including Discover, Prepare, Explore, Realize, Deploy, and Run. Coordinate cross-functional activities, dependencies, deliverables, milestones, risks, and issues to ensure alignment between business, functional, and technical workstreams. Support project planning, progress tracking, status reporting, stakeholder communi",
-   "salary": "",
-   "score": 56,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 10+ años"
-   ],
-   "key": "53334cd80606c244",
-   "first_seen": "2026-12-24T17:15:08+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Fusion Consulting",
-   "title": "Senior IT Project Manager - SAP Supply Chain in Pharma",
-   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-sap-supply-chain-in-pharma-9245879817?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted_at": "2026-12-24T03:11:45+00:00",
-   "description": "We are looking for an experienced SAP Logistics Project Manager to lead SAP logistics and supply chain transformation initiatives within a complex pharmaceutical environment. The role focuses on managing SAP implementation, integration, and optimisation projects across warehouse management, inventory management, procurement, and distribution processes. You will be responsible for end-to-end project delivery, coordinating cross-functional teams, managing stakeholders, and ensuring SAP logistics solutions align with business requirements, operational objectives, and pharmaceutical regulatory standards. Key Responsibilities Lead end-to-end SAP logistics projects, including implementation, migration, integration, and optimisation initiatives. Manage project scope, timelines, budgets, resources, risks, and deliverables to ensure successful execution. Oversee SAP logistics workstreams involving SAP EWM, MM, WM, and related supply chain processes. Coordinate cross-functional teams, including SAP functional consultants, technical specialists, business stakeholders, and external vendors. Ensure alignment between SAP solutions and business requirements across warehouse management, procurement, inventory management, and distribution. Manage integration dependencies between SAP logistics modules and other enterprise systems. Lead project governance activities, including stakeholder reporting, risk management, and escalation processes. Oversee testing, data migration, deployment, and go-l",
-   "salary": "",
-   "score": 52,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority",
-    "Pide 8+ años"
-   ],
-   "key": "9818b16d4f8e45b9",
-   "first_seen": "2026-12-24T17:15:08+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Caixa Mágica Software",
-   "title": "Senior Business Analyst",
-   "url": "https://himalayas.app/companies/caixa-magica-software/jobs/senior-business-analyst-4249469076?utm_source=api",
-   "location": "Portugal",
-   "remote": true,
-   "posted_at": "2026-12-24T15:41:58+00:00",
-   "description": "Overview: We are looking for a Senior Business Analyst to join one of Portugal's largest energy companies and one of Europe's leading energy groups. In this role, you will turn client needs into clear requirements for the project team and developers, supporting the evolution of existing applications and the design of new ones. What will you do? Ensure that client requirements are clear and understandable to the project team and the developers; Support the evolution of existing applications through the gathering and analysis of business needs; Contribute to the design of new applications, based on the needs identified; Define and put into practice test acceptance criteria; Map business processes, workflows and application screens; Support discovery activities; Use AI tools to support business analysis activities; Collaborate closely with the project team, following Agile / Scrum practices. What are we looking for? Up to 10 years of experience in the role; University Degree in Engineering, Information Systems, Management or another area relevant to the role; Experience with project management methodologies: Agile / Scrum and Design Thinking; Ability to map business processes, workflows and application screens; Ability to use AI tools to support business analysis activities; Ability to support discovery activities; Excellent analytical and communication skills; Attention to detail and a proactive attitude; Motivation, willingness to learn and a strong sense of responsibility; Kn",
-   "salary": "",
-   "score": 48,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 10+ años"
-   ],
-   "key": "189309b9000cf696",
-   "first_seen": "2026-12-24T17:15:08+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Altia",
-   "title": "60364 - Business Analyst Advanced",
-   "url": "https://himalayas.app/companies/altia/jobs/60364-business-analyst-advanced?utm_source=api",
-   "location": "Belgium",
-   "remote": true,
-   "posted_at": "2026-12-24T14:46:03+00:00",
-   "description": "60364 - Business Analyst Advanced ALTIA (IT Consultancy company) is hiring a Business Analyst Advanced to join a large, international, and multicultural European institutional environment (work delivered far-site / remote, with Luxembourg as place of delivery). Looking for your next professional challenge as a Business Analyst Advanced? We have an opportunity that might be just what you are looking for! ABOUT US At ALTIA, we are a team of more than 4,000 professionals across 25 locations in 9 countries. We design and develop innovative digital solutions for over 1,000 organizations that drive transformation and progress. Our purpose: to grow by helping others grow - sustainably and responsibly. Our values: commitment, closeness, innovation, and collaboration - guide us every step of the way. Learn more at www.altiacompany.com WHAT WE ARE LOOKING FOR: We are seeking a Business Analyst Advanced to carry out business analysis, requirements engineering, and functional design for corporate legislative-information and digital-service platforms (management of EU legislation/acquis, interoperability with EUR-Lex, Commission tools such as Decide and Edit/Leos, and ontology-driven structuring of legal content). Working in a multi-team, Agile and PM²-based environment, your tasks will include defining scope and business cases, facilitating stakeholder workshops, GAP and impact analysis, BPMN/UML process modelling, functional design, interoperability analysis, mock-ups/wireframes, produc",
-   "salary": "EUR 86500–86500 al año",
-   "score": 47,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 10+ años"
-   ],
-   "key": "4b9c9194a58a667f",
-   "first_seen": "2026-12-24T17:15:08+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Altia",
-   "title": "58434 - Business Analyst Senior",
-   "url": "https://himalayas.app/companies/altia/jobs/58434-business-analyst-senior?utm_source=api",
-   "location": "Belgium",
-   "remote": true,
-   "posted_at": "2026-12-24T14:33:20+00:00",
-   "description": "58434 - Business Analyst Senior ALTIA (IT Consultancy company) is hiring a Business Analyst Senior to support a European Commission project (work delivered far-site / remote, with Brussels as place of delivery and possible on-site presence upon written request with 14 days' notice). Looking for your next professional challenge as a Business Analyst Senior? We have an opportunity that might be just what you are looking for! ABOUT US At ALTIA, we are a team of more than 4,000 professionals across 25 locations in 9 countries. We design and develop innovative digital solutions for over 1,000 organizations that drive transformation and progress. Our purpose: to grow by helping others grow - sustainably and responsibly. Our values: commitment, closeness, innovation, and collaboration - guide us every step of the way. Learn more at www.altiacompany.com WHAT WE ARE LOOKING FOR: We are seeking a Business Analyst Senior to support the analysis, development, and maintenance of Information Systems for the Common Agricultural Policy (CAP). You will join an international, cross-functional team in a European institutional environment, working under the EC PM² methodology and Agile@EC, with English as the working language. Must-haves for this challenge (mandatory requirements): University degree at EQF Level 7 + 15 years of IT experience, or EQF Level 6 + 17 years of IT experience, or secondary education + 22 years of IT experience. Business Process Modelling: ≥ 14 years of experience. Atlas",
-   "salary": "EUR 122625–122625 al año",
-   "score": 42,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 15+ años"
-   ],
-   "key": "6ab74356640ba7c8",
-   "first_seen": "2026-12-24T17:15:08+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Nagarro",
-   "title": "SAP FICA Consultant with German",
-   "url": "https://himalayas.app/companies/nagarro/jobs/sap-fica-consultant-with-german-413308377?utm_source=api",
-   "location": "Poland",
-   "remote": true,
-   "posted_at": "2026-12-23T11:16:55+00:00",
-   "description": "We are looking for a Senior SAP FI-CA Consultant to join our SAP Finance team. You will design, configure, and implement SAP FI-CA solutions supporting receivables and payables processes in SAP S/4HANA, working closely with business stakeholders, technical consultants, solution architects, and customer teams on implementation, rollout, and support projects. At this level, you will independently manage complex functional requirements, take ownership of solution quality, and provide guidance to less experienced consultants. Key Responsibilities - Analyze business requirements and translate them into functional specifications and SAP FI-CA solutions. - Design, configure, test, and implement SAP FI-CA functionalities, including contract accounts, business partners, payment processing, clearing, dunning, collections, and invoicing. - Configure and optimize FI-CA processes to meet customer requirements while following SAP best practices. - Work closely with technical teams to define functional requirements for enhancements, interfaces, reports, and data migration activities. - Support integration between SAP FI-CA, SAP Finance (FI/CO), and other SAP modules or external systems. - Participate in SAP S/4HANA implementation, migration, rollout, and optimization projects. - Conduct functional testing, support integration testing and UAT, and resolve issues during implementation and post-go-live support. - Identify opportunities for process improvements and recommend standard SAP soluti",
-   "salary": "",
-   "score": 67,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "265b89bd0afcd5a6",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": false
   },
   {
    "source": "himalayas",
@@ -153,23 +59,6 @@
    "flags": [],
    "key": "68cabb879c419b1b",
    "first_seen": "2026-12-22T17:32:44+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Shift Markets",
-   "title": "Financial Operations Associate",
-   "url": "https://himalayas.app/companies/shift-markets/jobs/financial-operations-associate?utm_source=api",
-   "location": "Argentina, Brazil, Chile, Mexico, Peru, Philippines, South Africa, Uruguay",
-   "remote": true,
-   "posted_at": "2026-12-20T05:59:05+00:00",
-   "description": "Financial Operations Associate We are seeking a Financial Operations Associate for our partner entity to support global operations. In this role, you will be a part of the financial operations team, processing deposits, withdrawals, reconciliations, and cash management, ensuring accuracy, timeliness, and compliance. You will also facilitate reporting and partner with the accounting team on analysis to support leadership decisions, while coordinating seamlessly with regional teams to uphold high operational and control standards. We are growing quickly, and an opportunity has developed on our Financial Operations team for a Financial Operations Associate. Responsibilities Client Transactions: Own end-to-end processing of client deposits and withdrawals, ensuring SLA adherence and robust controls. Cash Management: Lead daily cash management across multiple PSPs, banks, and currencies; optimize liquidity and funding transfers. Reconciliations: Oversee reconciliations of client funds, trading platforms, and ledger balances; investigate and resolve breaks and exceptions. Operational Hand-offs: Maintain accurate balance tracking and coordinate with regional/global teams for handoffs and issue escalation. Compliance & Audit: Partner with Compliance/Accounting on audits, payment risk monitoring, and financial controls; contribute to policy and SOP updates. Process Improvement: Drive operational excellence projects (tooling, workflow automation, vendor/process evaluations) to reduce r",
-   "salary": "",
-   "score": 66,
-   "region": "Argentina",
-   "flags": [],
-   "key": "e76d9b319f2d8250",
-   "first_seen": "2026-12-20T15:40:54+00:00",
    "is_new": false
   },
   {
@@ -193,25 +82,6 @@
   },
   {
    "source": "himalayas",
-   "company": "CHARACTERS CONNECTION LTD",
-   "title": "SAP APPLICATION MANAGER – S/4HANA PUBLIC CLOUD (F/M/D)",
-   "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/sap-application-manager-s-4hana-public-cloud-f-m-d?utm_source=api",
-   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-   "remote": true,
-   "posted_at": "2026-12-23T15:17:57+00:00",
-   "description": "For our client, a European e-mobility company, we are looking for an SAP Application Manager – S/4HANA Public Cloud (f/m/d). The company runs its finance and procurement processes on SAP S/4HANA Public Cloud. The Enterprise Solutions team keeps that landscape stable and moving forward, together with business process owners, SAP Support and external AMS and consulting partners. Demand from the business is growing faster than the team, and this role is here to change that. You take ownership of selected application areas and become the person the business calls first. You make decisions, drive incidents and changes to a clean finish and turn requirements into working solutions. A proactive mindset matters more here than any certificate. RESPONSIBILITIES: - Own selected SAP S/4HANA Public Cloud application areas and keep operations stable, efficient and business-oriented.- Act as the central contact between business process owners, SAP Support and AMS and consulting partners. You decide, you don't just forward tickets.- Steer incidents, service requests, enhancements and change requests to resolution, on time and with quality.- Analyse business requirements, translate them into functional solutions and drive process improvements.- Run release management: planning, impact assessment, user acceptance and regression testing.- Support process governance, documentation and user enablement. PROFILE: - 2+ years in SAP application management, SAP consulting or a comparable role; medior ",
-   "salary": "",
-   "score": 63,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "ea434d214b4d0e82",
-   "first_seen": "2026-12-23T17:14:20+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
    "company": "Effective People",
    "title": "Senior Financial Analyst (1-year contract, remote) (Poland, PL)",
    "url": "https://himalayas.app/companies/effective-people/jobs/senior-financial-analyst-1-year-contract-remote-poland-pl?utm_source=api",
@@ -225,46 +95,6 @@
    "flags": [],
    "key": "51e05548b898a609",
    "first_seen": "2026-12-20T15:40:54+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Fusion Consulting",
-   "title": "Senior IT Project Manager -  SAP Supply Chain in Pharma",
-   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-sap-supply-chain-in-pharma?utm_source=api",
-   "location": "Poland",
-   "remote": true,
-   "posted_at": "2026-12-23T21:01:10+00:00",
-   "description": "We are looking for an experienced SAP Logistics Project Manager to lead SAP logistics and supply chain transformation initiatives within a complex pharmaceutical environment. The role focuses on managing SAP implementation, integration, and optimisation projects across warehouse management, inventory management, procurement, and distribution processes. You will be responsible for end-to-end project delivery, coordinating cross-functional teams, managing stakeholders, and ensuring SAP logistics solutions align with business requirements, operational objectives, and pharmaceutical regulatory standards. Key Responsibilities Lead end-to-end SAP logistics projects, including implementation, migration, integration, and optimisation initiatives. Manage project scope, timelines, budgets, resources, risks, and deliverables to ensure successful execution. Oversee SAP logistics workstreams involving SAP EWM, MM, WM, and related supply chain processes. Coordinate cross-functional teams, including SAP functional consultants, technical specialists, business stakeholders, and external vendors. Ensure alignment between SAP solutions and business requirements across warehouse management, procurement, inventory management, and distribution. Manage integration dependencies between SAP logistics modules and other enterprise systems. Lead project governance activities, including stakeholder reporting, risk management, and escalation processes. Oversee testing, data migration, deployment, and go-l",
-   "salary": "",
-   "score": 52,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority",
-    "Pide 8+ años"
-   ],
-   "key": "6b2d83a477e23527",
-   "first_seen": "2026-12-24T00:18:58+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Fusion Consulting",
-   "title": "Senior SAP Supply Chain Project Manager in Pharma",
-   "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-sap-supply-chain-project-manager-in-pharma-8715865681?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted_at": "2026-12-23T08:46:53+00:00",
-   "description": "We are looking for an experienced SAP Logistics Project Manager to lead SAP logistics and supply chain transformation initiatives within a complex pharmaceutical environment. The role focuses on managing SAP implementation, integration, and optimisation projects across warehouse management, inventory management, procurement, and distribution processes. You will be responsible for end-to-end project delivery, coordinating cross-functional teams, managing stakeholders, and ensuring SAP logistics solutions align with business requirements, operational objectives, and pharmaceutical regulatory standards. Key Responsibilities Lead end-to-end SAP logistics projects, including implementation, migration, integration, and optimisation initiatives. Manage project scope, timelines, budgets, resources, risks, and deliverables to ensure successful execution. Oversee SAP logistics workstreams involving SAP EWM, MM, WM, and related supply chain processes. Coordinate cross-functional teams, including SAP functional consultants, technical specialists, business stakeholders, and external vendors. Ensure alignment between SAP solutions and business requirements across warehouse management, procurement, inventory management, and distribution. Manage integration dependencies between SAP logistics modules and other enterprise systems. Lead project governance activities, including stakeholder reporting, risk management, and escalation processes. Oversee testing, data migration, deployment, and go-l",
-   "salary": "",
-   "score": 52,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority",
-    "Pide 8+ años"
-   ],
-   "key": "25e318369ea33821",
-   "first_seen": "2026-12-23T17:14:20+00:00",
    "is_new": false
   },
   {
@@ -282,6 +112,25 @@
    "flags": [],
    "key": "419aefaf2d3b67c9",
    "first_seen": "2026-12-16T04:44:38+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Caixa Mágica Software",
+   "title": "Senior Business Analyst",
+   "url": "https://himalayas.app/companies/caixa-magica-software/jobs/senior-business-analyst-4249469076?utm_source=api",
+   "location": "Portugal",
+   "remote": true,
+   "posted_at": "2026-12-24T15:41:58+00:00",
+   "description": "Overview: We are looking for a Senior Business Analyst to join one of Portugal's largest energy companies and one of Europe's leading energy groups. In this role, you will turn client needs into clear requirements for the project team and developers, supporting the evolution of existing applications and the design of new ones. What will you do? Ensure that client requirements are clear and understandable to the project team and the developers; Support the evolution of existing applications through the gathering and analysis of business needs; Contribute to the design of new applications, based on the needs identified; Define and put into practice test acceptance criteria; Map business processes, workflows and application screens; Support discovery activities; Use AI tools to support business analysis activities; Collaborate closely with the project team, following Agile / Scrum practices. What are we looking for? Up to 10 years of experience in the role; University Degree in Engineering, Information Systems, Management or another area relevant to the role; Experience with project management methodologies: Agile / Scrum and Design Thinking; Ability to map business processes, workflows and application screens; Ability to use AI tools to support business analysis activities; Ability to support discovery activities; Excellent analytical and communication skills; Attention to detail and a proactive attitude; Motivation, willingness to learn and a strong sense of responsibility; Kn",
+   "salary": "",
+   "score": 48,
+   "region": "Europa (UE)",
+   "flags": [
+    "Pide 10+ años"
+   ],
+   "key": "189309b9000cf696",
+   "first_seen": "2026-12-24T17:15:08+00:00",
    "is_new": false
   },
   {
