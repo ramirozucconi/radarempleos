@@ -1,32 +1,13 @@
 {
- "generated_at": "2026-12-26T16:21:21+00:00",
+ "generated_at": "2026-12-26T23:39:07+00:00",
  "stats": {
-  "raw": 6902,
-  "candidates": 13,
-  "new": 1,
-  "sources_ok": 62,
+  "raw": 7020,
+  "candidates": 10,
+  "new": 0,
+  "sources_ok": 70,
   "sources_total": 75
  },
  "jobs": [
-  {
-   "source": "himalayas",
-   "company": "SEARADAR",
-   "title": "Data analyst",
-   "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
-   "location": "Worldwide",
-   "remote": true,
-   "posted_at": "2026-12-26T00:33:32+00:00",
-   "description": "Tasks: Research customer data and develop specific business recommendations Develop analytical tools for clients, such as dashboards, calculators, etc. Develop metrics and key performance indicators (KPIs) for product, marketing, sales, and customer success departments Set technical specifications for the development team to improve analytics. Design table structures and aggregates in BigQuery, our data warehouse. Optimize data usage costs in BigQuery Create processes for the analytics team: planning, retrospectives, task collection/setting/logging/reporting, communication with clients Create analytics documentation Hard Skills Must-Have: Proficient in SQL: aggregate and window functions, joins, subqueries, CTEs Python for data processing and analysis. Packages: pandas, numpy, plotly (or others for visualization) Excel: building unit economics models, PNL, and various calculators Experience with BI tools (we use Redash and Looker) Strong knowledge of product and marketing metrics Hard Skills Nice to Have: Experience with MySQL and BigQuery Redash, Looker, Amplitude, AmoCRM Soft Skills: Solving problems in the form of specific business recommendations Ability to explain research/calculation results to the team and management in an understandable way Proactively gather analytical needs from clients and turn them into specific tasks Ability to identify the real needs of clients and propose corresponding solutions Ability to estimate the timelines of one's work and manage client ",
-   "salary": "",
-   "score": 62,
-   "region": "Latinoamérica",
-   "flags": [
-    "Remoto global: confirmar que acepta Argentina"
-   ],
-   "key": "fd263b69fb409310",
-   "first_seen": "2026-12-26T16:21:21+00:00",
-   "is_new": true
-  },
   {
    "source": "himalayas",
    "company": "Tort Experts",
@@ -84,57 +65,21 @@
   },
   {
    "source": "himalayas",
-   "company": "Körber",
-   "title": "SAP EWM Consultant - fully remote possible (Barcelona, ES)",
-   "url": "https://himalayas.app/companies/korber/jobs/sap-ewm-consultant-fully-remote-possible-barcelona-es?utm_source=api",
-   "location": "Spain",
+   "company": "SEARADAR",
+   "title": "Data analyst",
+   "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
+   "location": "Worldwide",
    "remote": true,
-   "posted_at": "2026-12-25T08:41:44+00:00",
-   "description": "Your new home base at Körber is the Körber Supply Chain Consulting team. A smoothly running supply chain of goods - end-to-end - is what makes today’s world go round. Here is your chance to become part of this challenge. At Körber Supply Chain Consulting we work with our customers to envisage and implement their supply chains for tomorrow. We work with best-in-class software companies like SAP and turn our customers end-to-end supply chain vision into reality. We bring to the table supply-chain intelligence and advanced digital expertise gained in many projects. We ensure a seamless integration in the overall IT landscape of our customers, even down to driving automation technology on the hardware level. If you like software engineering and consulting, applied to real life problems in warehousing, transport management, yard management and manufacturing execution, you don’t need to look further. Your role in our team Recording and qualification of technical requirements from tenders and workshops at the customer's site Development of IT solution concepts and documentation in specifications and business blueprints Realization of solution concepts with the focus on SAP EWM and connected SAP modules Creation of test cases, support of tests at the customer, cutover and change management activities Conducting trainings Qualified support for solutions implemented at our customers Your profile Completed vocational training and/or university degree in information technology, supply ch",
+   "posted_at": "2026-12-26T00:33:32+00:00",
+   "description": "Tasks: Research customer data and develop specific business recommendations Develop analytical tools for clients, such as dashboards, calculators, etc. Develop metrics and key performance indicators (KPIs) for product, marketing, sales, and customer success departments Set technical specifications for the development team to improve analytics. Design table structures and aggregates in BigQuery, our data warehouse. Optimize data usage costs in BigQuery Create processes for the analytics team: planning, retrospectives, task collection/setting/logging/reporting, communication with clients Create analytics documentation Hard Skills Must-Have: Proficient in SQL: aggregate and window functions, joins, subqueries, CTEs Python for data processing and analysis. Packages: pandas, numpy, plotly (or others for visualization) Excel: building unit economics models, PNL, and various calculators Experience with BI tools (we use Redash and Looker) Strong knowledge of product and marketing metrics Hard Skills Nice to Have: Experience with MySQL and BigQuery Redash, Looker, Amplitude, AmoCRM Soft Skills: Solving problems in the form of specific business recommendations Ability to explain research/calculation results to the team and management in an understandable way Proactively gather analytical needs from clients and turn them into specific tasks Ability to identify the real needs of clients and propose corresponding solutions Ability to estimate the timelines of one's work and manage client ",
    "salary": "",
-   "score": 63,
-   "region": "Europa (UE)",
-   "flags": [],
-   "key": "94f7c673f72d5a7a",
-   "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Career Factory",
-   "title": "Freelance SAP EWM Project Lead",
-   "url": "https://himalayas.app/companies/career-factory-eu/jobs/freelance-sap-ewm-project-lead?utm_source=api",
-   "location": "Germany",
-   "remote": true,
-   "posted_at": "2026-12-25T09:43:02+00:00",
-   "description": "For an international enterprise, we are currently looking for an experienced SAP EWM Project Lead to support the delivery of a warehouse management transformation initiative. The role combines project management, SAP EWM expertise and stakeholder coordination within a complex enterprise environment. Your Tasks End-to-end management of SAP EWM implementation activities Ownership of project timelines, budget, deliverables and risks Coordination of internal stakeholders and external service providers Alignment of business requirements with technical and operational teams Management of testing, deployment, go-live and post-go-live activities Project reporting and preparation of management decisions Your Talent Proven experience leading SAP EWM implementation or rollout projects At least one successful SAP EWM go-live in a responsible lead position Strong functional SAP EWM expertise, including hands-on customizing experience Experience working in regulated or compliance-driven environments, ideally GxP Strong IT project management and stakeholder management capabilities Experience managing external implementation partners Fluent English; additional European languages are advantageous Project details Start: End of January 2027 Duration: 6 months with possible extension Allocation: 32–40 hours per week Location: Remote, aligned with Central European business hours (CET/CEST). Travel requirement: up to 15% within Central Europe Travel expenses covered Die Career Factory GmbH agiert ",
-   "salary": "",
-   "score": 55,
-   "region": "Europa (UE)",
+   "score": 62,
+   "region": "Latinoamérica",
    "flags": [
-    "Puede pedir más seniority"
+    "Remoto global: confirmar que acepta Argentina"
    ],
-   "key": "6e77c80cd19c361a",
-   "first_seen": "2026-12-25T17:13:30+00:00",
-   "is_new": false
-  },
-  {
-   "source": "himalayas",
-   "company": "Smarter Corp",
-   "title": "Vendor Manager",
-   "url": "https://himalayas.app/companies/smarter-corp/jobs/vendor-manager?utm_source=api",
-   "location": "Cyprus, Ukraine",
-   "remote": true,
-   "posted_at": "2026-12-25T09:20:31+00:00",
-   "description": "Ми будуємо технологічний фінтех-продукт у сфері цифрових активів та шукаємо в команду структурного, проактивного Vendor Manager / Бізнес-асистента , який стане правою рукою керівництва у пошуку, перевірці та підключенні зовнішніх B2B провайдерів. Це чудова точка входу у сферу digital asset та фінтеху: ми не вимагаємо глибокого досвіду в digital asset на старті, але шукаємо сильного комунікатора та організатора, який вміє домовлятися, швидко розбирається в нових інструментах і доводить задачі до результату. Requirements ● Пошук та ресерч вендорів: шукати на глобальному ринку B2B-рішення під задачі продукту (кастоді-сервіси для зберігання активів, платіжні шлюзи On Ramp/Off-Ramp, торгові платформи та постачальники ліквідності, біржі CEX/DEX). ● Комунікація та нетворкінг: виходити на перший контакт із представниками компаній та підтримувати активний діалог одночасно в Telegram, WhatsApp, пошті та на дзвінках у Google Meet. ● Підготовка та проведення демо-зустрічей: збирати вимоги та фідбек від внутрішньої команди (фаундера та техлідів), формувати чек-лист питань, організовувати демо-дзвінки з вендорами та фіксувати ключові домовленості. ● Тестування рішень: отримувати демо-доступи до платформ і самостійно (або разом із командою) перевіряти їхній функціонал на відповідність нашим бізнес сценаріям. ● Базовий комплаєнс та супровід NDA: перевіряти актуальність та покриття ліцензій, заявлених на сайтах вендорів, а також координувати підписання NDA між юристами обох сторін для отриман",
-   "salary": "",
-   "score": 53,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "af939c1a3405f145",
-   "first_seen": "2026-12-25T17:13:30+00:00",
+   "key": "fd263b69fb409310",
+   "first_seen": "2026-12-26T16:21:21+00:00",
    "is_new": false
   },
   {
@@ -211,23 +156,6 @@
    "is_new": false
   },
   {
-   "source": "lever:tryjeeves",
-   "company": "tryjeeves",
-   "title": "Operations Analyst",
-   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
-   "location": "Argentina, AR",
-   "remote": null,
-   "posted_at": "2026-12-09T18:40:32.629000+00:00",
-   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "2007a65aa99cba20",
-   "first_seen": "2026-12-11T03:23:58+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:RyzLabs",
    "company": "RyzLabs",
    "title": "Operations Associate",
@@ -242,6 +170,23 @@
    "flags": [],
    "key": "a73425a6c7623276",
    "first_seen": "2026-12-15T07:38:40+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:tryjeeves",
+   "company": "tryjeeves",
+   "title": "Operations Analyst",
+   "url": "https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a",
+   "location": "Argentina, AR",
+   "remote": null,
+   "posted_at": "2026-12-09T18:40:32.629000+00:00",
+   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nAbout the role\n \nYou’ll join Central Operations and report to the Head of Strategy and Operations. This is a hands-on role that combines day-to-day operations with process improvement: you’ll run key tasks yourself, find what can work better and make sure the fix actually runs. You’ll work with Finance, Risk, Customer Experience and Growth.\n \nLocation: This role is based out of Argentina, and is a full-time remote position. #LI-REMOTE\n \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "2007a65aa99cba20",
+   "first_seen": "2026-12-11T03:23:58+00:00",
    "is_new": false
   }
  ]
