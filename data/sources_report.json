@@ -73,7 +73,7 @@
  },
  "ashby:supabase": {
   "ok": true,
-  "jobs": 78
+  "jobs": 77
  },
  "ashby:synthesia": {
   "ok": true,
@@ -88,40 +88,40 @@
   "jobs": 0
  },
  "getonbrd:SAP": {
-  "ok": true,
-  "jobs": 18
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=SAP&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "getonbrd:business analyst": {
-  "ok": true,
-  "jobs": 18
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=business+analyst&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "getonbrd:compras": {
-  "ok": true,
-  "jobs": 2
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=compras&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "getonbrd:data analyst": {
-  "ok": true,
-  "jobs": 7
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=data+analyst&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "getonbrd:finanzas": {
-  "ok": true,
-  "jobs": 13
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=finanzas&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "getonbrd:operaciones": {
-  "ok": true,
-  "jobs": 34
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=operaciones&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "getonbrd:power bi": {
-  "ok": true,
-  "jobs": 23
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=power+bi&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "getonbrd:procurement": {
-  "ok": true,
-  "jobs": 2
+  "ok": false,
+  "error": "https://www.getonbrd.com/api/v0/search/jobs?query=procurement&per_page=50&expand=%5B%22company%22%5D: HTTP Error 403: Forbidden"
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 194
+  "jobs": 193
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 736
+  "jobs": 737
  },
  "greenhouse:brex": {
   "ok": true,
@@ -241,43 +241,43 @@
  },
  "remotive:SAP": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:accounts payable": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:billing": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:business analyst": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:data analyst": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:finance operations": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:power bi": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:procurement": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:purchasing": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "remotive:revenue operations": {
   "ok": true,
-  "jobs": 12
+  "jobs": 11
  },
  "rss:https://weworkremotely.com/remote-jobs.rss": {
   "ok": true,

@@ -1,13 +1,32 @@
 {
- "generated_at": "2026-12-25T23:58:13+00:00",
+ "generated_at": "2026-12-26T16:21:21+00:00",
  "stats": {
-  "raw": 7030,
+  "raw": 6902,
   "candidates": 13,
   "new": 1,
-  "sources_ok": 70,
+  "sources_ok": 62,
   "sources_total": 75
  },
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "SEARADAR",
+   "title": "Data analyst",
+   "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
+   "location": "Worldwide",
+   "remote": true,
+   "posted_at": "2026-12-26T00:33:32+00:00",
+   "description": "Tasks: Research customer data and develop specific business recommendations Develop analytical tools for clients, such as dashboards, calculators, etc. Develop metrics and key performance indicators (KPIs) for product, marketing, sales, and customer success departments Set technical specifications for the development team to improve analytics. Design table structures and aggregates in BigQuery, our data warehouse. Optimize data usage costs in BigQuery Create processes for the analytics team: planning, retrospectives, task collection/setting/logging/reporting, communication with clients Create analytics documentation Hard Skills Must-Have: Proficient in SQL: aggregate and window functions, joins, subqueries, CTEs Python for data processing and analysis. Packages: pandas, numpy, plotly (or others for visualization) Excel: building unit economics models, PNL, and various calculators Experience with BI tools (we use Redash and Looker) Strong knowledge of product and marketing metrics Hard Skills Nice to Have: Experience with MySQL and BigQuery Redash, Looker, Amplitude, AmoCRM Soft Skills: Solving problems in the form of specific business recommendations Ability to explain research/calculation results to the team and management in an understandable way Proactively gather analytical needs from clients and turn them into specific tasks Ability to identify the real needs of clients and propose corresponding solutions Ability to estimate the timelines of one's work and manage client ",
+   "salary": "",
+   "score": 62,
+   "region": "Latinoamérica",
+   "flags": [
+    "Remoto global: confirmar que acepta Argentina"
+   ],
+   "key": "fd263b69fb409310",
+   "first_seen": "2026-12-26T16:21:21+00:00",
+   "is_new": true
+  },
   {
    "source": "himalayas",
    "company": "Tort Experts",
@@ -23,23 +42,6 @@
    "flags": [],
    "key": "71f50119f5fdd222",
    "first_seen": "2026-12-25T23:58:13+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Stay U-nique",
-   "title": "Agente de Compras",
-   "url": "https://himalayas.app/companies/stay-u-nique/jobs/agente-de-compras?utm_source=api",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-   "remote": true,
-   "posted_at": "2026-12-25T07:41:57+00:00",
-   "description": "¡Únete a Stay Unique! Somos Stay Unique, gestionamos Alojamientos Turísticos y Hoteles en España y Grecia, ganadores del World Travel Award y certificados como Great Place to Work. Buscamos un/a Agente de Compras (LATAM, 100 % remoto) para asegurar que nuestros apartamentos, almacenes y nuevos lanzamientos cuenten con el equipamiento y los insumos que necesitan, en plazo, con la mejor relación costo-calidad y con cada compra respaldada por su factura y documentación completas. Reportarás a la Supervisión de Servicios Centrales (Operaciones) y te coordinarás a diario con Servicios Centrales y Finanzas. Tareas Tramitar pedidos de equipamiento y reposiciones de apartamentos y almacenes según las solicitudes aprobadas y el estándar de dotación. Gestionar compras urgentes / de emergencia (incluidos fines de semana) siguiendo el protocolo acordado. Solicitar y comparar cotizaciones, proponer alternativas que mejoren precio y plazo, y mantener actualizada la base de proveedores. Coordinar entregas en apartamentos y almacenes y dar seguimiento a incidencias, cambios, devoluciones y reembolsos. Dar soporte a las compras de equipamiento de nuevos lanzamientos según el calendario de Servicios Centrales. Registrar y verificar pedidos y facturas de proveedores en los sistemas indicados (p. ej. Odoo y cuadros de control compartidos) con su soporte correspondiente. Solicitar a proveedores facturas pendientes o con errores (incluidas compras con tarjeta corporativa) y dar seguimiento hasta o",
-   "salary": "",
-   "score": 76,
-   "region": "Argentina",
-   "flags": [],
-   "key": "c27a177723fe2cc1",
-   "first_seen": "2026-12-25T17:13:30+00:00",
    "is_new": false
   },
   {
@@ -209,23 +211,6 @@
    "is_new": false
   },
   {
-   "source": "lever:RyzLabs",
-   "company": "RyzLabs",
-   "title": "Operations Associate",
-   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
-   "location": "Buenos Aires, AR",
-   "remote": null,
-   "posted_at": "2026-12-14T15:34:59.844000+00:00",
-   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "a73425a6c7623276",
-   "first_seen": "2026-12-15T07:38:40+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:tryjeeves",
    "company": "tryjeeves",
    "title": "Operations Analyst",
@@ -240,6 +225,23 @@
    "flags": [],
    "key": "2007a65aa99cba20",
    "first_seen": "2026-12-11T03:23:58+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:RyzLabs",
+   "company": "RyzLabs",
+   "title": "Operations Associate",
+   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
+   "location": "Buenos Aires, AR",
+   "remote": null,
+   "posted_at": "2026-12-14T15:34:59.844000+00:00",
+   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a73425a6c7623276",
+   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   }
  ]
