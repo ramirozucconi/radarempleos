@@ -153,7 +153,7 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 719
+  "jobs": 716
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -189,11 +189,11 @@
  },
  "greenhouse:scaleai": {
   "ok": true,
-  "jobs": 145
+  "jobs": 150
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 721
+  "jobs": 722
  },
  "himalayas:SAP": {
   "ok": true,

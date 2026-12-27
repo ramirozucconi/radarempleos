@@ -1,4 +1,4 @@
-# Radar de Empleos — 2026-12-26 23:39 UTC
+# Radar de Empleos — 2026-12-27 16:57 UTC
 
 Fuentes OK: 70/75 · Candidatos: 10 · Nuevos en esta corrida: 0
 
