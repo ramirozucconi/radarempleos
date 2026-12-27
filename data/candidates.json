@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T16:57:27+00:00",
+ "generated_at": "2026-12-27T23:49:50+00:00",
  "stats": {
-  "raw": 7023,
+  "raw": 7022,
   "candidates": 10,
   "new": 0,
   "sources_ok": 70,
@@ -156,23 +156,6 @@
    "is_new": false
   },
   {
-   "source": "lever:RyzLabs",
-   "company": "RyzLabs",
-   "title": "Operations Associate",
-   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
-   "location": "Buenos Aires, AR",
-   "remote": null,
-   "posted_at": "2026-12-14T15:34:59.844000+00:00",
-   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "a73425a6c7623276",
-   "first_seen": "2026-12-15T07:38:40+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:tryjeeves",
    "company": "tryjeeves",
    "title": "Operations Analyst",
@@ -187,6 +170,23 @@
    "flags": [],
    "key": "2007a65aa99cba20",
    "first_seen": "2026-12-11T03:23:58+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:RyzLabs",
+   "company": "RyzLabs",
+   "title": "Operations Associate",
+   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
+   "location": "Buenos Aires, AR",
+   "remote": null,
+   "posted_at": "2026-12-14T15:34:59.844000+00:00",
+   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a73425a6c7623276",
+   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   }
  ]

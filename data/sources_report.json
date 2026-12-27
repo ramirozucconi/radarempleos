@@ -9,7 +9,7 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 66
+  "jobs": 64
  },
  "ashby:harvey": {
   "ok": true,
@@ -17,11 +17,11 @@
  },
  "ashby:kraken.com": {
   "ok": true,
-  "jobs": 46
+  "jobs": 47
  },
  "ashby:langchain": {
   "ok": true,
-  "jobs": 99
+  "jobs": 100
  },
  "ashby:linear": {
   "ok": true,
@@ -49,7 +49,7 @@
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 878
+  "jobs": 877
  },
  "ashby:perplexity": {
   "ok": true,

@@ -1,4 +1,4 @@
-# Radar de Empleos — 2026-12-27 16:57 UTC
+# Radar de Empleos — 2026-12-27 23:49 UTC
 
 Fuentes OK: 70/75 · Candidatos: 10 · Nuevos en esta corrida: 0
 
@@ -12,8 +12,8 @@ Fuentes OK: 70/75 · Candidatos: 10 · Nuevos en esta corrida: 0
 |  | 46 | [Program Manager, Finance – Order-to-Cash Escalations](https://himalayas.app/companies/samsara/jobs/program-manager-finance-order-to-cash-escalations?utm_source=api) | Samsara | Reino Unido | United Kingdom |
 |  | 44 | [Sales Strategy & Operations, Sales Strategy & Operations Analyst](https://stripe.com/jobs/search?gh_jid=8484847) | Stripe | Europa (UE) | Dublin , Ireland Locations |
 |  | 44 | [Order to Cash Manager](https://jobs.ashbyhq.com/harvey/eae3945d-6d94-4872-8d8e-b7a2669ec839) | Harvey | Europa (UE) | Dublin, Ireland |
-|  | 37 | [Operations Associate](https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124) | RyzLabs | Argentina | Buenos Aires, AR |
 |  | 37 | [Operations Analyst](https://jobs.lever.co/tryjeeves/b14a40f5-abc3-41cf-8ed5-977dbbd07f1a) | tryjeeves | Argentina | Argentina, AR |
+|  | 37 | [Operations Associate](https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124) | RyzLabs | Argentina | Buenos Aires, AR |
 
 ## Fuentes con error
 
