@@ -1,13 +1,47 @@
 {
- "generated_at": "2026-12-29T17:58:02+00:00",
+ "generated_at": "2026-12-30T01:19:36+00:00",
  "stats": {
-  "raw": 6934,
-  "candidates": 13,
-  "new": 3,
+  "raw": 6937,
+  "candidates": 15,
+  "new": 2,
   "sources_ok": 70,
   "sources_total": 75
  },
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "ARHS",
+   "title": "Senior SAP IT Security Governance & Architecture Expert",
+   "url": "https://himalayas.app/companies/arhs/jobs/senior-sap-it-security-governance-architecture-expert?utm_source=api",
+   "location": "Belgium",
+   "remote": true,
+   "posted_at": "2026-12-29T18:55:11+00:00",
+   "description": "Arηs Group, Part of Accenture, is seeking an experienced Senior SAP IT Security Governance & Architecture Expert to develop and implement security governance frameworks in a large-scale SAP environment. The position focuses on policies, procedures, security reviews, and alignment with recognized standards across on-premises and cloud-based SAP systems. Role & responsibilities Design, document, and implement SAP-specific IT security governance frameworks for on-premises and cloud environments. Develop policies, processes, and procedures aligned with security best practices and applicable organizational standards. Establish IT security posture, risk, and compliance reporting for senior management. Define governance for security logging and monitoring and controls for highly privileged users and sensitive operations. Contribute to or critically review vulnerability management and secure configuration management frameworks. Review backup and recovery procedures, secure networking, and endpoint security frameworks. Ground reviews and recommendations in SAP and international security standards, audit findings, and applicable internal policies. Coordinate security framework implementation and improvements with technical teams and stakeholders. Your profile Excellent analytical, critical-thinking, and documentation skills. Ability to translate complex security requirements into practical procedures. Strong communication, stakeholder coordination, and presentation skills. English: exc",
+   "salary": "",
+   "score": 63,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "05f164d6f2c56aa4",
+   "first_seen": "2026-12-30T01:19:36+00:00",
+   "is_new": true
+  },
+  {
+   "source": "lever:tryjeeves",
+   "company": "tryjeeves",
+   "title": "Payment Operations Specialist",
+   "url": "https://jobs.lever.co/tryjeeves/75a8f2e1-f0b2-4b33-b7fc-f35669eb534d",
+   "location": "Madrid, ES",
+   "remote": null,
+   "posted_at": "2026-12-29T19:54:41.424000+00:00",
+   "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nWe are in need of a motivated, driven and highly analytical Payment Operations Specialist. The Payment Operations Specialist will play a key role in the functionality of Jeeves´ Business, responsible for the efficient functioning of payments and card-related processes, This position involves hands-on activities, including but not limited to; improving payments and card operations, managing relationships with vendors, and overseeing card scheme operational processes. \n \nThe Payment Operations Specialist will document and map",
+   "salary": "",
+   "score": 61,
+   "region": "Europa (UE)",
+   "flags": [],
+   "key": "100a3d0a3c37d667",
+   "first_seen": "2026-12-30T01:19:36+00:00",
+   "is_new": true
+  },
   {
    "source": "himalayas",
    "company": "Lingaro",
@@ -23,45 +57,7 @@
    "flags": [],
    "key": "67781fa181187c7e",
    "first_seen": "2026-12-29T17:58:02+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Lingaro",
-   "title": "Lead Business Analyst – Freelance",
-   "url": "https://himalayas.app/companies/lingaro/jobs/lead-business-analyst-freelance?utm_source=api",
-   "location": "Poland",
-   "remote": true,
-   "posted_at": "2026-12-29T16:09:46+00:00",
-   "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. Freelance Cooperation – What Does It Mean? Open-ended freelance agreement. An active sole proprietorship (B2B) is required throughout the duration of the agreement. Part-time engagement. Work up to 50% of full-time workload, depending on current project needs. Flexibility that fits your schedule. We’ll reach out whenever a suitable project opportunity comes up. If you’re available and interested, you can choose to join the project. If the timing isn’t right, you’re always free to decline without terminating the agreement. No need to worry about the equipment. Freelancers typically work using equipment provided by us. Depending on the project, you may receive access to a virtual machine instead. What We're Looking For: BA Freelancer supporting projects for 3 - 6 months at about ~20 H / week capacity +4 years of experience as BA. Strong Business Analysis experience. Strong stakeholder management and communication skills. Comfortable in client-facing roles with high visibility. Highly proactive and assertive mindset. Ability to perform under pressure in a fast-paced enviro",
-   "salary": "",
-   "score": 58,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "5d75899bcb0a8eb3",
-   "first_seen": "2026-12-29T17:58:02+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Altia",
-   "title": "60273 - Business Analyst Senior",
-   "url": "https://himalayas.app/companies/altia/jobs/60273-business-analyst-senior?utm_source=api",
-   "location": "Belgium",
-   "remote": true,
-   "posted_at": "2026-12-29T13:54:01+00:00",
-   "description": "60273 - Business Analyst Senior ALTIA (IT Consultancy company) is hiring a IT Business Analyst already based and currently living in Brussels (Belgium). Looking for your next professional challenge as IT Business Analyst? We have an opportunity that might be just what you are looking for! ABOUT US At ALTIA, we are a team of more than 4,000 professionals across 25 locations in 9 countries. We design and develop innovative digital solutions for over 1,000 organizations that drive transformation and progress. Our purpose: to grow by helping others grow - sustainably and responsibly. Our values: commitment, closeness, innovation, and collaboration - guide us every step of the way. Learn more at www.altiacompany.com WHAT WE ARE LOOKING FOR: We are seeking an IT Business Analyst with solid experience in multicultural and cross-functional environments. You will join an international, cross-functional team in a European institutional environment, leading end-to-end business and data analysis—eliciting and documenting requirements, modelling processes (BPMN/UML), aligning stakeholders, and supporting UAT—to deliver secure, compliant, and high-quality digital solutions. Must-haves for this challenge (required experience, knowledge and skills): University degree corresponding to Level 7 of the European Qualifications Framework (which typically corresponds to a master’s level or 5 years of higher education) and minimum of 15 years of professional IT experience required. or University deg",
-   "salary": "",
-   "score": 47,
-   "region": "Europa (UE)",
-   "flags": [
-    "Pide 15+ años"
-   ],
-   "key": "a7b9f757df7de29a",
-   "first_seen": "2026-12-29T17:58:02+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "greenhouse:ripple",
@@ -83,6 +79,25 @@
    "is_new": false
   },
   {
+   "source": "himalayas",
+   "company": "Lingaro",
+   "title": "Lead Business Analyst – Freelance",
+   "url": "https://himalayas.app/companies/lingaro/jobs/lead-business-analyst-freelance?utm_source=api",
+   "location": "Poland",
+   "remote": true,
+   "posted_at": "2026-12-29T16:09:46+00:00",
+   "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. Freelance Cooperation – What Does It Mean? Open-ended freelance agreement. An active sole proprietorship (B2B) is required throughout the duration of the agreement. Part-time engagement. Work up to 50% of full-time workload, depending on current project needs. Flexibility that fits your schedule. We’ll reach out whenever a suitable project opportunity comes up. If you’re available and interested, you can choose to join the project. If the timing isn’t right, you’re always free to decline without terminating the agreement. No need to worry about the equipment. Freelancers typically work using equipment provided by us. Depending on the project, you may receive access to a virtual machine instead. What We're Looking For: BA Freelancer supporting projects for 3 - 6 months at about ~20 H / week capacity +4 years of experience as BA. Strong Business Analysis experience. Strong stakeholder management and communication skills. Comfortable in client-facing roles with high visibility. Highly proactive and assertive mindset. Ability to perform under pressure in a fast-paced enviro",
+   "salary": "",
+   "score": 58,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "5d75899bcb0a8eb3",
+   "first_seen": "2026-12-29T17:58:02+00:00",
+   "is_new": false
+  },
+  {
    "source": "greenhouse:stripe",
    "company": "Stripe",
    "title": "Strategy & Operations Business Partner, International Renewals",
@@ -97,6 +112,25 @@
    "flags": [],
    "key": "419aefaf2d3b67c9",
    "first_seen": "2026-12-16T04:44:38+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Altia",
+   "title": "60273 - Business Analyst Senior",
+   "url": "https://himalayas.app/companies/altia/jobs/60273-business-analyst-senior?utm_source=api",
+   "location": "Belgium",
+   "remote": true,
+   "posted_at": "2026-12-29T13:54:01+00:00",
+   "description": "60273 - Business Analyst Senior ALTIA (IT Consultancy company) is hiring a IT Business Analyst already based and currently living in Brussels (Belgium). Looking for your next professional challenge as IT Business Analyst? We have an opportunity that might be just what you are looking for! ABOUT US At ALTIA, we are a team of more than 4,000 professionals across 25 locations in 9 countries. We design and develop innovative digital solutions for over 1,000 organizations that drive transformation and progress. Our purpose: to grow by helping others grow - sustainably and responsibly. Our values: commitment, closeness, innovation, and collaboration - guide us every step of the way. Learn more at www.altiacompany.com WHAT WE ARE LOOKING FOR: We are seeking an IT Business Analyst with solid experience in multicultural and cross-functional environments. You will join an international, cross-functional team in a European institutional environment, leading end-to-end business and data analysis—eliciting and documenting requirements, modelling processes (BPMN/UML), aligning stakeholders, and supporting UAT—to deliver secure, compliant, and high-quality digital solutions. Must-haves for this challenge (required experience, knowledge and skills): University degree corresponding to Level 7 of the European Qualifications Framework (which typically corresponds to a master’s level or 5 years of higher education) and minimum of 15 years of professional IT experience required. or University deg",
+   "salary": "",
+   "score": 47,
+   "region": "Europa (UE)",
+   "flags": [
+    "Pide 15+ años"
+   ],
+   "key": "a7b9f757df7de29a",
+   "first_seen": "2026-12-29T17:58:02+00:00",
    "is_new": false
   },
   {

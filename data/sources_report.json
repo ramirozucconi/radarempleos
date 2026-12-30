@@ -49,7 +49,7 @@
  },
  "ashby:openai": {
   "ok": true,
-  "jobs": 874
+  "jobs": 875
  },
  "ashby:perplexity": {
   "ok": true,
@@ -81,7 +81,7 @@
  },
  "ashby:truelogic": {
   "ok": true,
-  "jobs": 60
+  "jobs": 65
  },
  "ashby:vercel": {
   "ok": true,
@@ -93,7 +93,7 @@
  },
  "getonbrd:business analyst": {
   "ok": true,
-  "jobs": 12
+  "jobs": 13
  },
  "getonbrd:compras": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 737
+  "jobs": 736
  },
  "greenhouse:brex": {
   "ok": true,
@@ -153,7 +153,7 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 690
+  "jobs": 685
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -193,7 +193,7 @@
  },
  "greenhouse:stripe": {
   "ok": true,
-  "jobs": 719
+  "jobs": 720
  },
  "himalayas:SAP": {
   "ok": true,
@@ -237,7 +237,7 @@
  },
  "lever:tryjeeves": {
   "ok": true,
-  "jobs": 94
+  "jobs": 95
  },
  "remotive:SAP": {
   "ok": true,
