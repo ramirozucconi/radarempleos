@@ -13,11 +13,11 @@
  },
  "ashby:harvey": {
   "ok": true,
-  "jobs": 324
+  "jobs": 325
  },
  "ashby:kraken.com": {
   "ok": true,
-  "jobs": 46
+  "jobs": 47
  },
  "ashby:langchain": {
   "ok": true,
@@ -65,7 +65,7 @@
  },
  "ashby:ramp": {
   "ok": true,
-  "jobs": 178
+  "jobs": 176
  },
  "ashby:runway": {
   "ok": true,
@@ -105,11 +105,11 @@
  },
  "getonbrd:finanzas": {
   "ok": true,
-  "jobs": 11
+  "jobs": 12
  },
  "getonbrd:operaciones": {
   "ok": true,
-  "jobs": 21
+  "jobs": 19
  },
  "getonbrd:power bi": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "greenhouse:adyen": {
   "ok": true,
-  "jobs": 191
+  "jobs": 190
  },
  "greenhouse:airtable": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 736
+  "jobs": 735
  },
  "greenhouse:brex": {
   "ok": true,
@@ -149,11 +149,11 @@
  },
  "greenhouse:cookunity": {
   "ok": true,
-  "jobs": 135
+  "jobs": 137
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 685
+  "jobs": 684
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -161,7 +161,7 @@
  },
  "greenhouse:fireblocks": {
   "ok": true,
-  "jobs": 36
+  "jobs": 37
  },
  "greenhouse:gemini": {
   "ok": true,
@@ -173,7 +173,7 @@
  },
  "greenhouse:okx": {
   "ok": true,
-  "jobs": 424
+  "jobs": 420
  },
  "greenhouse:payoneer": {
   "ok": true,
@@ -233,7 +233,7 @@
  },
  "lever:crypto": {
   "ok": true,
-  "jobs": 113
+  "jobs": 114
  },
  "lever:tryjeeves": {
   "ok": true,
