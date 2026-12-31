@@ -1,28 +1,47 @@
 {
- "generated_at": "2026-12-31T01:01:17+00:00",
+ "generated_at": "2026-12-31T17:52:57+00:00",
  "stats": {
-  "raw": 6933,
-  "candidates": 13,
-  "new": 1,
+  "raw": 6917,
+  "candidates": 15,
+  "new": 2,
   "sources_ok": 70,
   "sources_total": 75
  },
  "jobs": [
   {
    "source": "himalayas",
-   "company": "Mindrift",
-   "title": "Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation",
-   "url": "https://himalayas.app/companies/mindrift/jobs/finance-expert-fp-a-controllership-accounting-ops-ai-evaluation-8898185745?utm_source=api",
-   "location": "Netherlands",
+   "company": "SEIDOR",
+   "title": "SAP Cloud ERP – Project Leader",
+   "url": "https://himalayas.app/companies/seidor/jobs/sap-cloud-erp-project-leader?utm_source=api",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
    "remote": true,
-   "posted_at": "2026-12-31T00:45:44+00:00",
-   "description": "This is a project-based, freelance opportunity on Mindrift , the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work. About the Role Build and review realistic finance tasks (models, close packs, variance analyses, accounting memos) that a large tech client uses to test AI on real finance work. Responsibilities Create realistic finance scenarios with supporting files: Excel / Google Sheets models, P&Ls, budgets, reconciliations. Review AI and expert outputs for accuracy, judgement and presentation. Requirements 5+ years in FP&A, controllership, financial reporting, audit or accounting operations. A CPA, CA, ACCA, CMA or CFA (or progress toward one) is a strong plus. Advanced spreadsheet modelling skills. Fluent professional English. A Google account (Gmail or Google Workspace) to sign in: the project tools run on Google. You do the work yourself: no AI tools to produce your answers, no subcontracting, no account sharing. You're not currently employed by, or contracting with, the end client. Location: we can’t accept candidates based in the UK, mainland China, Hong Kong or Macau, or in US-embargoed or sanctioned countries. US residents in California, Delaware, Illinois, Maine, Massachusetts, Nebraska, New Hampshire, New Jersey or Vermont are not eligible. Willingness to pass ID verification, sanctions check and an NDA. Why is this freelance opportunity a great fit for you? Earn up to $60 per hour, depending on your experience ",
-   "salary": "USD 60–60 al año",
-   "score": 41,
-   "region": "Europa (UE)",
+   "posted_at": "2026-12-31T11:54:25+00:00",
+   "description": "SEIDOR North America is looking for SAP Cloud ERP Consultants to join our award-winning team! Who we are: SEIDOR , a Platinum award-winning local SAP partner and Great Place to Work 2025, is a technology consultancy firm that offers a comprehensive portfolio of solutions from SAP, including SAP S/4HANA, SAP Business One, SAP SuccessFactors, SAP Business ByDesign and SAP Analytics. SEIDOR also provides services including consultancy, implementation, development, and maintenance of applications and infrastructure and outsourcing services. With a global workforce of more than 5,400 highly qualified professionals, we have a combined history of successfully serving more than 8,500 customers in 38 countries, including the United States, Europe, Latin America, the Middle East, Africa, and Asia. SAP Cloud ERP Consultants at SEIDOR North America are responsible for the end-to-end implementation cycle of the SAP Cloud ERP system for our customers. As a Project Leader you will play a crucial role in steering our customer implementations from kickoff to go-live and beyond, ensuring delivery excellence, customer satisfaction, and team coordination across all Lines of Business. Ideal candidates have a passion for service and leadership, a strong functional background in SAP Finance and Controlling (FICO) or Sales and Distribution (SD), and the drive to take full ownership of project delivery. Requirements Primary Responsibilities: Lead end-to-end delivery of SAP Cloud ERP implementation pr",
+   "salary": "",
+   "score": 76,
+   "region": "Argentina",
    "flags": [],
-   "key": "279daf483f62c680",
-   "first_seen": "2026-12-31T01:01:17+00:00",
+   "key": "711ea6f61d2bce22",
+   "first_seen": "2026-12-31T17:52:57+00:00",
+   "is_new": true
+  },
+  {
+   "source": "himalayas",
+   "company": "Cera Care",
+   "title": "Senior Data Analyst",
+   "url": "https://himalayas.app/companies/cera-care/jobs/senior-data-analyst?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-31T08:52:11+00:00",
+   "description": "About Cera Cera is Europe’s largest HealthTech company and one of its fastest-growing businesses – harnessing preventative technology and AI to take care out of Britain’s hospitals and into patients’ homes. Our 12,000 carers and nurses deliver around 3 million patient home visits a month – a volume greater than all A&E attendances across England. Cera has over $600 million in annualised revenues, having grown 100-fold over the past five years. Cera has also gathered the largest home healthcare dataset in Europe, powering the development of cutting-edge AI products that have reduced hospitalisations by more than half, saving the UK Government and NHS more than £1 billion to date. The UK’s Number 1 ranked HealthTech company, Cera’s pioneering approach has been recognised by numerous industry awards including a Newsweek AI Impact Award, the UK Tech Awards’ Tech for Good Prize, Health Tech Digital’s Best Use of Artificial Intelligence, the Deloitte Fast 50 and EY’s prestigious UK Entrepreneur of the Year Award 2024. Cera was recently recognised by TIME Magazine as one of the World’s Top HealthTech Companies, has been recognised as the Number 1 Healthcare AI Company for 2025, and was named Health Tech Company of the Year at the Health Tech World Awards 2026. The role We’re hiring a senior data analyst to own the analysis for one of our business domains. You’ll work with domain stakeholders to identify the most important questions, deliver analyses and develop data products to stee",
+   "salary": "",
+   "score": 55,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK"
+   ],
+   "key": "4e8e9895edae232e",
+   "first_seen": "2026-12-31T17:52:57+00:00",
    "is_new": true
   },
   {
@@ -115,41 +134,20 @@
    "is_new": false
   },
   {
-   "source": "ashby:n8n",
-   "company": "N8N",
-   "title": "GTM Strategy & Operations Manager, Post-Sales",
-   "url": "https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b",
-   "location": "Berlin, Germany, Bosnia, Norway, Estonia, Latvia, Slovenia, Netherlands, Hungary, Portugal, Poland, Serbia, Germany, Austria, Finland, London, United Kingdom, Albania, Lithuania, Ireland, Bulgaria, Denmark, Belgium, Czech Republic, United Kingdom, Croatia, Spain, Greece",
+   "source": "himalayas",
+   "company": "Mindrift",
+   "title": "Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation",
+   "url": "https://himalayas.app/companies/mindrift/jobs/finance-expert-fp-a-controllership-accounting-ops-ai-evaluation-8898185745?utm_source=api",
+   "location": "Netherlands",
    "remote": true,
-   "posted_at": "2026-12-28T11:46:12.510000+00:00",
-   "description": "The AI orchestration of your wildest imagination.\n\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\n\n\n\nSince our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve:\n\n\n\n - Cultivated a community of more than 650,000 active developers and builders\n\n - Earned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects\n\n - Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation\n\n - Built an awesome culture (check out our latest offsite https://www.youtube.com/watch?v=BepFjeYpV2k&feature=youtu.be)\n\n\nThat’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register http://app.n8n.cloud/register.\n\n\n\nWe’re in a defining moment of an incredible journey. Come and build with us.\n\n🎯 Your main goal will be to be the strategic partner to our post-sales",
-   "salary": "",
-   "score": 44,
+   "posted_at": "2026-12-31T00:45:44+00:00",
+   "description": "This is a project-based, freelance opportunity on Mindrift , the AI training platform by Toloka. It's not a job: there are no fixed hours, and you choose when you work. About the Role Build and review realistic finance tasks (models, close packs, variance analyses, accounting memos) that a large tech client uses to test AI on real finance work. Responsibilities Create realistic finance scenarios with supporting files: Excel / Google Sheets models, P&Ls, budgets, reconciliations. Review AI and expert outputs for accuracy, judgement and presentation. Requirements 5+ years in FP&A, controllership, financial reporting, audit or accounting operations. A CPA, CA, ACCA, CMA or CFA (or progress toward one) is a strong plus. Advanced spreadsheet modelling skills. Fluent professional English. A Google account (Gmail or Google Workspace) to sign in: the project tools run on Google. You do the work yourself: no AI tools to produce your answers, no subcontracting, no account sharing. You're not currently employed by, or contracting with, the end client. Location: we can’t accept candidates based in the UK, mainland China, Hong Kong or Macau, or in US-embargoed or sanctioned countries. US residents in California, Delaware, Illinois, Maine, Massachusetts, Nebraska, New Hampshire, New Jersey or Vermont are not eligible. Willingness to pass ID verification, sanctions check and an NDA. Why is this freelance opportunity a great fit for you? Earn up to $60 per hour, depending on your experience ",
+   "salary": "USD 60–60 al año",
+   "score": 41,
    "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "80f401dc83c77226",
-   "first_seen": "2026-12-28T20:48:29+00:00",
-   "is_new": false
-  },
-  {
-   "source": "ashby:n8n",
-   "company": "N8N",
-   "title": "GTM Strategy & Operations Manager, EMEA",
-   "url": "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9",
-   "location": "Germany, Bosnia, Norway, Estonia, Latvia, Slovenia, Netherlands, Hungary, Portugal, Poland, Serbia, Austria, Finland, London, United Kingdom, Albania, Lithuania, Ireland, Bulgaria, Denmark, Belgium, Czech Republic, United Kingdom, Croatia, Spain, Greece",
-   "remote": true,
-   "posted_at": "2026-12-28T11:45:55.033000+00:00",
-   "description": "The AI orchestration of your wildest imagination.\n\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\n\n\n\nSince our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve:\n\n\n\n - Cultivated a community of more than 650,000 active developers and builders\n\n - Earned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects\n\n - Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation\n\n - Built an awesome culture (check out our latest offsite https://www.youtube.com/watch?v=BepFjeYpV2k&feature=youtu.be)\n\n\nThat’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register http://app.n8n.cloud/register.\n\n\n\nWe’re in a defining moment of an incredible journey. Come and build with us.\n\n🎯 Your main goal will be to be the strategic partner to our EMEA sales",
-   "salary": "",
-   "score": 44,
-   "region": "Europa (UE)",
-   "flags": [
-    "Puede pedir más seniority"
-   ],
-   "key": "47cdeaa8d3d14d5e",
-   "first_seen": "2026-12-28T20:48:29+00:00",
+   "flags": [],
+   "key": "279daf483f62c680",
+   "first_seen": "2026-12-31T01:01:17+00:00",
    "is_new": false
   },
   {
@@ -201,6 +199,44 @@
    "flags": [],
    "key": "80b2f52239a414b3",
    "first_seen": "2026-12-30T17:40:04+00:00",
+   "is_new": false
+  },
+  {
+   "source": "ashby:n8n",
+   "company": "N8N",
+   "title": "GTM Strategy & Operations Manager, Post-Sales",
+   "url": "https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b",
+   "location": "Berlin, Germany, Bosnia, Norway, Estonia, Latvia, Slovenia, Netherlands, Hungary, Portugal, Poland, Serbia, Germany, Austria, Finland, London, United Kingdom, Albania, Lithuania, Ireland, Bulgaria, Denmark, Belgium, Czech Republic, United Kingdom, Croatia, Spain, Greece",
+   "remote": true,
+   "posted_at": "2026-12-28T11:46:12.510000+00:00",
+   "description": "The AI orchestration of your wildest imagination.\n\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\n\n\n\nSince our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve:\n\n\n\n - Cultivated a community of more than 650,000 active developers and builders\n\n - Earned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects\n\n - Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation\n\n - Built an awesome culture (check out our latest offsite https://www.youtube.com/watch?v=BepFjeYpV2k&feature=youtu.be)\n\n\nThat’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register http://app.n8n.cloud/register.\n\n\n\nWe’re in a defining moment of an incredible journey. Come and build with us.\n\n🎯 Your main goal will be to be the strategic partner to our post-sales",
+   "salary": "",
+   "score": 39,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "80f401dc83c77226",
+   "first_seen": "2026-12-28T20:48:29+00:00",
+   "is_new": false
+  },
+  {
+   "source": "ashby:n8n",
+   "company": "N8N",
+   "title": "GTM Strategy & Operations Manager, EMEA",
+   "url": "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9",
+   "location": "Germany, Bosnia, Norway, Estonia, Latvia, Slovenia, Netherlands, Hungary, Portugal, Poland, Serbia, Austria, Finland, London, United Kingdom, Albania, Lithuania, Ireland, Bulgaria, Denmark, Belgium, Czech Republic, United Kingdom, Croatia, Spain, Greece",
+   "remote": true,
+   "posted_at": "2026-12-28T11:45:55.033000+00:00",
+   "description": "The AI orchestration of your wildest imagination.\n\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\n\n\n\nSince our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve:\n\n\n\n - Cultivated a community of more than 650,000 active developers and builders\n\n - Earned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects\n\n - Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation\n\n - Built an awesome culture (check out our latest offsite https://www.youtube.com/watch?v=BepFjeYpV2k&feature=youtu.be)\n\n\nThat’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register http://app.n8n.cloud/register.\n\n\n\nWe’re in a defining moment of an incredible journey. Come and build with us.\n\n🎯 Your main goal will be to be the strategic partner to our EMEA sales",
+   "salary": "",
+   "score": 39,
+   "region": "Europa (UE)",
+   "flags": [
+    "Puede pedir más seniority"
+   ],
+   "key": "47cdeaa8d3d14d5e",
+   "first_seen": "2026-12-28T20:48:29+00:00",
    "is_new": false
   },
   {
