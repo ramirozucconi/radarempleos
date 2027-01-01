@@ -1,13 +1,13 @@
-# Radar de Empleos — 2026-12-31 17:52 UTC
+# Radar de Empleos — 2027-01-01 01:23 UTC
 
-Fuentes OK: 70/75 · Candidatos: 15 · Nuevos en esta corrida: 2
+Fuentes OK: 70/75 · Candidatos: 15 · Nuevos en esta corrida: 0
 
 | Nuevo | Puntaje | Título | Empresa | Región | Ubicación |
 |---|---|---|---|---|---|
-| ✅ | 76 | [SAP Cloud ERP – Project Leader](https://himalayas.app/companies/seidor/jobs/sap-cloud-erp-project-leader?utm_source=api) | SEIDOR | Argentina | Anguilla, Antigua and Barbuda, Argentina |
-| ✅ | 55 | [Senior Data Analyst](https://himalayas.app/companies/cera-care/jobs/senior-data-analyst?utm_source=api) | Cera Care | Reino Unido | United Kingdom |
+|  | 76 | [SAP Cloud ERP – Project Leader](https://himalayas.app/companies/seidor/jobs/sap-cloud-erp-project-leader?utm_source=api) | SEIDOR | Argentina | Anguilla, Antigua and Barbuda, Argentina |
 |  | 64 | [Senior BI Analyst (12-Month Contract)](https://ripple.com/careers/all-jobs/job/8439357?gh_jid=8439357) | Ripple  | Reino Unido | London, UK, London, United Kingdom |
 |  | 61 | [Payment Operations Specialist](https://jobs.lever.co/tryjeeves/75a8f2e1-f0b2-4b33-b7fc-f35669eb534d) | tryjeeves | Europa (UE) | Madrid, ES |
+|  | 55 | [Senior Data Analyst](https://himalayas.app/companies/cera-care/jobs/senior-data-analyst?utm_source=api) | Cera Care | Reino Unido | United Kingdom |
 |  | 51 | [Strategy & Operations Business Partner, International Renewals](https://stripe.com/jobs/search?gh_jid=8476324) | Stripe | Europa (UE) | Dublin, Ireland Locations |
 |  | 44 | [Sales Strategy & Operations, Sales Strategy & Operations Analyst](https://stripe.com/jobs/search?gh_jid=8484847) | Stripe | Europa (UE) | Dublin , Ireland Locations |
 |  | 44 | [Order to Cash Manager](https://jobs.ashbyhq.com/harvey/eae3945d-6d94-4872-8d8e-b7a2669ec839) | Harvey | Europa (UE) | Dublin, Ireland |

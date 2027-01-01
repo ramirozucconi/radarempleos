@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T17:52:57+00:00",
+ "generated_at": "2027-01-01T01:23:33+00:00",
  "stats": {
-  "raw": 6917,
+  "raw": 6920,
   "candidates": 15,
-  "new": 2,
+  "new": 0,
   "sources_ok": 70,
   "sources_total": 75
  },
@@ -23,26 +23,7 @@
    "flags": [],
    "key": "711ea6f61d2bce22",
    "first_seen": "2026-12-31T17:52:57+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "Cera Care",
-   "title": "Senior Data Analyst",
-   "url": "https://himalayas.app/companies/cera-care/jobs/senior-data-analyst?utm_source=api",
-   "location": "United Kingdom",
-   "remote": true,
-   "posted_at": "2026-12-31T08:52:11+00:00",
-   "description": "About Cera Cera is Europe’s largest HealthTech company and one of its fastest-growing businesses – harnessing preventative technology and AI to take care out of Britain’s hospitals and into patients’ homes. Our 12,000 carers and nurses deliver around 3 million patient home visits a month – a volume greater than all A&E attendances across England. Cera has over $600 million in annualised revenues, having grown 100-fold over the past five years. Cera has also gathered the largest home healthcare dataset in Europe, powering the development of cutting-edge AI products that have reduced hospitalisations by more than half, saving the UK Government and NHS more than £1 billion to date. The UK’s Number 1 ranked HealthTech company, Cera’s pioneering approach has been recognised by numerous industry awards including a Newsweek AI Impact Award, the UK Tech Awards’ Tech for Good Prize, Health Tech Digital’s Best Use of Artificial Intelligence, the Deloitte Fast 50 and EY’s prestigious UK Entrepreneur of the Year Award 2024. Cera was recently recognised by TIME Magazine as one of the World’s Top HealthTech Companies, has been recognised as the Number 1 Healthcare AI Company for 2025, and was named Health Tech Company of the Year at the Health Tech World Awards 2026. The role We’re hiring a senior data analyst to own the analysis for one of our business domains. You’ll work with domain stakeholders to identify the most important questions, deliver analyses and develop data products to stee",
-   "salary": "",
-   "score": 55,
-   "region": "Reino Unido",
-   "flags": [
-    "Requiere visa UK"
-   ],
-   "key": "4e8e9895edae232e",
-   "first_seen": "2026-12-31T17:52:57+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "greenhouse:ripple",
@@ -78,6 +59,25 @@
    "flags": [],
    "key": "100a3d0a3c37d667",
    "first_seen": "2026-12-30T01:19:36+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "Cera Care",
+   "title": "Senior Data Analyst",
+   "url": "https://himalayas.app/companies/cera-care/jobs/senior-data-analyst?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-31T08:52:11+00:00",
+   "description": "About Cera Cera is Europe’s largest HealthTech company and one of its fastest-growing businesses – harnessing preventative technology and AI to take care out of Britain’s hospitals and into patients’ homes. Our 12,000 carers and nurses deliver around 3 million patient home visits a month – a volume greater than all A&E attendances across England. Cera has over $600 million in annualised revenues, having grown 100-fold over the past five years. Cera has also gathered the largest home healthcare dataset in Europe, powering the development of cutting-edge AI products that have reduced hospitalisations by more than half, saving the UK Government and NHS more than £1 billion to date. The UK’s Number 1 ranked HealthTech company, Cera’s pioneering approach has been recognised by numerous industry awards including a Newsweek AI Impact Award, the UK Tech Awards’ Tech for Good Prize, Health Tech Digital’s Best Use of Artificial Intelligence, the Deloitte Fast 50 and EY’s prestigious UK Entrepreneur of the Year Award 2024. Cera was recently recognised by TIME Magazine as one of the World’s Top HealthTech Companies, has been recognised as the Number 1 Healthcare AI Company for 2025, and was named Health Tech Company of the Year at the Health Tech World Awards 2026. The role We’re hiring a senior data analyst to own the analysis for one of our business domains. You’ll work with domain stakeholders to identify the most important questions, deliver analyses and develop data products to stee",
+   "salary": "",
+   "score": 55,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK"
+   ],
+   "key": "4e8e9895edae232e",
+   "first_seen": "2026-12-31T17:52:57+00:00",
    "is_new": false
   },
   {

@@ -9,7 +9,7 @@
  },
  "ashby:elevenlabs": {
   "ok": true,
-  "jobs": 66
+  "jobs": 64
  },
  "ashby:harvey": {
   "ok": true,
@@ -53,7 +53,7 @@
  },
  "ashby:perplexity": {
   "ok": true,
-  "jobs": 152
+  "jobs": 155
  },
  "ashby:pinecone": {
   "ok": true,
@@ -101,7 +101,7 @@
  },
  "getonbrd:data analyst": {
   "ok": true,
-  "jobs": 4
+  "jobs": 5
  },
  "getonbrd:finanzas": {
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "greenhouse:anthropic": {
   "ok": true,
-  "jobs": 735
+  "jobs": 736
  },
  "greenhouse:brex": {
   "ok": true,
@@ -153,7 +153,7 @@
  },
  "greenhouse:databricks": {
   "ok": true,
-  "jobs": 682
+  "jobs": 683
  },
  "greenhouse:ebanx": {
   "ok": true,
@@ -185,7 +185,7 @@
  },
  "greenhouse:ripple": {
   "ok": true,
-  "jobs": 101
+  "jobs": 100
  },
  "greenhouse:scaleai": {
   "ok": true,
