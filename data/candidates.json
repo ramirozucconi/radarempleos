@@ -1,13 +1,51 @@
 {
- "generated_at": "2027-01-01T18:11:32+00:00",
+ "generated_at": "2027-01-02T01:12:08+00:00",
  "stats": {
   "raw": 6919,
-  "candidates": 12,
-  "new": 3,
+  "candidates": 14,
+  "new": 2,
   "sources_ok": 70,
   "sources_total": 75
  },
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "Kainos",
+   "title": "Senior Business Analyst / Product Consultant (Healthcare)",
+   "url": "https://himalayas.app/companies/kainos/jobs/senior-business-analyst-product-consultant-healthcare?utm_source=api",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2027-01-01T19:04:15+00:00",
+   "description": "Join Kainos and Shape the Future At Kainos , we’re problem solvers, innovators, and collaborators - driven by a shared mission to create real impact. Whether we’re transforming digital services for millions, delivering cutting-edge Workday solutions, or pushing the boundaries of technology, we do it together. We believe in a people-first culture , where your ideas are valued, your growth is supported, and your contributions truly make a difference. Here, you’ll be part of a diverse, ambitious team that celebrates creativity and collaboration. Ready to make your mark? Join us and be part of something bigger. The role As a Senior Business Analyst at Kainos , you’ll play a critical role in ensuring that the solutions we deliver meet the real needs of our customers and their users. You’ll work closely with delivery teams, product colleagues, and clients to understand complex business needs, articulate problems clearly, and design cost-effective digital solutions that make a tangible difference. Sitting between business and technology, you’ll translate ambiguity into clarity - helping teams move forward with confidence, purpose, and shared understanding. What you’ll be doing Leading analysis activities to ensure solutions meet user and business needs Articulating problems and processes clearly to both technical and non-technical stakeholders Facilitating workshops and discussions to drive alignment and decision-making Translating business requirements into clear, actionable user s",
+   "salary": "",
+   "score": 48,
+   "region": "Reino Unido",
+   "flags": [
+    "Requiere visa UK"
+   ],
+   "key": "71363c6ea202c2b5",
+   "first_seen": "2027-01-02T01:12:08+00:00",
+   "is_new": true
+  },
+  {
+   "source": "rss:weworkremotely.com",
+   "company": "Dr. Dobias Healing Solutions Inc.",
+   "title": "E-commerce & Operations Specialist (Shopify & AI)",
+   "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "Anywhere in the World",
+   "remote": true,
+   "posted_at": "2027-01-02T00:39:59+00:00",
+   "description": "Headquarters: Canada URL: https://peterdobias.com Dr. Dobias Healing Solutions makes top-rated natural supplements and products for dogs (and the people who love them), backed by an outstanding reputation and thousands of five-star customer reviews. We're a small, organized, dog-loving team that takes pride in our work, has fun together, and values both great results and real free time with our dogs. Above all, we value genuine, personal relationships with real people. Real human connection with our customers is at the heart of everything we do. We use AI behind the scenes to help run the company, simplify administration, and optimize our systems, so our team has more time for the people we serve. We know nothing is ever perfect, and we show up every day to do our best. THE ROLE We're looking for a hands-on E-commerce & Operations Specialist to work closely with our founder, Dr. Peter Dobias, and our team across our Shopify store, our supply chain, and our day-to-day administration. We're a small company with significant reach and impact, so this is a varied role: one day you might be updating product pages and checking store reports, the next you're keeping an eye on inventory or helping set up a better workflow. You'll use AI tools to help run operations, administration, and systems more smoothly, so our team can spend more of its time on real connection with our customers, and you'll be the person who turns ideas and AI output into finished, carefully checked work. WHAT YO",
+   "salary": "",
+   "score": 42,
+   "region": "Latinoamérica",
+   "flags": [
+    "Remoto global: confirmar que acepta Argentina"
+   ],
+   "key": "e03a944d295a122e",
+   "first_seen": "2027-01-02T01:12:08+00:00",
+   "is_new": true
+  },
   {
    "source": "himalayas",
    "company": "Alia Services",
@@ -25,7 +63,7 @@
    ],
    "key": "e3eac52afcf233b7",
    "first_seen": "2027-01-01T18:11:32+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "himalayas",
@@ -42,24 +80,7 @@
    "flags": [],
    "key": "17bca755f86d3829",
    "first_seen": "2027-01-01T18:11:32+00:00",
-   "is_new": true
-  },
-  {
-   "source": "himalayas",
-   "company": "The Global Talent Co.",
-   "title": "Ecommerce Operations Analyst",
-   "url": "https://himalayas.app/companies/the-global-talent-co/jobs/ecommerce-operations-analyst?utm_source=api",
-   "location": "Argentina, Brazil, Chile, Colombia, Mexico, Peru",
-   "remote": true,
-   "posted_at": "2027-01-01T03:09:37+00:00",
-   "description": "Ecommerce Operations Analyst Full-time (40 hours per week), Remote (LATAM, Eastern Time hours) About the Company You will be joining a leading US direct-to-consumer food brand that is part of a global group. You'll sit within a small, high-impact team responsible for growth beyond direct-to-consumer, covering B2B, healthcare partnerships, and retail. With ambitious revenue targets and a lean team, this hire will take ownership of the storefront operations that keep these channels running smoothly as the business scales. The Role As an Ecommerce Operations Analyst, you will own the day-to-day operations and quality of the team's Shopify storefronts, keeping them accurate, reliable, and easy to use. This is a hands-on role that blends operational execution with analytical problem-solving: you'll keep the stores running, dig into recurring issues to find what's really causing them, and build better processes so they don't come back. You'll report to the Senior Manager of New Channels Strategy & Operations and work closely with business, customer support, and technical teams. This role is ideal for an organized, curious operator who takes full ownership of their work, communicates clearly in writing, and enjoys turning messy, manual processes into simple, reliable ones. Key Responsibilities Manage storefront operations end-to-end, including products, catalogs, pricing, availability, customer and location setup, site content, and promotions Coordinate operational requests and laun",
-   "salary": "",
-   "score": 49,
-   "region": "Argentina",
-   "flags": [],
-   "key": "e9bbeb1b32144abd",
-   "first_seen": "2027-01-01T18:11:32+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "source": "greenhouse:ripple",
@@ -90,7 +111,7 @@
    "posted_at": "2026-12-29T19:54:41.424000+00:00",
    "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\nWe chose hard problems on purpose.\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. You'll know in your first week if Jeeves is right for you. For the right people, it's the steepest learning curve of your career.\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\nIf you want to rebuild how money moves across borders, come build it with us.\n\n\nWe are in need of a motivated, driven and highly analytical Payment Operations Specialist. The Payment Operations Specialist will play a key role in the functionality of Jeeves´ Business, responsible for the efficient functioning of payments and card-related processes, This position involves hands-on activities, including but not limited to; improving payments and card operations, managing relationships with vendors, and overseeing card scheme operational processes. \n \nThe Payment Operations Specialist will document and map",
    "salary": "",
-   "score": 61,
+   "score": 56,
    "region": "Europa (UE)",
    "flags": [],
    "key": "100a3d0a3c37d667",
@@ -112,6 +133,23 @@
    "flags": [],
    "key": "419aefaf2d3b67c9",
    "first_seen": "2026-12-16T04:44:38+00:00",
+   "is_new": false
+  },
+  {
+   "source": "himalayas",
+   "company": "The Global Talent Co.",
+   "title": "Ecommerce Operations Analyst",
+   "url": "https://himalayas.app/companies/the-global-talent-co/jobs/ecommerce-operations-analyst?utm_source=api",
+   "location": "Argentina, Brazil, Chile, Colombia, Mexico, Peru",
+   "remote": true,
+   "posted_at": "2027-01-01T03:09:37+00:00",
+   "description": "Ecommerce Operations Analyst Full-time (40 hours per week), Remote (LATAM, Eastern Time hours) About the Company You will be joining a leading US direct-to-consumer food brand that is part of a global group. You'll sit within a small, high-impact team responsible for growth beyond direct-to-consumer, covering B2B, healthcare partnerships, and retail. With ambitious revenue targets and a lean team, this hire will take ownership of the storefront operations that keep these channels running smoothly as the business scales. The Role As an Ecommerce Operations Analyst, you will own the day-to-day operations and quality of the team's Shopify storefronts, keeping them accurate, reliable, and easy to use. This is a hands-on role that blends operational execution with analytical problem-solving: you'll keep the stores running, dig into recurring issues to find what's really causing them, and build better processes so they don't come back. You'll report to the Senior Manager of New Channels Strategy & Operations and work closely with business, customer support, and technical teams. This role is ideal for an organized, curious operator who takes full ownership of their work, communicates clearly in writing, and enjoys turning messy, manual processes into simple, reliable ones. Key Responsibilities Manage storefront operations end-to-end, including products, catalogs, pricing, availability, customer and location setup, site content, and promotions Coordinate operational requests and laun",
+   "salary": "",
+   "score": 49,
+   "region": "Argentina",
+   "flags": [],
+   "key": "e9bbeb1b32144abd",
+   "first_seen": "2027-01-01T18:11:32+00:00",
    "is_new": false
   },
   {
@@ -189,23 +227,6 @@
    "is_new": false
   },
   {
-   "source": "lever:RyzLabs",
-   "company": "RyzLabs",
-   "title": "Operations Associate",
-   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
-   "location": "Buenos Aires, AR",
-   "remote": null,
-   "posted_at": "2026-12-14T15:34:59.844000+00:00",
-   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
-   "salary": "",
-   "score": 37,
-   "region": "Argentina",
-   "flags": [],
-   "key": "a73425a6c7623276",
-   "first_seen": "2026-12-15T07:38:40+00:00",
-   "is_new": false
-  },
-  {
    "source": "lever:tryjeeves",
    "company": "tryjeeves",
    "title": "Operations Analyst",
@@ -220,6 +241,23 @@
    "flags": [],
    "key": "2007a65aa99cba20",
    "first_seen": "2026-12-11T03:23:58+00:00",
+   "is_new": false
+  },
+  {
+   "source": "lever:RyzLabs",
+   "company": "RyzLabs",
+   "title": "Operations Associate",
+   "url": "https://jobs.lever.co/RyzLabs/114dd79d-dd10-49be-875f-0120441cf124",
+   "location": "Buenos Aires, AR",
+   "remote": null,
+   "posted_at": "2026-12-14T15:34:59.844000+00:00",
+   "description": "RyzLabs is looking for an Operations Associate who will be in charge of building supply for one of our portfolio companies, HipTrain - a personal training marketplace. You will be in charge of recruiting, screening, and onboarding qualified personal fitness trainers across LATAM, providing the best onboarding experience possible. You will be serving as an expert on the local market and implementing strategies to grow and engage the supply base. We are seeking passionate, service-oriented, positive and hard-working individuals with a love for health and fitness and an excitement for building something new. We are a high-growth company looking for hyper-organized, efficient, forward-thinking problem-solvers with exceptional interpersonal skills and attention to detail. \n \nWhat you’ll do:\n- Handle Hiptrain's operations flow.\n- Lead communication with the trainers.\n- Use data to develop playbooks, then execute and track operational processes.\n- Set a timeline, as well as milestones and goals, for your supply initiatives and show progress towards your milestones.\n \nBasic Qualifications: \n- 3+ years of professional experience.\n- Experience managing projects from end-to-end. \n- Experience utilizing online tools and a deep understanding of Google’s suite of tools (Google Sheets).\n- Excellent communication and organizational skills.\n- Outstanding customer service and problem solving skills. \n",
+   "salary": "",
+   "score": 37,
+   "region": "Argentina",
+   "flags": [],
+   "key": "a73425a6c7623276",
+   "first_seen": "2026-12-15T07:38:40+00:00",
    "is_new": false
   }
  ]
